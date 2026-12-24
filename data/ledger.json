@@ -1,5 +1,96 @@
 {
   "schema_version": 1,
-  "predictions": [],
-  "last_run_utc": "2026-12-24T11:01:19.361806+00:00"
+  "predictions": [
+    {
+      "id": "15850a3fff1f5cc8",
+      "timestamp_utc": "2026-12-24T11:17:36.874550+00:00",
+      "ticker": "V",
+      "signal": "URGENT REVIEW",
+      "headline_score": -3,
+      "matched_terms": [
+        "ban"
+      ],
+      "headline": "Morir en La Habana y sobrevivir a Trump en M\u00e9xico",
+      "url": "https://www.proceso.com.mx/reportajes/2026/1/31/morir-en-la-habana-sobrevivir-trump-en-mexico-365537.html",
+      "price_at_alert": 440.76,
+      "daily_change_pct": 0.46,
+      "event_probability": null,
+      "stock_up_probability": null,
+      "status": "unscored",
+      "rationale": "Negative headline signals; verify the report and assess downside."
+    },
+    {
+      "id": "b508dd580582f5a4",
+      "timestamp_utc": "2026-12-24T11:17:36.874596+00:00",
+      "ticker": "MA",
+      "signal": "URGENT REVIEW",
+      "headline_score": -3,
+      "matched_terms": [
+        "ban"
+      ],
+      "headline": "Semoga Perdamaian segera Terwujud , Sekjen PBB Desak Pemimpin Dunia Hentikan Perang dan Buka Akses Bantuan",
+      "url": "https://koran-jakarta.com/2026-12-24/semoga-perdamaian-segera-terwujud-sekjen-pbb-desak-pemimpin-dunia-hentikan-perang-dan-buka-akses-bantuan",
+      "price_at_alert": 673.37,
+      "daily_change_pct": 0.52,
+      "event_probability": null,
+      "stock_up_probability": null,
+      "status": "unscored",
+      "rationale": "Negative headline signals; verify the report and assess downside."
+    },
+    {
+      "id": "abbfba5a62eb886d",
+      "timestamp_utc": "2026-12-24T11:17:36.874671+00:00",
+      "ticker": "V",
+      "signal": "WAIT",
+      "headline_score": 1,
+      "matched_terms": [
+        "launch"
+      ],
+      "headline": "CZR Exchange Completes Website and Mobile App Redesign Two Weeks After CZR V1 Launch",
+      "url": "http://www.albuquerqueexpress.com/news/279521705/czr-exchange-completes-website-and-mobile-app-redesign-two-weeks-after-czr-v1-launch",
+      "price_at_alert": 440.76,
+      "daily_change_pct": 0.46,
+      "event_probability": null,
+      "stock_up_probability": null,
+      "status": "unscored",
+      "rationale": "Catalyst detected; evidence is insufficient for a directional call."
+    },
+    {
+      "id": "9d0da2d82ee0d6fd",
+      "timestamp_utc": "2026-12-24T11:17:36.874783+00:00",
+      "ticker": "AMZN",
+      "signal": "WAIT",
+      "headline_score": -1,
+      "matched_terms": [
+        "lawsuit"
+      ],
+      "headline": "A Detroit Suburb Top Cops Used Flock Cameras To Track a Critic , a Federal Lawsuit Says",
+      "url": "https://reason.com/2026/12/23/a-detroit-suburbs-top-cops-used-flock-cameras-to-track-a-critic-a-federal-lawsuit-says/",
+      "price_at_alert": 273.24,
+      "daily_change_pct": 0.15,
+      "event_probability": null,
+      "stock_up_probability": null,
+      "status": "unscored",
+      "rationale": "Catalyst detected; evidence is insufficient for a directional call."
+    },
+    {
+      "id": "3688f5eb48af44e0",
+      "timestamp_utc": "2026-12-24T11:17:36.874894+00:00",
+      "ticker": "MARKET",
+      "signal": "WAIT",
+      "headline_score": 1,
+      "matched_terms": [
+        "upgrade"
+      ],
+      "headline": "Pixel Now Playing gets a Spotify - like upgrade that tells you what you keep listening to",
+      "url": "https://www.androidcentral.com/apps-software/pixel-now-playing-gets-a-spotify-like-upgrade-that-tells-you-what-you-keep-listening-to",
+      "price_at_alert": null,
+      "daily_change_pct": null,
+      "event_probability": null,
+      "stock_up_probability": null,
+      "status": "unscored",
+      "rationale": "Catalyst detected; evidence is insufficient for a directional call."
+    }
+  ],
+  "last_run_utc": "2026-12-24T11:17:36.875226+00:00"
 }
