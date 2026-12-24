@@ -98,7 +98,9 @@ def get_watchlist():
     if not raw:
         return WATCHLIST_DEFAULT
     return list(dict.fromkeys(
-        x.strip().upper() for x in raw.split(",") if x.strip()
+        ticker.strip().upper()
+        for ticker in raw.split(",")
+        if ticker.strip()
     ))[:100]
 
 def fetch_prices(tickers):
