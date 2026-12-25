@@ -1,22 +1,23 @@
-
-name: Market intelligence monitor
+name: Global Investment Intelligence
 
 on:
-  schedule:
-    - cron: "*/15 * * * *"
   workflow_dispatch:
+  schedule:
+    - cron: "17 */4 * * 1-5"
+    - cron: "31 22 * * 0-4"
 
 permissions:
   contents: write
 
 concurrency:
-  group: market-monitor
+  group: market-intelligence
   cancel-in-progress: false
 
 jobs:
-  monitor:
+  research:
     runs-on: ubuntu-latest
-    timeout-minutes: 8
+    timeout-minutes: 10
+
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -24,24 +25,42 @@ jobs:
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
-          python-version: "3.12"
-          cache: "pip"
+          python-version: "3.11"
 
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Run market monitor
+      - name: Check LLM secret configuration
+        env:
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: |
+          if [ -n "$GROQ_API_KEY" ]; then
+            echo "Groq API key detected."
+          elif [ -n "$GEMINI_API_KEY" ]; then
+            echo "Gemini API key detected."
+          else
+            echo "ERROR: No LLM API key was passed to this workflow."
+            exit 1
+          fi
+
+      - name: Run intelligence agent
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          LLM_PROVIDER: groq
+          LLM_MODEL: llama-3.3-70b-versatile
+          SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
           WATCHLIST: ${{ vars.WATCHLIST }}
-          ALERT_THRESHOLD: ${{ vars.ALERT_THRESHOLD }}
+          MAX_DEEP_RESEARCH: "12"
         run: python -m agent
 
-      - name: Save prediction ledger
+      - name: Save research cache and thesis ledger
         run: |
           git config user.name "market-intelligence-bot"
-          git config user.email "market-intelligence-bot@users.noreply.github.com"
+          git config user.email "actions@users.noreply.github.com"
           git add data/
-          git diff --cached --quiet || git commit -m "Update prediction ledger [skip ci]"
+          git diff --cached --quiet || git commit -m "Update intelligence research cache"
           git push
