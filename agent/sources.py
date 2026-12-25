@@ -51,16 +51,14 @@ def fetch_company_snapshot(ticker):
 
 def gdelt(query,n=12):
     try:
-        r=S.get("https://api.gdeltproject.org/api/v2/doc/doc",params={"query":query,"mode":"ArtList","format":"json","sort":"HybridRel","maxrecords":n,"timespan":"72h"},timeout=20)
+        r=S.get("https://api.gdeltproject.org/api/v2/doc/doc",params={"query":query,"mode":"ArtList","format":"json","sort":"HybridRel","maxrecords":n,"timespan":"72h"},timeout=10)
         r.raise_for_status()
         return [{"title":a.get("title"),"url":a.get("url"),"source":a.get("domain"),"published":a.get("seendate"),"snippet":(a.get("snippet") or "")[:400]} for a in r.json().get("articles",[])]
     except Exception as e: return [{"error":str(e)}]
 
 def fetch_global_news():
-    qs=['"Federal Reserve" OR inflation OR rates OR tariffs OR sanctions',
-        'geopolitics OR election OR conflict OR "defense spending" OR trade policy',
-        '"artificial intelligence" OR semiconductor OR energy OR biotechnology OR cybersecurity',
-        'oil OR natural gas OR copper OR gold OR supply chain OR shipping']
+    qs=['"Federal Reserve" OR inflation OR rates OR tariffs OR sanctions OR geopolitics OR election OR conflict',
+        '"artificial intelligence" OR semiconductor OR energy OR biotechnology OR oil OR natural gas OR supply chain']
     items=[]
     for q in qs: items.extend(gdelt(q,10)); time.sleep(.4)
     seen=set(); result=[]
@@ -76,21 +74,21 @@ def fetch_sec_data(ticker):
         path="data/sec_tickers.json"
         if os.path.exists(path): mapping=json.load(open(path))
         else:
-            r=S.get("https://www.sec.gov/files/company_tickers.json",timeout=20); r.raise_for_status()
+            r=S.get("https://www.sec.gov/files/company_tickers.json",timeout=10); r.raise_for_status()
             mapping=r.json(); json.dump(mapping,open(path,"w"))
         match=next((v for v in mapping.values() if v.get("ticker","").upper()==ticker.upper()),None)
         if not match: return {"ticker":ticker,"coverage":"No direct SEC ticker mapping"}
         cik=str(match["cik_str"]).zfill(10)
-        r=S.get(f"https://data.sec.gov/submissions/CIK{cik}.json",timeout=20); r.raise_for_status(); sub=r.json()
+        r=S.get(f"https://data.sec.gov/submissions/CIK{cik}.json",timeout=10); r.raise_for_status(); sub=r.json()
         recent=sub.get("filings",{}).get("recent",{}); filings=[]
         forms=recent.get("form",[]); dates=recent.get("filingDate",[]); docs=recent.get("primaryDocument",[]); accs=recent.get("accessionNumber",[])
-        for n,form in enumerate(forms[:80]):
+        for n,form in enumerate(forms[:35]):
             if form in ("10-K","10-Q","8-K","20-F","6-K","S-1","DEF 14A","4"):
                 acc=accs[n].replace("-","") if n<len(accs) else ""
                 url=f"https://www.sec.gov/Archives/edgar/data/{int(cik)}/{acc}/{docs[n]}" if acc and n<len(docs) else None
                 filings.append({"form":form,"date":dates[n] if n<len(dates) else None,"url":url})
             if len(filings)>=10: break
-        r=S.get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json",timeout=25); r.raise_for_status()
+        r=S.get(f"https://data.sec.gov/api/xbrl/companyfacts/CIK{cik}.json",timeout=12); r.raise_for_status()
         facts=r.json().get("facts",{}).get("us-gaap",{})
         tags={"Revenue":["RevenueFromContractWithCustomerExcludingAssessedTax","Revenues"],
         "OperatingIncome":["OperatingIncomeLoss"],"NetIncome":["NetIncomeLoss"],
