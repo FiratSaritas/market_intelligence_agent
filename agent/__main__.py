@@ -39,7 +39,7 @@ def main():
                 "sec_filings_and_facts":item.get("sec",{})}
 
     companies=[]
-    with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=1) as pool:
         futures={pool.submit(research_one,t):t for t in deep}
         for future in concurrent.futures.as_completed(futures,timeout=300):
             ticker=futures[future]
