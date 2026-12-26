@@ -51,7 +51,7 @@ jobs:
           GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           LLM_PROVIDER: groq
-          LLM_MODEL: llama-3.3-70b-versatile
+          LLM_MODEL: openai/gpt-oss-120b
           SEC_USER_AGENT: ${{ vars.SEC_USER_AGENT }}
           WATCHLIST: ${{ vars.WATCHLIST }}
           MAX_DEEP_RESEARCH: "12"
