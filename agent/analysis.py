@@ -35,7 +35,7 @@ def call_llm(payload):
     else:
         key=os.getenv("GROQ_API_KEY")
         if not key: return {"error":"Set GROQ_API_KEY or GEMINI_API_KEY in GitHub Secrets"}
-        model=os.getenv("LLM_MODEL","llama-3.3-70b-versatile")
+        model=os.getenv("LLM_MODEL","openai/gpt-oss-120b")
         r=requests.post("https://api.groq.com/openai/v1/chat/completions",
           headers={"Authorization":f"Bearer {key}"},
           json={"model":model,"temperature":0.15,"response_format":{"type":"json_object"},
