@@ -134,7 +134,7 @@ def main():
         }
 
         partial = call_llm(llm_payload)
-
+        time.sleep(20)
         if partial.get("error"):
             raise RuntimeError(
                 f"LLM batch {batch_number} failed: {partial['error']}"
