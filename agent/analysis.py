@@ -1,47 +1,103 @@
-import os,json,re,requests
 
-SYSTEM="""You are a rigorous global-equity research analyst. Use only supplied evidence; never invent
-facts, prices, links, company plans, earnings dates or metrics. Distinguish verified facts,
-management guidance, credible reporting, market-implied expectations and hypotheses.
-Investigate business model, operating performance, management priorities and future plans,
-capacity/product roadmaps, contracts, competition, financial quality, valuation, balance sheet,
-catalysts and thesis breakers. Ask what must happen next for outperformance and what is priced in.
-Targets and entry zones must be derived from supplied evidence and explicit assumptions; if
-insufficient evidence, return null. No forced BUY calls. Return JSON only:
-{"market_regime":{"summary":"","risk_level":"LOW|MODERATE|HIGH","evidence":[]},
-"global_intelligence":[{"event":"","date":"","status":"FACT|REPORT|HYPOTHESIS","market_mechanism":"",
-"likely_winners":[],"likely_losers":[],"sources":[{"title":"","url":""}]}],
-"sector_views":[{"sector":"","view":"","drivers":[],"risks":[]}],
-"ranked_opportunities":[{"ticker":"","company":"","action":"BUY|HOLD|SELL|AVOID|WATCHLIST",
-"horizon":"DAYS-WEEKS|WEEKS-MONTHS|MONTHS-YEARS","price":null,"entry_zone":{"low":null,"high":null},
-"target":null,"invalidation":null,"conviction":1,"thesis":"","what_must_happen_next":[],
-"company_plans_and_catalysts":[],"fundamental_evidence":[],"valuation_assessment":"",
-"technical_context":"","bull_case":"","bear_case":"","thesis_breakers":[],"missing_data":[],
-"sources":[{"title":"","url":""}]}],
-"watchlist_changes":[{"ticker":"","reason":""}],"portfolio_risk_notes":[],"data_gaps":[]}
-At most 8 ideas. Conviction measures evidence strength, not profit probability."""
+import os
+import time
+import requests
+
 
 def call_llm(payload):
-    prompt=json.dumps(payload,ensure_ascii=False,default=str)
-    provider=os.getenv("LLM_PROVIDER","groq").lower()
-    if provider=="gemini" or (not os.getenv("GROQ_API_KEY") and os.getenv("GEMINI_API_KEY")):
-        key=os.getenv("GEMINI_API_KEY")
-        if not key: return {"error":"Set GEMINI_API_KEY or GROQ_API_KEY in GitHub Secrets"}
-        model=os.getenv("LLM_MODEL","gemini-2.5-flash")
-        url=f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent?key={key}"
-        r=requests.post(url,json={"systemInstruction":{"parts":[{"text":SYSTEM}]},"contents":[{"parts":[{"text":prompt}]}],
-          "generationConfig":{"temperature":0.15,"responseMimeType":"application/json"}},timeout=180)
-        r.raise_for_status(); raw=r.json()["candidates"][0]["content"]["parts"][0]["text"]
+    groq_key = os.getenv("GROQ_API_KEY", "").strip()
+    gemini_key = os.getenv("GEMINI_API_KEY", "").strip()
+
+    if not groq_key and not gemini_key:
+        raise RuntimeError("Missing GROQ_API_KEY and GEMINI_API_KEY")
+
+    if groq_key:
+        url = "https://api.groq.com/openai/v1/chat/completions"
+        model = os.getenv("GROQ_MODEL", "openai/gpt-oss-120b")
+        headers = {
+            "Authorization": f"Bearer {groq_key}",
+            "Content-Type": "application/json",
+        }
+        body = {
+            "model": model,
+            "messages": [
+                {
+                    "role": "system",
+                    "content": (
+                        "You are a rigorous global investment intelligence "
+                        "analyst. Return valid JSON only, following the "
+                        "requested report structure. Be evidence-led and "
+                        "never invent facts."
+                    ),
+                },
+                {
+                    "role": "user",
+                    "content": str(payload),
+                },
+            ],
+            "temperature": 0.2,
+            "max_tokens": 7000,
+            "response_format": {"type": "json_object"},
+        }
     else:
-        key=os.getenv("GROQ_API_KEY")
-        if not key: return {"error":"Set GROQ_API_KEY or GEMINI_API_KEY in GitHub Secrets"}
-        model=os.getenv("LLM_MODEL","openai/gpt-oss-120b")
-        r=requests.post("https://api.groq.com/openai/v1/chat/completions",
-          headers={"Authorization":f"Bearer {key}"},
-          json={"model":model,"temperature":0.15,"response_format":{"type":"json_object"},
-          "messages":[{"role":"system","content":SYSTEM},{"role":"user","content":prompt}]},timeout=180)
-        r.raise_for_status(); raw=r.json()["choices"][0]["message"]["content"]
-    try: return json.loads(raw)
-    except Exception:
-        m=re.search(r"\\{.*\\}",raw,re.S)
-        return json.loads(m.group(0)) if m else {"error":"LLM returned invalid JSON","excerpt":raw[:1000]}
+        # Keep your existing Gemini implementation if you use Gemini.
+        raise RuntimeError(
+            "Gemini fallback is not configured in this version. "
+            "Configure GROQ_API_KEY or restore your Gemini implementation."
+        )
+
+    for attempt in range(5):
+        try:
+            response = requests.post(
+                url,
+                headers=headers,
+                json=body,
+                timeout=120,
+            )
+
+            if response.status_code == 429:
+                retry_after = response.headers.get("Retry-After")
+                try:
+                    wait_seconds = float(retry_after)
+                except (TypeError, ValueError):
+                    wait_seconds = min(30 * (2 ** attempt), 300)
+
+                print(
+                    f"Groq rate limit (429). "
+                    f"Waiting {wait_seconds:.0f}s "
+                    f"before retry {attempt + 1}/5."
+                )
+                if attempt == 4:
+                    response.raise_for_status()
+                time.sleep(wait_seconds)
+                continue
+
+            if response.status_code in (500, 502, 503, 504):
+                wait_seconds = min(10 * (2 ** attempt), 120)
+                print(
+                    f"Groq server error {response.status_code}. "
+                    f"Retrying in {wait_seconds}s."
+                )
+                response.raise_for_status()
+
+            response.raise_for_status()
+
+            raw = response.json()["choices"][0]["message"]["content"]
+            import json
+            return json.loads(raw)
+
+        except requests.exceptions.HTTPError:
+            if attempt == 4:
+                raise
+            if response.status_code != 429:
+                raise
+
+        except (requests.exceptions.Timeout,
+                requests.exceptions.ConnectionError):
+            if attempt == 4:
+                raise
+            wait_seconds = min(10 * (2 ** attempt), 120)
+            print(f"Connection issue. Retrying in {wait_seconds}s.")
+            time.sleep(wait_seconds)
+
+    raise RuntimeError("Groq request failed after all retries.")
