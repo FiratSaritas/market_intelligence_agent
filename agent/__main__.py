@@ -100,7 +100,7 @@ def main():
 
     # Three companies per request. Global news is included only once
     # to avoid repeating the same large payload in every request.
-    batch_size = 3
+    batch_size = 1
     batches = [
         compact_companies[i:i + batch_size]
         for i in range(0, len(compact_companies), batch_size)
