@@ -594,5 +594,599 @@
       "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
       "coverage": "SEC data unavailable"
     }
+  },
+  "V": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Visa Inc.",
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "country": "United States",
+      "website": "https://corporate.visa.com",
+      "marketCap": 834106097664,
+      "enterpriseValue": 828810985472,
+      "trailingPE": 36.315746,
+      "forwardPE": 26.114573,
+      "priceToSalesTrailing12Months": 18.171059,
+      "priceToBook": 23.342726,
+      "enterpriseToEbitda": 26.03,
+      "profitMargins": 0.51203996,
+      "operatingMargins": 0.66306996,
+      "returnOnEquity": 0.63507,
+      "revenueGrowth": 0.132,
+      "earningsGrowth": 0.219,
+      "freeCashflow": 20983375872,
+      "operatingCashflow": 23728001024,
+      "totalCash": 14083000320,
+      "totalDebt": 22954999808,
+      "debtToEquity": 63.568,
+      "currentRatio": 0.965,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 38,
+      "targetMeanPrice": 462.65683,
+      "targetHighPrice": 500.0,
+      "targetLowPrice": 358.0,
+      "52WeekChange": 0.26169598,
+      "beta": 0.768,
+      "sharesOutstanding": 1722972355,
+      "dividendYield": 0.7,
+      "ticker": "V",
+      "business_summary": "Visa Inc. operates as a payments technology company in the United States and internationally. It operates VisaNet, a transaction processing network that enables authorization, clearing, and settlement of payment transactions. The company also offers credit, debit, and prepaid card products; tap to pay, tokenization, and click to pay services; Visa Direct, a platform which facilitates money movement, enabling clients to collect, hold, convert, and send funds across its network; and issuing solutions, such as airport lounge access, dining reservations, shopping experiences, event tickets, and seller offers. In addition, it provides acceptance solutions, an omnichannel payment integration with e-commerce platforms; risk detection and prevention solutions; and advisory and other services comprising consulting practice, proprietary analytics models, data scientists and economists, marketing services, and managed services. The company provides its services under the Visa, Visa Electron, V PAY, Interlink, and PLUS brands. It serves consumers, sellers, financial institutions, and government entities. Visa Inc. was founded in 1958 and is headquartered in San Francisco, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "V",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "MA": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Mastercard Incorporated",
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "country": "United States",
+      "website": "https://www.mastercard.com",
+      "marketCap": 597182513152,
+      "enterpriseValue": 610643542016,
+      "trailingPE": 35.870747,
+      "forwardPE": 29.568394,
+      "priceToSalesTrailing12Months": 16.456749,
+      "priceToBook": 88.53028,
+      "enterpriseToEbitda": 26.516,
+      "profitMargins": 0.46732,
+      "operatingMargins": 0.60069,
+      "returnOnEquity": 2.31366,
+      "revenueGrowth": 0.14,
+      "earningsGrowth": 0.217,
+      "freeCashflow": 16629250048,
+      "operatingCashflow": 16860999680,
+      "totalCash": 10464000000,
+      "totalDebt": 23938000896,
+      "debtToEquity": 355.163,
+      "currentRatio": 1.012,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 40,
+      "targetMeanPrice": 734.78375,
+      "targetHighPrice": 800.0,
+      "targetLowPrice": 570.0,
+      "52WeekChange": 0.18617404,
+      "beta": 0.752,
+      "sharesOutstanding": 864657109,
+      "dividendYield": 0.58,
+      "ticker": "MA",
+      "business_summary": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with credits to defer payments; payment products and solutions that allow its customers to access funds in deposit and other accounts; prepaid programs services; consumer bill payment services; and commercial credit, debit, and prepaid payment products and solutions. It also provides solutions that enable businesses or governments to make payments to businesses, including Virtual Card Number, which is generated dynamically from an existing account and leverages the credit limit of the funding account; and a platform to optimize supplier payment enablement campaigns for financial institutions. In addition, the company offers Mastercard Move, which partners with digital messaging and payment platforms to enable consumers to send money directly within applications to other consumers; and partners with central banks, fintechs, and financial institutions, as well as enables various cross-border payment flows. Further, it provides security solutions; marketing, personalization, and issuer and merchant loyalty services; business and operational intelligence, advanced analytics and AI, consulting and agentic solutions, and payments and portfolio optimization; digital and authentication; processing and gateway solutions; and other solutions. The company offers payment solutions and services under the MasterCard, Maestro, and Cirrus names. Mastercard Incorporated was founded in 1966 and is headquartered in Purchase, New York.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "MA",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "ORCL": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Oracle Corporation",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "country": "United States",
+      "website": "https://www.oracle.com",
+      "marketCap": 376859230208,
+      "enterpriseValue": 535407230976,
+      "trailingPE": 20.484642,
+      "forwardPE": 11.044844,
+      "priceToSalesTrailing12Months": 4.843451,
+      "priceToBook": 4.9397144,
+      "enterpriseToEbitda": 13.502,
+      "profitMargins": 0.22804001,
+      "operatingMargins": 0.35271,
+      "returnOnEquity": 0.31636,
+      "revenueGrowth": 0.376,
+      "earningsGrowth": -0.248,
+      "freeCashflow": -53859749888,
+      "operatingCashflow": 51280998400,
+      "totalCash": 34737999872,
+      "totalDebt": 187853996032,
+      "debtToEquity": 229.895,
+      "currentRatio": 0.965,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 41,
+      "targetMeanPrice": 204.25269,
+      "targetHighPrice": 400.0,
+      "targetLowPrice": 100.0,
+      "52WeekChange": -0.38560754,
+      "beta": 1.813,
+      "sharesOutstanding": 3139447000,
+      "dividendYield": 1.67,
+      "ticker": "ORCL",
+      "business_summary": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM, Oracle Fusion cloud human capital management HCM, and NetSuite applications suite, Oracle Health applications, as well as Oracle Fusion Sales, Service, and Marketing. The company also offers cloud-based industry solutions for various industries; Oracle cloud license and on-premise license; and Oracle license support services. In addition, it provides cloud and license business' infrastructure technologies, such as the Oracle Database and MySQL Database; Java, a software development language; and middleware, including development tools and others. The company's cloud and license business' infrastructure technologies also comprise cloud-based compute, storage, and networking capabilities; and Oracle autonomous database, as well as AI, Internet-of-Things, machine learning, digital assistant, and blockchain. Further, it provides hardware products and other hardware-related software offerings, including Oracle engineered systems, enterprise servers, storage solutions, industry-specific hardware, virtualization software, operating systems, management software, and related hardware support services, and consulting and advanced customer services. It markets and sells its cloud, license, hardware, support, and services offerings directly to businesses in various industries, government agencies, and educational institutions, as well as through indirect channels. Oracle Corporation has a strategic alliance with Metron, Inc. The company was founded in 1977 and is headquartered in Austin, Texas.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "ORCL",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "COST": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Costco Wholesale Corporation",
+      "sector": "Consumer Defensive",
+      "industry": "Discount Stores",
+      "country": "United States",
+      "website": "https://www.costco.com",
+      "marketCap": 466765152256,
+      "enterpriseValue": 452068114432,
+      "trailingPE": 46.99777,
+      "forwardPE": 41.96449,
+      "priceToSalesTrailing12Months": 1.4978952,
+      "priceToBook": 19.559097,
+      "enterpriseToEbitda": 31.357,
+      "profitMargins": 0.03125,
+      "operatingMargins": 0.03748,
+      "returnOnEquity": 0.35958,
+      "revenueGrowth": 0.126,
+      "earningsGrowth": 0.258,
+      "freeCashflow": 19721000960,
+      "operatingCashflow": 16554999808,
+      "totalCash": 23197999104,
+      "totalDebt": 8501000192,
+      "debtToEquity": 35.62,
+      "currentRatio": 0.831,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 36,
+      "targetMeanPrice": 1119.4722,
+      "targetHighPrice": 1315.0,
+      "targetLowPrice": 770.0,
+      "52WeekChange": 0.21198606,
+      "beta": 0.823,
+      "sharesOutstanding": 443773236,
+      "dividendYield": 0.56,
+      "ticker": "COST",
+      "business_summary": "Costco Wholesale Corporation, together with its subsidiaries, engages in the operation of membership warehouses in the United States, Puerto Rico, Canada, Mexico, Japan, the United Kingdom, Korea, Australia, Taiwan, China, Spain, France, Sweden, Iceland, and New Zealand. It offers merchandise, including sundries, dry groceries, candies, coolers, freezers, liquor, and tobacco; non-food merchandise comprising consumer electronics, appliances, small electrics, health and beauty aids, hardware, lawn and garden, sporting goods, tires, toys and seasonal, automotive, stamps, tickets, apparel, furniture, domestics, housewares, special order kiosks, and jewelry; and fresh food, such as meat, produce, deli, and bakery products. The company is also involved in warehouse ancillary operations, which include gasoline, pharmacies, food courts, optical, hearing aids, and tire installation centers. In addition, it engages in e-commerce, business centers, travel, and other businesses. Further, the company operates e-commerce sites; and offers branded and private-label products in various categories. The company was formerly known as Costco Companies, Inc. and changed its name to Costco Wholesale Corporation in August 1999. Costco Wholesale Corporation was founded in 1976 and is based in Issaquah, Washington.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "COST",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "NFLX": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Netflix, Inc.",
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "country": "United States",
+      "website": "https://www.netflix.com",
+      "marketCap": 269333905408,
+      "enterpriseValue": 278640754688,
+      "trailingPE": 18.956646,
+      "forwardPE": 17.451574,
+      "priceToSalesTrailing12Months": 5.4154196,
+      "priceToBook": 9.196578,
+      "enterpriseToEbitda": 17.462,
+      "profitMargins": 0.29691,
+      "operatingMargins": 0.31296,
+      "returnOnEquity": 0.53463,
+      "revenueGrowth": 0.118,
+      "earningsGrowth": 0.475,
+      "freeCashflow": 25475807232,
+      "operatingCashflow": 12307938304,
+      "totalCash": 8222952960,
+      "totalDebt": 17529788416,
+      "debtToEquity": 59.857,
+      "currentRatio": 1.075,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 44,
+      "targetMeanPrice": 83.24091,
+      "targetHighPrice": 126.0,
+      "targetLowPrice": 57.0,
+      "52WeekChange": -0.30334574,
+      "beta": 1.59,
+      "sharesOutstanding": 4106325903,
+      "dividendYield": 0.0,
+      "ticker": "NFLX",
+      "business_summary": "Netflix, Inc. provides entertainment services worldwide. The company offers television (TV) series, documentaries, feature films, games, and live programming across various genres and languages. It also provides members the ability to receive streaming content through a host of internet-connected devices, including TVs, digital video players, TV set-top boxes, and mobile devices. The company comprises a 55-acre film and television production lot in Studio City, Los Angeles. Netflix, Inc. was incorporated in 1997 and is headquartered in Los Gatos, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "NFLX",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "ABBV": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "AbbVie Inc.",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - General",
+      "country": "United States",
+      "website": "https://www.abbvie.com",
+      "marketCap": 517239865344,
+      "enterpriseValue": 587827904512,
+      "trailingPE": 50.278347,
+      "forwardPE": 18.036665,
+      "priceToSalesTrailing12Months": 7.8353057,
+      "priceToBook": -112.84998,
+      "enterpriseToEbitda": 18.456,
+      "profitMargins": 0.15666,
+      "operatingMargins": 0.36635,
+      "revenueGrowth": 0.103,
+      "earningsGrowth": 22.821,
+      "freeCashflow": 17693124608,
+      "operatingCashflow": 20088999936,
+      "totalCash": 10773999616,
+      "totalDebt": 81317003264,
+      "currentRatio": 0.87,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 28,
+      "targetMeanPrice": 318.64285,
+      "targetHighPrice": 350.0,
+      "targetLowPrice": 237.0,
+      "52WeekChange": 0.2676313,
+      "beta": 0.199,
+      "sharesOutstanding": 1767616306,
+      "dividendYield": 2.36,
+      "ticker": "ABBV",
+      "business_summary": "AbbVie Inc., a research-based biopharmaceutical company, engages in the research and development, manufacturing, commercializing, and sale of medicines and therapies worldwide. The company offers Skyrizi to treat autoimmune diseases; Rinvoq to treat inflammatory diseases; Imbruvica for the treatment of adult patients with blood cancers; Venclexta to treat blood cancers; Elahere to treat various cancer; and Epkinly to treat lymphoma; and Emrelis for the treatment of lung cancer. It also provides facial injectables, plastics and regenerative medicine, body contouring, and skincare products; botox Cosmetic for the treatment of glabellar lines, crow's feet, forehead lines, and platysma bands; Juvederm Collection to treat volume loss in the temples, undereye, cheeks, chin, lips and lower face; Vraylar to treat schizophrenia, bipolar disorder, and depressive disorder; Duodopa to treat Parkinson's disease; Ubrelvy to treat migraine; Qulipta for episodic and chronic migraine; and Vyalev for the treatment of motor fluctuations, as well as Botox Therapeutic to treat chronic migraine, overactive bladder, spasticity, cervical dystonia, and other conditions. In addition, the company offers Ozurdex for visual impairment; Lumigan/Ganfort and Alphagan/Combigan for the reduction of elevated intraocular pressure in patients with open angle glaucoma or ocular hypertension; and other eye care products, including Refresh/Optive, Xen, Durysta, and Restasis. Further, it provides Mavyret to treat chronic hepatitis C virus genotype 1-6 infection; Creon, a pancreatic enzyme therapy; and Linzess/Constella to treat irritable bowel syndrome with constipation and chronic idiopathic constipation. The company was incorporated in 2012 and is headquartered in North Chicago, Illinois.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "ABBV",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "JNJ": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Johnson & Johnson",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - General",
+      "country": "United States",
+      "website": "https://www.jnj.com",
+      "marketCap": 620508348416,
+      "enterpriseValue": 647931297792,
+      "trailingPE": 39.113808,
+      "forwardPE": 22.921984,
+      "priceToSalesTrailing12Months": 6.246624,
+      "priceToBook": 7.6102753,
+      "enterpriseToEbitda": 18.78,
+      "profitMargins": 0.16203,
+      "operatingMargins": 0.26588,
+      "returnOnEquity": 0.20018,
+      "revenueGrowth": 0.059,
+      "earningsGrowth": -0.959,
+      "freeCashflow": 18501875712,
+      "operatingCashflow": 26158999552,
+      "totalCash": 17227999232,
+      "totalDebt": 44650999808,
+      "debtToEquity": 54.767,
+      "currentRatio": 1.016,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 22,
+      "targetMeanPrice": 285.75635,
+      "targetHighPrice": 320.0,
+      "targetLowPrice": 220.0,
+      "52WeekChange": 0.24185777,
+      "beta": 0.204,
+      "sharesOutstanding": 2407310266,
+      "dividendYield": 2.08,
+      "ticker": "JNJ",
+      "business_summary": "Johnson & Johnson, together with its subsidiaries, engages in the research and development, manufacture, and sale of a range of products in the healthcare field worldwide. It operates in two segments, Innovative Medicine and MedTech. The Innovative Medicine segment offers products for various therapeutic areas, such as oncology, immunology, neuroscience, pulmonary hypertension, infectious diseases, and cardiovascular and metabolism distributed through retailers, wholesalers, distributors, hospitals, and healthcare professionals for prescription use. The MedTech segment provides a portfolio of products used in the surgery, orthopedic, cardiovascular, and vision fields distributed through wholesalers, hospitals and retailers, and used in the professional fields by physicians, nurses, hospitals, eye care professionals and clinics. This segment also offers products and enabling technologies that support joint reconstruction, trauma, spine, sports related injuries, and others, as well as open, laparoscopic, and robotic surgical procedures; instrumentation, energy devices, stapling systems, wound closure, biosurgery products, and digital and robotic technologies; breast aesthetics and reconstruction; contact lenses under the ACUVUE brand; intraocular lenses for cataract surgery, and other products used in cataract and refractive procedures under the TECNIS brand. The company was founded in 1886 and is based in New Brunswick, New Jersey.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "JNJ",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "HD": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "The Home Depot, Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Home Improvement Retail",
+      "country": "United States",
+      "website": "https://www.homedepot.com",
+      "marketCap": 331686084608,
+      "enterpriseValue": 391689076736,
+      "trailingPE": 23.083334,
+      "forwardPE": 21.219305,
+      "priceToSalesTrailing12Months": 1.9371697,
+      "priceToBook": 18.29389,
+      "enterpriseToEbitda": 15.814,
+      "profitMargins": 0.08375,
+      "operatingMargins": 0.11919,
+      "returnOnEquity": 0.94803,
+      "revenueGrowth": 0.049,
+      "earningsGrowth": 0.028,
+      "freeCashflow": 11576625152,
+      "operatingCashflow": 18843000832,
+      "totalCash": 1968000000,
+      "totalDebt": 61971001344,
+      "debtToEquity": 341.739,
+      "currentRatio": 1.084,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 32,
+      "targetMeanPrice": 375.65625,
+      "targetHighPrice": 420.0,
+      "targetLowPrice": 310.0,
+      "52WeekChange": -0.04331559,
+      "beta": 0.907,
+      "sharesOutstanding": 997852247,
+      "dividendYield": 2.8,
+      "ticker": "HD",
+      "business_summary": "The Home Depot, Inc. operates as a home improvement retailer in the United States and internationally. It sells various building materials, home improvement products, lawn and garden products, and décor products, as well as facilities maintenance, repair, and operations products. The company also offers installation services for flooring, water heaters, baths, garage doors, cabinets, cabinet makeovers, countertops, sheds, furnaces and central air systems, windows, and window coverings. In addition, it provides tool and equipment rental services. The company serves consumers, such as do-it-yourself homeowners and do-it-for-me customers; and professional renovators/remodelers, general contractors, homebuilders, maintenance professionals, handymen, property managers, building service contractors and specialty tradespeople, such as electricians, landscapers, insulation installers, plumbers, painters, pool contractors, roofers, and wallboard and ceiling installers. It sells its products through websites and its mobile applications, including homedepot.com; homedepot.ca and homedepot.com.mx; blinds.com, justblinds.com, and americanblinds.com for custom window coverings; constructionresourcesusa.com or design-oriented surfaces, appliances, and architectural specialty products; thecompanystore.com, an online site for textiles and décor products; hdsupply.com for maintenance, repair, and operations products and related services; and srsdistribution.com, heritagelandscapesupplygroup.com, heritagepoolsupplygroup.com, and gms.com for roofing and building materials, landscape, and pool products; and The Home Depot stores. The Home Depot, Inc. was incorporated in 1978 and is headquartered in Atlanta, Georgia.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "HD",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "PG": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "The Procter & Gamble Company",
+      "sector": "Consumer Defensive",
+      "industry": "Household & Personal Products",
+      "country": "United States",
+      "website": "https://www.pginvestor.com",
+      "marketCap": 409065553920,
+      "enterpriseValue": 433611538432,
+      "trailingPE": 26.57982,
+      "forwardPE": 23.724102,
+      "priceToSalesTrailing12Months": 4.652596,
+      "priceToBook": 7.5265474,
+      "enterpriseToEbitda": 17.284,
+      "profitMargins": 0.18229,
+      "operatingMargins": 0.24885,
+      "returnOnEquity": 0.29609,
+      "revenueGrowth": 0.04,
+      "earningsGrowth": 0.008,
+      "freeCashflow": 12652999680,
+      "operatingCashflow": 19914999808,
+      "totalCash": 15365000192,
+      "totalDebt": 38925000704,
+      "debtToEquity": 70.343,
+      "currentRatio": 0.722,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 23,
+      "targetMeanPrice": 181.3913,
+      "targetHighPrice": 205.0,
+      "targetLowPrice": 151.0,
+      "52WeekChange": 0.22079265,
+      "beta": 0.334,
+      "sharesOutstanding": 2317783143,
+      "dividendYield": 2.47,
+      "ticker": "PG",
+      "business_summary": "The Procter & Gamble Company provides branded consumer packaged goods worldwide. It operates through five segments: Beauty; Grooming; Health Care; Fabric & Home Care; and Baby, Feminine & Family Care. The company offers conditioners, shampoos, styling aids, and treatments under the Head & Shoulders, Herbal Essences, Pantene, and Rejoice brands; antiperspirants, deodorants, and personal cleansing products under the Native, Old Spice, Safeguard, and Secret brands; and facial moisturizers, cleaners, and treatments under the Olay and SK-II brands. It also provides blades, razors, shave products, appliances, and other grooming products under the Braun, Gillette, and Venus brands. In addition, the company offers toothbrushes, toothpastes, and other oral care products under the Crest and Oral-B brands; and gastrointestinal, pain relief, rapid diagnostics, respiratory, vitamins/minerals/supplements, and other personal health care products under the Metamucil, Neurobion, Pepto-Bismol, and Vicks brands. Further, it provides fabric enhancers, and laundry additives and detergents under the Ariel, Downy, Gain, and Tide brands; and air and dish care, P&G professional, and surface care under the Cascade, Dawn, Fairy, Febreze, Mr. Clean, and Swiffer brands. Additionally, the company offers baby wipes, taped diapers, and pants under the Luvs and Pampers brands; adult incontinence and menstrual care products under the Always, Always Discreet, and Tampax brands; and paper towels, tissues, and toilet papers under the Bounty, Charmin, and Puffs brands. It sells its products through mass merchandisers, social ecommerce channels, grocery and specialty beauty stores, membership club stores, drug and department stores, distributors, wholesalers, airport duty-free and high-frequency stores, pharmacies, electronics stores, and professional channels, as well as directly to consumers. The company was founded in 1837 and is headquartered in Cincinnati, Ohio.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "PG",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "BAC": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Bank of America Corporation",
+      "sector": "Financial Services",
+      "industry": "Banks - Diversified",
+      "country": "United States",
+      "website": "https://www.bankofamerica.com",
+      "marketCap": 327414939648,
+      "enterpriseValue": 290938912768,
+      "trailingPE": 11.324582,
+      "forwardPE": 9.211482,
+      "priceToSalesTrailing12Months": 2.8501844,
+      "priceToBook": 1.2087632,
+      "profitMargins": 0.28064,
+      "operatingMargins": 0.35306,
+      "returnOnEquity": 0.1073,
+      "revenueGrowth": 0.034,
+      "earningsGrowth": -0.125,
+      "operatingCashflow": 41369001984,
+      "totalCash": 820671021056,
+      "totalDebt": 759198973952,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 23,
+      "targetMeanPrice": 61.19565,
+      "targetHighPrice": 71.0,
+      "targetLowPrice": 54.0,
+      "52WeekChange": -0.14272809,
+      "beta": 1.187,
+      "sharesOutstanding": 6900209006,
+      "dividendYield": 2.7,
+      "ticker": "BAC",
+      "business_summary": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global Wealth & Investment Management (GWIM), Global Banking, and Global Markets. The Consumer Banking segment offers traditional and money market savings accounts, certificates of deposit and IRAs, checking accounts, and investment accounts and products; credit and debit cards; residential mortgages and home equity loans; and direct and indirect loans. The GWIM segment provides investment management, brokerage, banking, and trust and retirement products and services; wealth management solutions; and customized solutions, including specialty asset management services. The Global Banking segment offers lending products and services, including commercial loans, leases, commitment facilities, trade finance, and commercial real estate and asset-based lending; treasury solutions, and underwriting and advisory services. The Global Markets segment provides market-making, financing, securities clearing, settlement, and custody services; securities and derivative products; and risk management products using interest rate, equity, credit, currency and commodity derivatives, foreign exchange, fixed-income, and mortgage-related products. Bank of America Corporation was founded in 1784 and is based in Charlotte, North Carolina.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "BAC",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "KO": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "The Coca-Cola Company",
+      "sector": "Consumer Defensive",
+      "industry": "Beverages - Non-Alcoholic",
+      "country": "United States",
+      "website": "https://www.coca-colacompany.com",
+      "marketCap": 404679950336,
+      "enterpriseValue": 432723951616,
+      "trailingPE": 27.58651,
+      "forwardPE": 26.621275,
+      "priceToSalesTrailing12Months": 7.9265084,
+      "priceToBook": 10.828824,
+      "enterpriseToEbitda": 24.806,
+      "profitMargins": 0.28654,
+      "operatingMargins": 0.32172,
+      "returnOnEquity": 0.40592998,
+      "revenueGrowth": 0.074,
+      "earningsGrowth": 0.083,
+      "freeCashflow": 4349000192,
+      "operatingCashflow": 16227000320,
+      "totalCash": 16595000320,
+      "totalDebt": 42477998080,
+      "debtToEquity": 107.449,
+      "currentRatio": 1.377,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 25,
+      "targetMeanPrice": 101.04,
+      "targetHighPrice": 112.0,
+      "targetLowPrice": 88.0,
+      "52WeekChange": 0.34079242,
+      "beta": 0.262,
+      "sharesOutstanding": 4301902335,
+      "dividendYield": 2.25,
+      "ticker": "KO",
+      "business_summary": "The Coca-Cola Company, a beverage company, manufactures and sells various nonalcoholic beverages in the United States and internationally. The company provides Trademark Coca-Cola, sparkling soft drinks and flavors; water, sports, coffee, and tea; juice, value-added dairy, and plant-based beverages; and emerging beverages. It also offers beverage concentrates and syrups, as well as fountain syrups to fountain retailers comprising restaurants and convenience stores. The company sells its products under the Coca-Cola, Diet Coke/Coca-Cola Light, Coca-Cola Zero Sugar, caffeine free Diet Coke, Cherry Coke, Fanta, Sprite, Simply, Fanta Orange, Fanta Zero Orange, Fanta Zero Sugar, Fanta Apple, Sprite Zero Sugar, Simply Orange, Simply Apple, Simply Grapefruit, Fresca, Schweppes, Thums Up, Aquarius, Ayataka, BODYARMOR, Ciel, Costa, Crystal, Dasani, Fuze Tea, Georgia, glacéau smartwater, glacéau vitaminwater, Gold Peak, I LOHAS, Powerade, Topo Chico, Core Power, Del Valle, fairlife, innocent, Maaza, Minute Maid, Minute Maid Pulpy, Santa Clara, and dogadan brands. It operates through a network of independent bottling partners, distributors, wholesalers, and retailers, as well as through bottling and distribution operators. The Coca-Cola Company was founded in 1886 and is headquartered in Atlanta, Georgia.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "KO",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "CRM": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Salesforce, Inc.",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "country": "United States",
+      "website": "https://www.salesforce.com",
+      "marketCap": 124709314560,
+      "enterpriseValue": 159646318592,
+      "trailingPE": 13.963458,
+      "forwardPE": 9.729068,
+      "priceToSalesTrailing12Months": 2.752418,
+      "priceToBook": 3.0444415,
+      "enterpriseToEbitda": 12.192,
+      "profitMargins": 0.21209998,
+      "operatingMargins": 0.21486,
+      "returnOnEquity": 0.19033001,
+      "revenueGrowth": 0.134,
+      "earningsGrowth": 0.128,
+      "freeCashflow": 17157874688,
+      "operatingCashflow": 15068000256,
+      "totalCash": 7326000128,
+      "totalDebt": 42262999040,
+      "debtToEquity": 103.174,
+      "currentRatio": 0.73,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 53,
+      "targetMeanPrice": 240.59302,
+      "targetHighPrice": 325.0,
+      "targetLowPrice": 145.0,
+      "52WeekChange": -0.41152388,
+      "beta": 1.271,
+      "sharesOutstanding": 796000000,
+      "dividendYield": 1.12,
+      "ticker": "CRM",
+      "business_summary": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agentforce, which enables customers to build, deploy, and manage enterprise-grade, autonomous AI agents at scale, enabling humans and agents to work together; Agentforce Sales, an integrated platform that brings together the power of humans with AI agents to help sales teams for selling, managing, and automating entire sales processes; Agentforce Service, which enables companies in every industry to bring all of their customer, employee, IT, and field service needs onto one integrated AI-powered platform; Data 360, a data engine that gives AI agents their context and serves as the foundation for how customers unify service offerings, making their data actionable for both humans and agents; Informatica, an AI-powered data management platform that enables customers to discover, integrate, govern, and deliver trusted data at scale across hybrid and multi-cloud environments; and Slack, a conversational interface for the agentic enterprise where people and agents work together, connecting knowledge, actions, and data in real time. It also provides marketing platforms; commerce services, which empower shopping experiences across various customer touchpoints; integration and analytics solutions; Salesforce Starter, a suite for small and medium-sized businesses that brings sales, service, marketing, and commerce together; and a field service solution that enables companies to connect service agents, dispatchers, and mobile employees through one centralized platform to schedule and dispatch work, as well as track and manage jobs. It serves financial services, healthcare and life sciences, manufacturing, automotive, and government sectors. Salesforce, Inc. was incorporated in 1999 and is headquartered in San Francisco, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "CRM",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
   }
 }
