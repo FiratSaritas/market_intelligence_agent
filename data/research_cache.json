@@ -1188,5 +1188,597 @@
       "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
       "coverage": "SEC data unavailable"
     }
+  },
+  "CVX": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Chevron Corporation",
+      "sector": "Energy",
+      "industry": "Oil & Gas Integrated",
+      "country": "United States",
+      "website": "https://www.chevron.com",
+      "marketCap": 414348705792,
+      "enterpriseValue": 435616448512,
+      "trailingPE": 15.287977,
+      "forwardPE": 13.06537,
+      "priceToSalesTrailing12Months": 1.8238864,
+      "priceToBook": 2.1322207,
+      "enterpriseToEbitda": 7.499,
+      "profitMargins": 0.11873999,
+      "operatingMargins": 0.15043999,
+      "returnOnEquity": 0.13853,
+      "revenueGrowth": 0.348,
+      "earningsGrowth": 1.78,
+      "freeCashflow": 26048374784,
+      "operatingCashflow": 51949998080,
+      "totalCash": 12803999744,
+      "totalDebt": 33533999104,
+      "debtToEquity": 16.769,
+      "currentRatio": 1.342,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 25,
+      "targetMeanPrice": 241.52,
+      "targetHighPrice": 272.0,
+      "targetLowPrice": 202.0,
+      "52WeekChange": 0.38903236,
+      "beta": 0.486,
+      "sharesOutstanding": 1951253686,
+      "dividendYield": 3.39,
+      "ticker": "CVX",
+      "business_summary": "Chevron Corporation, through its subsidiaries, engages in the integrated energy and chemicals operations. It operates through Upstream and Downstream segments. The Upstream segment engages in the exploration for, development, production, and transportation of crude oil and natural gas; processing, liquefaction, transportation, and regasification of liquefied natural gas; transportation of crude oil through pipelines; transportation, storage, and marketing of natural gas; carbon capture and storage; and operation of a gas-to-liquids plant. The Downstream segment refines crude oil into petroleum products; markets crude oil, refined products, and lubricants; manufactures and markets renewable fuels; transports crude oil and refined products through pipeline, marine vessel, motor equipment, and rail car; and manufactures and markets commodity petrochemicals, plastics for industrial uses, and fuel and lubricant additives. The company operates in North America, South America, Europe, Africa, Asia, and Australia. The company was formerly known as ChevronTexaco Corporation and changed its name to Chevron Corporation in May 2005. Chevron Corporation was founded in 1879 and is headquartered in Houston, Texas.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "CVX",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "MRK": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Merck & Co., Inc.",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - General",
+      "country": "United States",
+      "website": "https://www.merck.com",
+      "marketCap": 341017427968,
+      "enterpriseValue": 386630025216,
+      "trailingPE": 138.33,
+      "forwardPE": 15.4300585,
+      "priceToSalesTrailing12Months": 5.061258,
+      "priceToBook": 7.6009674,
+      "enterpriseToEbitda": 13.11,
+      "profitMargins": 0.03641,
+      "operatingMargins": 0.35161,
+      "returnOnEquity": 0.05057,
+      "revenueGrowth": 0.047,
+      "earningsGrowth": -0.12,
+      "freeCashflow": 14024250368,
+      "operatingCashflow": 18702999552,
+      "totalCash": 9649999872,
+      "totalDebt": 53902999552,
+      "debtToEquity": 119.928,
+      "currentRatio": 1.352,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 26,
+      "targetMeanPrice": 161.38461,
+      "targetHighPrice": 186.0,
+      "targetLowPrice": 105.0,
+      "52WeekChange": 0.30238235,
+      "beta": 0.14,
+      "sharesOutstanding": 2465245688,
+      "dividendYield": 2.53,
+      "ticker": "MRK",
+      "business_summary": "Merck & Co., Inc. operates as a healthcare company worldwide. It offers human health pharmaceutical for various areas under the Keytruda, Keytruda Qlex, Welireg, Gardasil, ProQuad, M-M-R II, Varivax, Vaxneuvance, Capvaxive, RotaTeq, Pneumovax 23, Bridion, Prevymis, Dificid, Zerbaxa, Winrevair, Adempas/ Verquvo, Ohtuvayre, Lagevrio, Isentress/Isentress HD, Delstrigo, Pifeltro, Belsomra, Januvia, and Janumet brands. The company also provides veterinary pharmaceuticals, vaccines and health management solutions and services, such as livestock products under the Nuflor, Bovilis/Vista, Bovilis Cryptium, Banamine, Estrumate, Matrix, Resflor, Zuprevo, Revalor, Safe-Guard, M+Pac, Porcilis, Circumvent, Nobilis/Innovax, Paracox and Coccivac, Exzolt, Slice, Imvixa, Clynav, Aquavac/Norvax, Aquaflor, Flexolt brands; Allflex Livestock Intelligence solutions; and companion animal products under the Bravecto One-Month, Bravecto Injectable/Quantum, Bravecto TriUNO, Bravecto Plus, Sentinel Spectrum, Sentinel Flavor Tabs, Numelvi, Optimmune, Nobivac NXT, GilvetMab, Otomax, Mometamax, Mometamax Ultra, Posatex, Caninsulin/Vetsulin, Panacur, Safeguard, Regumate, Prestige, Scalibor/Exspot, Sure Petcare, and Home Again brands. It has development and commercialization agreement for three of Daiichi Sankyo's deruxtecan ADC candidates; AstraZeneca PLC to co-development and co-commercialize AstraZeneca's Lynparza products for multiple cancer types; licensed to develop, manufacture and commercialize LM-299, a novel investigational PD-1/VEGF bispecific antibody from LaNova; and collaboration agreement with Eisai Co., Ltd., Bayer AG, and Ridgeback Biotherapeutics LP, as well Moderna, Inc. Merck & Co., Inc. has strategic collaboration with Infinimmune, Inc. to discover and develop antibodies against multiple therapeutic targets. The company was founded in 1891 and is headquartered in Rahway, New Jersey.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "MRK",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "AMD": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Advanced Micro Devices, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "country": "United States",
+      "website": "https://www.amd.com",
+      "marketCap": 785477599232,
+      "enterpriseValue": 782480965632,
+      "trailingPE": 101.40812,
+      "forwardPE": 26.884565,
+      "priceToSalesTrailing12Months": 17.289747,
+      "priceToBook": 11.380782,
+      "enterpriseToEbitda": 70.222,
+      "profitMargins": 0.16769,
+      "operatingMargins": 0.17820999,
+      "returnOnEquity": 0.1196,
+      "revenueGrowth": 0.447,
+      "earningsGrowth": 0.938,
+      "freeCashflow": 7357125120,
+      "operatingCashflow": 9123000320,
+      "totalCash": 15776000000,
+      "totalDebt": 9210999808,
+      "debtToEquity": 13.469,
+      "currentRatio": 2.725,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 49,
+      "targetMeanPrice": 643.3347,
+      "targetHighPrice": 1250.0,
+      "targetLowPrice": 500.0,
+      "52WeekChange": 1.2313437,
+      "beta": 2.573,
+      "sharesOutstanding": 1655065573,
+      "dividendYield": 0.0,
+      "ticker": "AMD",
+      "business_summary": "Advanced Micro Devices, Inc. operates as a semiconductor company internationally. It operates in three segments: Data Center, Client and Gaming, and Embedded. The company offers artificial intelligence (AI) accelerators, microprocessors, and graphics processing units (GPUs) as standalone devices or as incorporated into accelerated processing units, chipsets, and data center and professional GPUs; and embedded processors and semi-custom system-on-chip (SoC) products, microprocessor and SoC development services and technology, data processing units, field programmable gate arrays (FPGA), system on modules, AI network interface cards, and adaptive SoC products. It provides processors under the AMD Ryzen, AMD Ryzen AI, AMD Ryzen PRO, AMD Ryzen Threadripper, AMD Ryzen Threadripper PRO, AMD Athlon, and AMD PRO A-Series brands; graphics under the AMD Radeon graphics and AMD Embedded Radeon graphics; professional graphics under the AMD Radeon Pro graphics brand; and AI and general-purpose compute infrastructure for hyperscale providers. The company offers data center graphics under the AMD Instinct accelerators and Radeon PRO V-series brands; server microprocessors under the AMD EPYC brand; low power solutions under the AMD Athlon, AMD Geode, AMD Ryzen, AMD EPYC, and AMD R-Series and G-Series brands; FPGA products under the Virtex-6, Virtex-7, Virtex UltraScale+, Kintex-7, Kintex UltraScale, Kintex UltraScale+, Artix-7, Artix UltraScale+, Spartan-6, and Spartan-7 brands; adaptive SOCs under the Zynq-7000, Zynq UltraScale+ MPSoC, Zynq UltraScale+ RFSoCs, Versal HBM, Versal Premium, Versal Prime, Versal AI Core, Versal AI Edge, Vitis, and Vivado brands; and compute and network acceleration board products under the Alveo and Pensando brands. It serves original equipment and design manufacturers, public cloud service providers, system integrators, distributors, and add-in-board manufacturers. The company was incorporated in 1969 and is headquartered in Santa Clara, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "AMD",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "TMUS": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "T-Mobile US, Inc.",
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "country": "United States",
+      "website": "https://www.t-mobile.com",
+      "marketCap": 182168403968,
+      "enterpriseValue": 296505638912,
+      "trailingPE": 16.583897,
+      "forwardPE": 12.080027,
+      "priceToSalesTrailing12Months": 1.9417627,
+      "priceToBook": 3.2461588,
+      "enterpriseToEbitda": 8.385,
+      "profitMargins": 0.120459996,
+      "operatingMargins": 0.22726,
+      "returnOnEquity": 0.19354,
+      "revenueGrowth": 0.074,
+      "earningsGrowth": 0.336,
+      "freeCashflow": 16360999936,
+      "operatingCashflow": 28717000704,
+      "totalCash": 5619999744,
+      "totalDebt": 118987997184,
+      "debtToEquity": 211.32,
+      "currentRatio": 0.91,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 24,
+      "targetMeanPrice": 222.625,
+      "targetHighPrice": 296.0,
+      "targetLowPrice": 170.0,
+      "52WeekChange": -0.14895397,
+      "beta": 0.349,
+      "sharesOutstanding": 1059272571,
+      "dividendYield": 2.71,
+      "ticker": "TMUS",
+      "business_summary": "T-Mobile US, Inc., together with its subsidiaries, provides wireless communications services in the United States, Puerto Rico, and the United States Virgin Islands. The company offers voice, messaging, and data services to postpaid, prepaid, and wholesale and other services customers. It also provides wireless devices, including smartphones, wearables, tablets, home broadband gateways, headsets, and other mobile communication devices, as well as accessories; financing through equipment installment plans; reinsurance for device insurance policies and extended warranty contracts. The company offers services under the T-Mobile, Metro by T-Mobile, and Mint Mobile brands through its owned and operated retail stores, customer care channels, national retailers, and its websites, as well as through T-Mobile, Metro by T-Mobile, and Mint Mobile apps. It also sells devices to dealers and other third-party distributors for resale through independent third-party retail outlets and various third-party websites. The company has 700 MHz wireless spectrum licenses. It has strategic partnership with Serve Robotics Inc. for the deployment and commercialization of physical AI. The company was founded in 1994 and is headquartered in Bellevue, Washington. T-Mobile US, Inc. operates as a subsidiary of Deutsche Telekom AG.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "TMUS",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "CSCO": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Cisco Systems, Inc.",
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "country": "United States",
+      "website": "https://www.cisco.com",
+      "marketCap": 522808033280,
+      "enterpriseValue": 540860383232,
+      "trailingPE": 35.268616,
+      "forwardPE": 21.921364,
+      "priceToSalesTrailing12Months": 7.807883,
+      "priceToBook": 10.111323,
+      "enterpriseToEbitda": 26.13,
+      "profitMargins": 0.22341,
+      "operatingMargins": 0.27172002,
+      "returnOnEquity": 0.3038,
+      "revenueGrowth": 0.244,
+      "earningsGrowth": 0.583,
+      "freeCashflow": 10410250240,
+      "operatingCashflow": 15322000384,
+      "totalCash": 15854000128,
+      "totalDebt": 31462000640,
+      "debtToEquity": 60.965,
+      "currentRatio": 0.961,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 24,
+      "targetMeanPrice": 129.04167,
+      "targetHighPrice": 160.0,
+      "targetLowPrice": 109.0,
+      "52WeekChange": 0.71268797,
+      "beta": 1.014,
+      "sharesOutstanding": 3942448184,
+      "dividendYield": 1.26,
+      "ticker": "CSCO",
+      "business_summary": "Cisco Systems, Inc. designs, develops, and sells technologies to power, help, secure, and draw insights from the internet in the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and China. The company provides data center switching; network security, identity and access management, and secure access service edge; identity and agentic security solutions; interconnects public and private wireline and mobile networks, delivering connectivity to campus, data center, and branch networks; WEBEX suite, collaboration devices, and contact center; communication platform as a service software, including perpetual licenses, subscription arrangements, and hardware solutions; network assurance and observability suite; accelerated issue resolution, software support, and hardware replacement; professional services, such as planning, design, implementation, and high-value consulting; service and support packages, financing, and managed network services; and regional, national, and international wireline carriers, webscale products, internet, and cable. It also provides wireless products, including indoor and outdoor coverage designed for seamless roaming use of voice, video, and data applications; end-to-end collaboration solutions through cloud, on-premise, or within hybrid cloud environments. In addition, it offers technical support services. The company serves businesses, public institutions, governments, and service providers. It sells its products and services directly, through systems integrators, service providers, and resellers, and distributors. It has a collaboration with NVIDIA Corporation to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. Cisco Systems, Inc. was incorporated in 1984 and is headquartered in San Jose, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "CSCO",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "ACN": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Accenture plc",
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "country": "Ireland",
+      "website": "https://www.accenture.com",
+      "marketCap": 134501457920,
+      "enterpriseValue": 142151172096,
+      "trailingPE": 16.196733,
+      "forwardPE": 14.565435,
+      "priceToSalesTrailing12Months": 1.7962816,
+      "priceToBook": 4.226122,
+      "enterpriseToEbitda": 10.443,
+      "profitMargins": 0.114779994,
+      "operatingMargins": 0.16476,
+      "returnOnEquity": 0.2672,
+      "revenueGrowth": 0.037,
+      "earningsGrowth": 0.148,
+      "freeCashflow": 9498833920,
+      "operatingCashflow": 11720971264,
+      "totalCash": 7394729984,
+      "totalDebt": 14512001024,
+      "debtToEquity": 43.047,
+      "currentRatio": 1.214,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 25,
+      "targetMeanPrice": 244.7636,
+      "targetHighPrice": 300.0,
+      "targetLowPrice": 205.0,
+      "52WeekChange": -0.16798115,
+      "beta": 1.017,
+      "sharesOutstanding": 589789314,
+      "dividendYield": 3.03,
+      "ticker": "ACN",
+      "business_summary": "Accenture plc provides consulting and managed services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It offers artificial intelligence and data; cloud consulting; cybersecurity consulting; digital engineering and manufacturing; ecosystem partners; emerging technology; finance and risk management consulting; infrastructure and capital projects; digital learning; supply chain consulting; technology consulting; sustainability consulting; and metaverse solutions, as well as customer services. The company also provides proprietary assets and platforms, such as GenWizard, SynOps and reinvention.AI to clients. It serves aerospace and defense, automotive, banking, capital markets, chemicals, communications and media, consumer goods and services, energy, health, high tech, industrial, insurance, life sciences, natural resources, private equity, public service, retail, software and platforms, travel, and utilities industries. Accenture plc was founded in 1951 and is based in Dublin, Ireland.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "ACN",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "LIN": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Linde plc",
+      "sector": "Basic Materials",
+      "industry": "Specialty Chemicals",
+      "country": "United Kingdom",
+      "website": "https://www.linde.com",
+      "marketCap": 234488512512,
+      "enterpriseValue": 257657323520,
+      "trailingPE": 33.916,
+      "forwardPE": 26.11304,
+      "priceToSalesTrailing12Months": 6.470791,
+      "priceToBook": 5.9481664,
+      "enterpriseToEbitda": 18.646,
+      "profitMargins": 0.19336,
+      "operatingMargins": 0.27565,
+      "returnOnEquity": 0.17723,
+      "revenueGrowth": 0.092,
+      "earningsGrowth": -0.105,
+      "freeCashflow": 4192624896,
+      "operatingCashflow": 10709999616,
+      "totalCash": 3947000064,
+      "totalDebt": 26702000128,
+      "debtToEquity": 65.135,
+      "currentRatio": 0.858,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 27,
+      "targetMeanPrice": 558.7185,
+      "targetHighPrice": 610.0,
+      "targetLowPrice": 420.0,
+      "52WeekChange": 0.19156468,
+      "beta": 0.663,
+      "sharesOutstanding": 459083779,
+      "dividendYield": 1.26,
+      "ticker": "LIN",
+      "business_summary": "Linde plc operates as an industrial gas company worldwide. The company offers atmospheric gases, including oxygen, nitrogen, argon, and rare gases; and process gases, such as hydrogen, helium, carbon dioxide, carbon monoxide, electronic gases, specialty gases, and acetylene. It also engages in the design and construction of turnkey process plants for third-party customers, as well as for its gas businesses, including air separation, hydrogen, synthesis, olefin, and natural gas plants. The company serves the healthcare, chemicals and energy, manufacturing, metals and mining, food and beverage, and electronics industries. It operates in the United States, Brazil, Mexico, Canada, Germany, the United Kingdom, Eastern Europe, China, Australia, South Korea, and India. Linde plc was founded in 1879 and is based in Woking, the United Kingdom.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "LIN",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "ADBE": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Adobe Inc.",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "country": "United States",
+      "website": "https://www.adobe.com",
+      "marketCap": 81023655936,
+      "enterpriseValue": 81595097088,
+      "trailingPE": 11.394635,
+      "forwardPE": 6.757829,
+      "priceToSalesTrailing12Months": 3.0412002,
+      "priceToBook": 6.6248727,
+      "enterpriseToEbitda": 7.996,
+      "profitMargins": 0.27374,
+      "operatingMargins": 0.35388002,
+      "returnOnEquity": 0.61327,
+      "revenueGrowth": 0.108,
+      "earningsGrowth": 0.078,
+      "totalCash": 5946999808,
+      "totalDebt": 6543000064,
+      "debtToEquity": 53.803,
+      "currentRatio": 0.801,
+      "recommendationKey": "hold",
+      "numberOfAnalystOpinions": 33,
+      "targetMeanPrice": 232.39455,
+      "targetHighPrice": 360.0,
+      "targetLowPrice": 140.0,
+      "52WeekChange": -0.40735078,
+      "beta": 1.394,
+      "sharesOutstanding": 389200000,
+      "dividendYield": 0.0,
+      "ticker": "ADBE",
+      "business_summary": "Adobe Inc. operates as a technology company worldwide. The Digital Media segment offers products and services that enable individuals, teams, and enterprises to create, publish, and promote content. This segment serves photographers, video editors, graphic and experience designers, game developers, content creators, students, marketers, business owners, knowledge workers, and consumers. The Digital Experience segment provides an integrated platform; and products, services, and solutions that enable brands and businesses to create, manage, execute, measure, monetize, and optimize customer experiences from analytics to commerce. This segment serves marketers, advertisers, agencies, publishers, merchandisers, merchants, web analysts, data scientists, developers, and executives across the C-suite. The Publishing and Advertising segment offers e-learning, technical document publishing, web conferencing, document and forms platform, web application development, printing, and Adobe Advertising solutions. It also provides consulting, training, customer management, technical support, and learning services. The company offers its solutions to enterprise customers, and businesses and consumers; and licenses its products to end-user customers through app stores and website at adobe.com. It markets and distributes its products through distributors, retailers, software developers, mobile app stores, systems integrators, independent software vendors, value-added resellers, and original equipment and hardware manufacturers. The company also provides an online visibility management and content marketing software-as-a-service platform. The company has a strategic alliance with HUMAIN for the development of generative AI models and AI-powered applications. The company was formerly known as Adobe Systems Incorporated and changed its name to Adobe Inc. in October 2018. Adobe Inc. was founded in 1982 and is headquartered in San Jose, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "ADBE",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "PEP": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "PepsiCo, Inc.",
+      "sector": "Consumer Defensive",
+      "industry": "Beverages - Non-Alcoholic",
+      "country": "United States",
+      "website": "https://www.pepsico.com",
+      "marketCap": 193659142144,
+      "enterpriseValue": 234326835200,
+      "trailingPE": 17.875473,
+      "forwardPE": 16.615047,
+      "priceToSalesTrailing12Months": 1.9712659,
+      "priceToBook": 8.695466,
+      "enterpriseToEbitda": 12.223,
+      "profitMargins": 0.11091,
+      "operatingMargins": 0.16046,
+      "returnOnEquity": 0.52187,
+      "revenueGrowth": 0.056,
+      "earningsGrowth": 0.174,
+      "freeCashflow": 9044249600,
+      "operatingCashflow": 14568999936,
+      "totalCash": 11162999808,
+      "totalDebt": 51881000960,
+      "debtToEquity": 230.716,
+      "currentRatio": 0.943,
+      "recommendationKey": "hold",
+      "numberOfAnalystOpinions": 22,
+      "targetMeanPrice": 141.54546,
+      "targetHighPrice": 165.0,
+      "targetLowPrice": 106.0,
+      "52WeekChange": -0.016014993,
+      "beta": 0.305,
+      "sharesOutstanding": 1362741092,
+      "dividendYield": 4.17,
+      "ticker": "PEP",
+      "business_summary": "PepsiCo, Inc. engages in the manufacture, marketing, distribution, and sale of various beverages and convenient foods worldwide. The company operates through six segments: PepsiCo Foods North America; PepsiCo Beverages North America; International Beverages Franchise; Europe, Middle East and Africa; Latin America Foods; and Asia Pacific Foods. It offers cereals, chips, dips, granola bars, oatmeal, pasta, rice, and syrups and mixes; refrigerated dips and spreads; beverage concentrates, fountain syrups, and finished goods; and ready-to-drink tea and coffee products. The company also provides SodaStream sparkling water makers and related products, as well as various dairy products under the Agusha, Chudo, and Domik v Derevne brands. It serves wholesale and other distributors, foodservice customers, grocery stores, drug stores, convenience stores, discount/dollar stores, mass merchandisers, membership stores, hard discounters, e-commerce retailers and authorized independent bottlers, and others through a network of direct-store-delivery, customer warehouse, and distributor networks, as well as directly to consumers through e-commerce platforms and retailers. PepsiCo, Inc. was founded in 1898 and is based in Purchase, New York.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "PEP",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "MCD": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "McDonald's Corporation",
+      "sector": "Consumer Cyclical",
+      "industry": "Restaurants",
+      "country": "United States",
+      "website": "https://www.mcdonalds.com",
+      "marketCap": 204187058176,
+      "enterpriseValue": 255931400192,
+      "trailingPE": 22.888052,
+      "forwardPE": 21.235264,
+      "priceToSalesTrailing12Months": 7.349617,
+      "priceToBook": -595.2778,
+      "enterpriseToEbitda": 16.977,
+      "profitMargins": 0.32377,
+      "operatingMargins": 0.46077,
+      "revenueGrowth": 0.011,
+      "earningsGrowth": 0.104,
+      "freeCashflow": 5669749760,
+      "operatingCashflow": 10951000064,
+      "totalCash": 1192999936,
+      "totalDebt": 54542999552,
+      "currentRatio": 1.234,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 30,
+      "targetMeanPrice": 298.7,
+      "targetHighPrice": 360.0,
+      "targetLowPrice": 230.0,
+      "52WeekChange": -0.06968528,
+      "beta": 0.399,
+      "sharesOutstanding": 705784744,
+      "dividendYield": 2.69,
+      "ticker": "MCD",
+      "business_summary": "McDonald's Corporation owns, operates, and franchises restaurants under the McDonald's brand in the United States and internationally. It offers food and beverages, including hamburgers and cheeseburgers, various chicken sandwiches, fries, shakes, frozen desserts, sundaes, soft serve cones, cookies, pies, soft drinks, coffee, and other beverages; and full or limited breakfast, as well as sells various other products during limited-time promotions. The company owns and operates franchised restaurants under various structures, including conventional franchise, developmental license, or affiliate. McDonald's Corporation was founded in 1940 and is based in Chicago, Illinois.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "MCD",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "TMO": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Thermo Fisher Scientific Inc.",
+      "sector": "Healthcare",
+      "industry": "Diagnostics & Research",
+      "country": "United States",
+      "website": "https://www.thermofisher.com",
+      "marketCap": 269166821376,
+      "enterpriseValue": 305278582784,
+      "trailingPE": 38.315666,
+      "forwardPE": 26.14455,
+      "priceToSalesTrailing12Months": 5.684501,
+      "priceToBook": 4.9152894,
+      "enterpriseToEbitda": 25.163,
+      "profitMargins": 0.14935,
+      "operatingMargins": 0.19062,
+      "returnOnEquity": 0.13379,
+      "revenueGrowth": 0.091,
+      "earningsGrowth": 0.087,
+      "freeCashflow": 6441625088,
+      "operatingCashflow": 9324000256,
+      "totalCash": 6061000192,
+      "totalDebt": 41370001408,
+      "debtToEquity": 75.362,
+      "currentRatio": 1.808,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 28,
+      "targetMeanPrice": 766.0064,
+      "targetHighPrice": 850.0,
+      "targetLowPrice": 590.0,
+      "52WeekChange": 0.24475706,
+      "beta": 0.841,
+      "sharesOutstanding": 370515868,
+      "dividendYield": 0.26,
+      "ticker": "TMO",
+      "business_summary": "Thermo Fisher Scientific Inc. provides life sciences solutions, analytical instruments, specialty diagnostics, and laboratory products and biopharma services internationally. It operates through four segments: Life Sciences Solutions, Analytical Instruments, Specialty Diagnostics, and Laboratory Products and Biopharma Services. The Life Sciences Solutions segment includes reagents, instruments, and consumables for biological and medical research; discovery and production of drugs and vaccines; and diagnosis of infections and diseases. Its Analytical Instruments segment provides instruments, consumables, software, and services for pharmaceutical, biotechnology, academic, government, environmental, and other research and industrial markets, as well as clinical laboratories. The Specialty Diagnostics segment offers clinical diagnostics products, such as liquid ready-to-use and lyophilized immunodiagnostic reagent kits, calibrators, controls, protein detection assays, and instruments; immunodiagnostic offerings comprising developing, manufacturing, and marketing of complete blood-test systems for the clinical diagnosis and monitoring of allergy, asthma and autoimmune diseases; microbiology offerings, such as dehydrated and prepared culture media, collection and transport systems, instrumentation and consumables to detect pathogens in blood, diagnostic and rapid direct specimen tests, quality-control products, and associated products; transplant diagnostics products, including human leukocyte antigen typing and testing for the organ transplant market; and healthcare market channel offerings. Its Laboratory Products and Biopharma Services segment provides laboratory products, research and safety market channel, and pharma services and clinical research. Thermo Fisher Scientific Inc. was founded in 1956 and is headquartered in Waltham, Massachusetts.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "TMO",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "WFC": {
+    "research_date": "2026-12-28",
+    "snapshot": {
+      "longName": "Wells Fargo & Company",
+      "sector": "Financial Services",
+      "industry": "Banks - Diversified",
+      "country": "United States",
+      "website": "https://www.wellsfargo.com",
+      "marketCap": 238707130368,
+      "enterpriseValue": 260944723968,
+      "trailingPE": 11.152875,
+      "forwardPE": 9.952179,
+      "priceToSalesTrailing12Months": 2.872114,
+      "priceToBook": 1.5044079,
+      "profitMargins": 0.2764,
+      "operatingMargins": 0.32911,
+      "returnOnEquity": 0.1291,
+      "revenueGrowth": 0.004,
+      "earningsGrowth": 0.127,
+      "operatingCashflow": 28906000384,
+      "totalCash": 461864009728,
+      "totalDebt": 463926001664,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 26,
+      "targetMeanPrice": 96.96154,
+      "targetHighPrice": 108.0,
+      "targetLowPrice": 79.0,
+      "52WeekChange": -0.15531105,
+      "beta": 0.917,
+      "sharesOutstanding": 3001850317,
+      "dividendYield": 2.51,
+      "ticker": "WFC",
+      "business_summary": "Wells Fargo & Company, a financial services company, provides diversified banking, investment, mortgage, and consumer and commercial finance products and services in the United States and internationally. It operates through four segments: Consumer Banking and Lending; Commercial Banking; Corporate and Investment Banking; and Wealth and Investment Management. The company's financial products and services includes checking and savings accounts, and credit and debit cards, as well as home, auto, personal, and small business lending services. It also provides personalized wealth management, brokerage, financial planning, lending, private banking, trust and fiduciary products and services; and financial solutions to private, family owned and public companies through products and services including banking and credit products across multiple industry sectors and municipalities, secured lending and lease products, and treasury management. In addition, it offers a suite of capital markets, banking, and financial products and services, such as corporate banking, investment banking, treasury management, commercial real estate lending and servicing, equity, and fixed income solutions, as well as sales, trading, and research capabilities services to corporate, commercial real estate, government, and institutional clients. Wells Fargo & Company was founded in 1852 and is headquartered in San Francisco, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "WFC",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
   }
 }
