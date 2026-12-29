@@ -3557,5 +3557,604 @@
       "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
       "coverage": "SEC data unavailable"
     }
+  },
+  "MU": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Micron Technology, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "country": "United States",
+      "website": "https://www.micron.com",
+      "marketCap": 805422104576,
+      "enterpriseValue": 773592645632,
+      "trailingPE": 6.4256716,
+      "forwardPE": 3.4317486,
+      "priceToSalesTrailing12Months": 4.397417,
+      "priceToBook": 4.3894186,
+      "enterpriseToEbitda": 4.964,
+      "profitMargins": 0.69306,
+      "operatingMargins": 0.79695,
+      "returnOnEquity": 1.04476,
+      "revenueGrowth": 3.663,
+      "earningsGrowth": 7.954,
+      "freeCashflow": 47328374784,
+      "operatingCashflow": 129511997440,
+      "totalCash": 74913996800,
+      "totalDebt": 4744000000,
+      "debtToEquity": 2.576,
+      "currentRatio": 4.108,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 46,
+      "targetMeanPrice": 1287.3696,
+      "targetHighPrice": 3000.0,
+      "targetLowPrice": 361.0,
+      "52WeekChange": 1.5501828,
+      "beta": 2.46,
+      "sharesOutstanding": 1130655076,
+      "dividendYield": 0.08,
+      "ticker": "MU",
+      "business_summary": "Micron Technology, Inc. engages in the provision of semiconductor memory and storage products in the United States, Taiwan, Mainland China, other Asia Pacific countries, Japan, Europe, and internationally. It operates through Cloud Memory Business Unit, Core Data Center Business Unit, Mobile and Client Business Unit, and Automotive and Embedded Business Unit segments. The company provides dynamic random access memory (DRAM) products, including High-Bandwidth Memory, doublie data rate, low-power DRAM, and graphics DRAM products; NAND products comprising solid state drives, managed NAND, and multi-chip packages; and NOR products. It also develops silicon carbide (SiC) solutions for advanced packaging. The company sells its products under the Micron brand name and private labels through its own direct sales force, sales or representative offices, as well as through distributors, retailers, and independent sales representatives. Micron Technology, Inc. was founded in 1978 and is headquartered in Boise, Idaho.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22MU%22+OR+%22Micron+Technology%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "MU",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "LRCX": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Lam Research Corporation",
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment & Materials",
+      "country": "United States",
+      "website": "https://www.lamresearch.com",
+      "marketCap": 226374762496,
+      "enterpriseValue": 228556423168,
+      "trailingPE": 27.007452,
+      "forwardPE": 14.766468,
+      "priceToSalesTrailing12Months": 8.664089,
+      "priceToBook": 16.276272,
+      "enterpriseToEbitda": 22.593,
+      "profitMargins": 0.3234,
+      "operatingMargins": 0.36951,
+      "returnOnEquity": 0.7012,
+      "revenueGrowth": 0.544,
+      "earningsGrowth": 0.766,
+      "freeCashflow": 4548759552,
+      "operatingCashflow": 7576345088,
+      "totalCash": 7437384192,
+      "totalDebt": 3735443968,
+      "debtToEquity": 26.857,
+      "currentRatio": 2.479,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 30,
+      "targetMeanPrice": 327.23334,
+      "targetHighPrice": 435.0,
+      "targetLowPrice": 204.0,
+      "52WeekChange": 0.06991601,
+      "beta": 2.052,
+      "sharesOutstanding": 1249171000,
+      "dividendYield": 0.71,
+      "ticker": "LRCX",
+      "business_summary": "Lam Research Corporation designs, manufactures, markets, refurbishes, and services semiconductor processing equipment used in the fabrication of integrated circuits in the United States, China, Korea, Taiwan, Japan, Southeast Asia, and Europe. The company offers ALTUS systems to deposit conformal or selective films for tungsten or molybdenum metallization applications; SABRE electrochemical deposition products for copper interconnect transition, which support copper damascene manufacturing; Striker single-wafer atomic layer deposition products for dielectric film solutions; and VECTOR plasma-enhanced chemical vapor deposition (CVD) products. It also provides Akara, a conductor etch system designed to enhance etch precision, selectivity, and defect control; Argos, Prevos, and Selis, which are selective etch systems used in the fabrication of advanced logic and memory devices that require precise control at nanoscale dimensions; Flex for dielectric etch applications; Vantex, a dielectric etch system that provides RF technology and repeatable wafer-to-wafer performance enabled by Equipment Intelligence solutions; Kiyo for conductor etch applications; Syndion for deep silicon etch; and Versys metal products for metal etch processes. In addition, the company offers Coronus bevel clean products to enhance die yield and Da Vinci, DV-Prime, EOS, and SP series products to address various wafer cleaning applications. Further, it provides Reliant deposition, etch, and clean products; Sense.i platform products; and customer service, spares, and upgrades. Lam Research Corporation was incorporated in 1980 and is headquartered in Fremont, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22LRCX%22+OR+%22Lam+Research+Corporation%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "LRCX",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "KLAC": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "KLA Corporation",
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment & Materials",
+      "country": "United States",
+      "website": "https://www.kla.com",
+      "marketCap": 181672034304,
+      "enterpriseValue": 185959415808,
+      "trailingPE": 34.59801,
+      "forwardPE": 19.781065,
+      "priceToSalesTrailing12Months": 12.524101,
+      "priceToBook": 27.858139,
+      "enterpriseToEbitda": 28.263,
+      "profitMargins": 0.3625,
+      "operatingMargins": 0.4264,
+      "returnOnEquity": 0.91382,
+      "revenueGrowth": 0.289,
+      "earningsGrowth": 0.388,
+      "freeCashflow": 2816840192,
+      "operatingCashflow": 4512427008,
+      "totalCash": 4741191168,
+      "totalDebt": 5992644096,
+      "debtToEquity": 91.864,
+      "currentRatio": 2.76,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 26,
+      "targetMeanPrice": 206.8077,
+      "targetHighPrice": 260.0,
+      "targetLowPrice": 145.0,
+      "52WeekChange": 0.13987052,
+      "beta": 1.513,
+      "sharesOutstanding": 1302962435,
+      "dividendYield": 0.65,
+      "ticker": "KLAC",
+      "business_summary": "KLA Corporation, together with its subsidiaries, provides process control and process-enabling solutions for manufacturing wafers, reticles/masks, chemicals/materials, integrated circuits (ICs), packaged ICs, and printed circuit boards. It operates through three segments: Semiconductor Process Control; Specialty Semiconductor Process; and PCB and Component Inspection. The company offers inspection and review tools to identify, locate, characterize, review, and analyze defects on various surfaces of patterned and unpatterned wafers; chemical process control equipment; wired and wireless sensor wafers and reticles; wafer defect inspection, review, and metrology systems; reticle inspection and metrology systems; wafer inspection and metrology systems; semiconductor software solutions; KLA Pro systems; and specialty semiconductor manufacturing, benchtop metrology, surface characterization, material strength characterization, and electrical property measurement products. It also provides etch, plasma dicing, deposition and other wafer processing technologies and solutions; direct imaging, inspection, optical shaping, inkjet, and additive printing, as well as computer-aided manufacturing and engineering solutions; and components. In addition, the company offers service programs. It serves semiconductor, and semiconductor-related and electronic device manufacturers. The company operates in China, Taiwan, Korea, North America, Japan, Europe, Israel, and rest of Asia. The company was formerly known as KLA-Tencor Corporation and changed its name to KLA Corporation in July 2019. KLA Corporation was incorporated in 1975 and is headquartered in Milpitas, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      }
+    ],
+    "sec": {
+      "ticker": "KLAC",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "SNPS": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Synopsys, Inc.",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "country": "United States",
+      "website": "https://www.synopsys.com",
+      "marketCap": 79856582656,
+      "enterpriseValue": 87225409536,
+      "trailingPE": 102.107056,
+      "forwardPE": 17.841824,
+      "priceToSalesTrailing12Months": 8.170342,
+      "priceToBook": 2.612035,
+      "enterpriseToEbitda": 35.424,
+      "profitMargins": 0.080819994,
+      "operatingMargins": 0.14455,
+      "returnOnEquity": 0.02678,
+      "revenueGrowth": 0.159,
+      "earningsGrowth": -0.649,
+      "freeCashflow": 3470326016,
+      "operatingCashflow": 3293604096,
+      "totalCash": 3599212032,
+      "totalDebt": 10822891520,
+      "debtToEquity": 35.358,
+      "currentRatio": 1.283,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 25,
+      "targetMeanPrice": 595.0676,
+      "targetHighPrice": 700.0,
+      "targetLowPrice": 475.0,
+      "52WeekChange": -0.11393285,
+      "beta": 1.201,
+      "sharesOutstanding": 190288762,
+      "dividendYield": 0.0,
+      "ticker": "SNPS",
+      "business_summary": "Synopsys, Inc. provides design IP solutions in the semiconductor and electronics industries. It operates through Design Automation and Design IP segments. The company offers Digital and Custom IC Design solutions that provides digital design implementation solutions; Verification solutions that offers virtual prototyping, static and formal verification, simulation, emulation, field programmable gate array (FPGA)-based prototyping, and debug solutions; FPGA design products that are programmed to perform specific functions; synopsys technology computer-aided design (TCAD), mask synthesis, and manufacturing analytic solutions; and AI-driven EDA solutions. It also provides Multiphysics Analysis solutions, including Multiphysics Fusion, which integrates silicon design automation; Totem-SC, a voltage drop and electromigration multiphysics sign-off solution; RedHawk-SC Electrothermal, a multiphysics simulation platform; PathFinder-SC, which identifies and isolates the root causes of design issues; Exalto, an extraction software solution; and VeloceRF, an inductive device synthesis and modeling tool. In addition, it offers pre-verified and silicon-proven IP solutions, logic libraries and embedded memories, security IP solutions, IP offerings for the automotive market, SOC infrastructure IP, data path and building block IP, and mathematical and floating-point components. Synopsys, Inc. has a strategic collaboration with Arm Holdings plc for development of AGI CPU that provides solutions across its full-stack design portfolio including EDA, interface IP, and hardware-assisted verification (HAV). It has a strategic partnership with OpenAI to revolutionize the design of semiconductors. Synopsys, Inc. has a strategic agreement with Amazon to accelerate Amazon's custom silicon innovation and advance the development of complex AI-powered products and cloud infrastructure. The company was incorporated in 1986 and is headquartered in Sunnyvale, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22SNPS%22+OR+%22Synopsys%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "SNPS",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "CDNS": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Cadence Design Systems, Inc.",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "country": "United States",
+      "website": "https://www.cadence.com",
+      "marketCap": 76557230080,
+      "enterpriseValue": 77661904896,
+      "trailingPE": 55.47117,
+      "forwardPE": 28.301418,
+      "priceToSalesTrailing12Months": 12.484675,
+      "priceToBook": 11.135411,
+      "enterpriseToEbitda": 34.975,
+      "profitMargins": 0.22514999,
+      "operatingMargins": 0.29937,
+      "returnOnEquity": 0.22869,
+      "revenueGrowth": 0.22,
+      "earningsGrowth": 0.0,
+      "freeCashflow": 1746447872,
+      "operatingCashflow": 1967931008,
+      "totalCash": 1543213056,
+      "totalDebt": 2812517120,
+      "debtToEquity": 40.908,
+      "currentRatio": 1.36,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 24,
+      "targetMeanPrice": 409.28458,
+      "targetHighPrice": 470.0,
+      "targetLowPrice": 300.0,
+      "52WeekChange": -0.11780733,
+      "beta": 1.114,
+      "sharesOutstanding": 274379000,
+      "dividendYield": 0.0,
+      "ticker": "CDNS",
+      "business_summary": "Cadence Design Systems, Inc. develops computational, AI-driven software, hardware, and silicon intellectual property products and solutions. The company offers functional verification services, such as Jasper, a formal verification platform; Xcelium, a parallel logic simulation platform; Verisium, a generative AI solution; Palladium, an enterprise emulation platform; and Protium, a prototyping platform for chip verification, as well as digital IC design and sign off products, including Innovus platform; and custom IC design and simulation product include Virtuoso, a platform to design and verify analog. It also provides Xcelium logic simulator and other front-end verification and virtual prototyping technologies; controllers and physical interfaces; PCI Express, universal accelerator and compute express links, and multiple memory interfaces; and Tensilica, a digital signal processor. In addition, the company's design IP portfolio includes serializer/deserializer, peripheral component interconnect, USB, and other standard protocols; and Secure-IC, a solution for embedded security IP. Additionally, it provides System Design and Analysis (SD&A) platform, a solution that enables end-to-end system-level design and verification across chips, packages, PCBs, and electronic systems; Allegro X and Orca X platforms for PCB and advanced packaging; Sigrity X for signal and power integrity; AIR for RF design; Fidelity for computational fluid dynamics; Celsius for thermal and airflow analysis; Clarity 3D solver for electromagnetic and power electronics analysis and simulation; Integrity 3D-IC solution for 3D-IC and multi-chiplet designs; the Optimality Intelligent System Explorer, Reality digital twin, and Millennium enterprise multiphasic platforms; Allegro system design platform; and molecular modeling and simulation solutions and services. The company has a strategic collaboration with NVIDIA. The company was incorporated in 1987 and is headquartered in San Jose, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22CDNS%22+OR+%22Cadence+Design+Systems%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "CDNS",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "ADI": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Analog Devices, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "country": "United States",
+      "website": "https://www.analog.com",
+      "marketCap": 173107068928,
+      "enterpriseValue": 181529509888,
+      "trailingPE": 35.126347,
+      "forwardPE": 18.117863,
+      "priceToSalesTrailing12Months": 11.404344,
+      "priceToBook": 5.1051235,
+      "enterpriseToEbitda": 23.061,
+      "profitMargins": 0.32923,
+      "operatingMargins": 0.38714,
+      "returnOnEquity": 0.14758,
+      "revenueGrowth": 0.422,
+      "earningsGrowth": 1.125,
+      "freeCashflow": 4429537280,
+      "operatingCashflow": 6185545216,
+      "totalCash": 5205701120,
+      "totalDebt": 11798792192,
+      "debtToEquity": 34.796,
+      "currentRatio": 1.845,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 32,
+      "targetMeanPrice": 441.65625,
+      "targetHighPrice": 575.0,
+      "targetLowPrice": 323.0,
+      "52WeekChange": 0.31879044,
+      "beta": 1.299,
+      "sharesOutstanding": 482676413,
+      "dividendYield": 1.21,
+      "ticker": "ADI",
+      "business_summary": "Analog Devices, Inc. design, manufacture, tests, and markets portfolio of solutions, including integrated circuits (ICs); software and subsystems; analog and mixed signal; and digital technologies products in the United States, rest of North and South America, Europe, Japan, China, and rest of Asia. The company provides data converter products, which translate real-world analog signals into digital data, as well as translates digital data into analog signals; power management and reference products for power conversion, driver monitoring, sequencing, and energy management applications in the automotive, communications, industrial, and consumer markets; and power ICs that include performance, integration, and software design simulation tools for accurate power supply designs. It offers amplifiers to condition analog signals; and radio frequency and microwave ICs to support cellular infrastructure; and micro-electro-mechanical systems technology solutions, including accelerometers used to sense acceleration, gyroscopes for sense rotation, inertial measurement units to sense multiple degrees of freedom, and broadband switches for radio and instrument systems, as well as isolators. In addition, the company provides digital signal processing and system products for numeric calculations. It serves clients in the industrial, automotive, consumer, instrumentation, aerospace, defense and healthcare, and communications markets through a direct sales force, third-party distributors, and independent sales representatives, as well as online. The company was incorporated in 1965 and is headquartered in Wilmington, Massachusetts.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "ADI",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "CRWD": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "CrowdStrike Holdings, Inc.",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "country": "United States",
+      "website": "https://www.crowdstrike.com",
+      "marketCap": 271180873728,
+      "enterpriseValue": 262710853632,
+      "trailingPE": 2192.75,
+      "forwardPE": 158.5407,
+      "priceToSalesTrailing12Months": 47.20031,
+      "priceToBook": 45.865437,
+      "enterpriseToEbitda": 1369.32,
+      "profitMargins": 0.01682,
+      "operatingMargins": -0.012560001,
+      "returnOnEquity": 0.02327,
+      "revenueGrowth": 0.283,
+      "freeCashflow": 2082280704,
+      "operatingCashflow": 2284250112,
+      "totalCash": 5366650880,
+      "totalDebt": 823556992,
+      "debtToEquity": 13.834,
+      "currentRatio": 1.59,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 50,
+      "targetMeanPrice": 257.894,
+      "targetHighPrice": 320.0,
+      "targetLowPrice": 174.0,
+      "52WeekChange": 1.1805184,
+      "beta": 1.168,
+      "sharesOutstanding": 1030596521,
+      "dividendYield": 0.0,
+      "ticker": "CRWD",
+      "business_summary": "CrowdStrike Holdings, Inc. provides cybersecurity solutions in the United States and internationally. Its unified platform provides cloud-delivered protection of endpoints, cloud workloads, identity, and data through a software as a service (SaaS) subscription-based model. The company offers corporate endpoint and cloud workload security, managed security, security and vulnerability management, IT operations management, identity protection, threat intelligence, data protection, SaaS security posture management, and AI powered workflow automation, and securing generative AI workload services, as well as security orchestration, automation, and response; and security information and event management, and log management services. It primarily sells subscriptions to its Falcon platform and cloud modules. The company has a strategic alliance with Cognizant Technology Solutions Corporation to help enterprises secure artificial intelligence across its lifecycle, from the AI agents and models to the foundational infrastructure that supports the entire AI ecosystem and with Snowflake to bring AI-native security and enterprise data at scale. Additionally, it has a partnership with Fortanix Inc. to combine its Falcon platform with Fortanix Confidential AI to provide an integrated solution for end-to-end AI security. The company was incorporated in 2011 and is headquartered in Austin, Texas.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "CRWD",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "FTNT": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Fortinet, Inc.",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "country": "United States",
+      "website": "https://www.fortinet.com",
+      "marketCap": 152826970112,
+      "enterpriseValue": 144753295360,
+      "trailingPE": 67.97713,
+      "forwardPE": 53.289986,
+      "priceToSalesTrailing12Months": 19.39207,
+      "priceToBook": 67.999344,
+      "enterpriseToEbitda": 52.565,
+      "profitMargins": 0.28959998,
+      "operatingMargins": 0.32911,
+      "returnOnEquity": 1.53077,
+      "revenueGrowth": 0.205,
+      "earningsGrowth": 0.387,
+      "freeCashflow": 2487812608,
+      "operatingCashflow": 3686899968,
+      "totalCash": 4799000064,
+      "totalDebt": 560499968,
+      "debtToEquity": 24.947,
+      "currentRatio": 1.397,
+      "recommendationKey": "hold",
+      "numberOfAnalystOpinions": 37,
+      "targetMeanPrice": 154.52081,
+      "targetHighPrice": 240.0,
+      "targetLowPrice": 110.0,
+      "52WeekChange": 1.5250902,
+      "beta": 1.013,
+      "sharesOutstanding": 734709741,
+      "dividendYield": 0.0,
+      "ticker": "FTNT",
+      "business_summary": "Fortinet, Inc. provides cybersecurity and convergence of networking and security solutions worldwide. The company offers FortiOS, a unified operating system designed to address cybersecurity threats; FortiASIC application-specific integrated circuit (ASIC)-based security processing units; FortiCloud, a private cloud software as a service platform; FortiAI, which provides a dual-layered defense across the Fortinet Security Fabric; FortiEndpoint, which converges secure connectivity, endpoint protection, and capabilities into a single agent; and OT Security, which protect the engineered systems that underpin infrastructure and supply chains. It also provides secure networking solutions that focus on the convergence of networking and security; network firewall solutions comprising FortiGate data centers, hyperscale, and distributed firewalls; wireless local area network solutions; and secure connectivity solutions. In addition, the company offers the Fortinet Unified Secure Access Service Edge solutions that include firewall, software-defined wide-area network, secure web gateway, cloud access services broker, data loss prevention, and zero trust network access; and web application firewalls, cloud network security with virtualized firewalls, cloud-native firewalls, cloud-native application protection, and code security. Further, it provides AI-driven security operation solutions, which include a suite of cybersecurity solutions, as well as FortiEDR, FortiXDR, FortiNDR, FortiSandbox, FortiDeceptor, FortiDLP, and FortiRecon. Additionally, the company offers FortiGuard Labs, a cybersecurity threat intelligence and research organization; FortiGuard and Other Security Services, a suite of AI-powered security capabilities that consists of FortiGuard application, content, device, NOC/SOC, and web security services; and FortiCare technical support services. Fortinet, Inc. was incorporated in 2000 and is headquartered in Sunnyvale, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "FTNT",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "PLTR": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Palantir Technologies Inc.",
+      "sector": "Technology",
+      "industry": "Software - Infrastructure",
+      "country": "United States",
+      "website": "https://www.palantir.com",
+      "marketCap": 502452518912,
+      "enterpriseValue": 488113111040,
+      "trailingPE": 137.1908,
+      "forwardPE": 81.26181,
+      "priceToSalesTrailing12Months": 68.93998,
+      "priceToBook": 44.739326,
+      "enterpriseToEbitda": 145.476,
+      "profitMargins": 0.50343,
+      "operatingMargins": 0.45638,
+      "returnOnEquity": 0.40907001,
+      "revenueGrowth": 0.959,
+      "earningsGrowth": 1.444,
+      "freeCashflow": 2652487680,
+      "operatingCashflow": 4097197056,
+      "totalCash": 10561530880,
+      "totalDebt": 225267008,
+      "debtToEquity": 1.986,
+      "currentRatio": 7.102,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 33,
+      "targetMeanPrice": 224.84454,
+      "targetHighPrice": 274.0,
+      "targetLowPrice": 80.0,
+      "52WeekChange": 0.14366293,
+      "beta": 1.637,
+      "sharesOutstanding": 2306705341,
+      "dividendYield": 0.0,
+      "ticker": "PLTR",
+      "business_summary": "Palantir Technologies Inc. builds and deploys software platforms for the intelligence community to assist in counterterrorism investigations and operations in the United States, the United Kingdom, and internationally. It provides Palantir Gotham integrates with other platforms for defense offerings which enables users to see, understand, and act in the modern battlespace; operations centers to the tactical edge; integrating data from domains and sensors in near real-time; and situational awareness and accelerating operational decision-making, as well as facilitates the hand-off between analysts and operational users, helping operators plan and execute real-world responses to threats that have been identified within the platform. It also offers Palantir Foundry, a platform that helps organizations operate by creating a central operating system for their data; and allows individual users to integrate and analyze the data they need in one place. In addition, it provides Palantir Apollo, a software that delivers software and updates across the business, as well as enables customers to deploy their software virtually in any environment; and Palantir Artificial Intelligence Platform that provides unified access to open-source, self-hosted, and commercial large language models (LLMs) that can transform structured and unstructured data into LLM-understandable objects and can turn organizations' actions and processes into tools for humans and LLM-driven agents. The company also has a strategic partnership with Ondas Inc. to develop and deploy AI-enabled operational capabilities to scale stratospheric, aerial, and land-based ISR missions. The company has a strategic collaboration with NVIDIA to deliver an intelligent engine for running NVIDIA AI and Nemotron open models in sovereign environments and with PwC to transform critical business operations and deliver measurable enterprise value. The company was incorporated in 2003 and is headquartered in Aventura, Florida.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "PLTR",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "APP": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "AppLovin Corporation",
+      "sector": "Communication Services",
+      "industry": "Advertising Agencies",
+      "country": "United States",
+      "website": "https://www.applovin.com",
+      "marketCap": 163653222400,
+      "enterpriseValue": 165691965440,
+      "trailingPE": 33.26195,
+      "forwardPE": 22.832489,
+      "priceToSalesTrailing12Months": 21.508148,
+      "priceToBook": 49.612293,
+      "enterpriseToEbitda": 27.414,
+      "profitMargins": 0.65887,
+      "operatingMargins": 0.77782995,
+      "returnOnEquity": 2.1008599,
+      "revenueGrowth": 0.555,
+      "earningsGrowth": 0.755,
+      "freeCashflow": 3718514688,
+      "operatingCashflow": 4903008768,
+      "totalCash": 3173731072,
+      "totalDebt": 3516135936,
+      "debtToEquity": 106.592,
+      "currentRatio": 3.805,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 34,
+      "targetMeanPrice": 491.27676,
+      "targetHighPrice": 655.0,
+      "targetLowPrice": 347.0,
+      "52WeekChange": -0.28059274,
+      "beta": 2.212,
+      "sharesOutstanding": 301258338,
+      "dividendYield": 0.0,
+      "ticker": "APP",
+      "business_summary": "AppLovin Corporation provides end-to-end artificial intelligence-powered advertising solutions for businesses in the United States and internationally. It operates through two segments, Advertising and Apps. The company offers Axon Ads Manager, a suite of marketing solutions that enables developers to automate, optimize, and manage marketing efforts; MAX, an in-app bidding technology that optimizes the value of a publisher's advertising inventory by running a real-time competitive auction; Adjust, a measurement and analytics marketing platform; and Wurl, a connected TV platform, which distributes streaming video for content companies, provides advertising and publishing solutions. It serves individuals, small and independent businesses, enterprises, advertisers and advertising networks, mobile app publishers, and indie studio developers. The company was incorporated in 2011 and is headquartered in Palo Alto, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "APP",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "ARM": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Arm Holdings plc",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "country": "United Kingdom",
+      "website": "https://www.arm.com",
+      "marketCap": 192375291904,
+      "enterpriseValue": 197097406464,
+      "trailingPE": 206.65517,
+      "forwardPE": 58.103794,
+      "priceToSalesTrailing12Months": 35.207775,
+      "priceToBook": 21.169197,
+      "enterpriseToEbitda": 174.778,
+      "profitMargins": 0.1713,
+      "operatingMargins": 0.1702,
+      "returnOnEquity": 0.11349,
+      "revenueGrowth": 0.271,
+      "earningsGrowth": -0.455,
+      "freeCashflow": 1137250048,
+      "operatingCashflow": 1734000000,
+      "totalCash": 3620999936,
+      "totalDebt": 500000000,
+      "debtToEquity": 5.502,
+      "currentRatio": 6.349,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 40,
+      "targetMeanPrice": 264.905,
+      "targetHighPrice": 500.0,
+      "targetLowPrice": 125.0,
+      "52WeekChange": 0.6878946,
+      "beta": 3.981,
+      "sharesOutstanding": 1070000000,
+      "dividendYield": 0.0,
+      "ticker": "ARM",
+      "business_summary": "Arm Holdings plc researches, develops, licenses, and markets central processing unit (CPU) intellectual property (IP), graphics processing unit IP, systems IP, compute subsystems (CSS), and associated software, tools and related services. The company provides a product portfolio, including CPU IP, GPU and neural processing unit (NPU) accelerators, system IP such as interconnects, compute platform products including pre-integrated CSSs, and development tools and software. The company serves semiconductor companies, original equipment manufacturers (OEMs), cloud service providers (CSPs), and organizations developing chips for end markets such as smartphones, consumer electronics, industrial IoT, embedded systems, cloud data centers, networking, automotive, and robotics. It provides its products and services in the United States, China, Japan, Taiwan, Korea, and internationally. The company was founded in 1990 and is based in Cambridge, United Kingdom. Arm Holdings plc operates as a subsidiary of SoftBank Group Corp.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "ARM",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "SMCI": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Super Micro Computer, Inc.",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "country": "United States",
+      "website": "https://www.supermicro.com",
+      "marketCap": 17364049920,
+      "enterpriseValue": 24113520640,
+      "trailingPE": 5.738562,
+      "forwardPE": 3.792624,
+      "priceToSalesTrailing12Months": 0.3216094,
+      "priceToBook": 1.4661843,
+      "enterpriseToEbitda": 5.298,
+      "profitMargins": 0.067719996,
+      "operatingMargins": 0.08326,
+      "returnOnEquity": 0.32368,
+      "revenueGrowth": 2.975,
+      "earningsGrowth": 5.813,
+      "freeCashflow": -8191506944,
+      "operatingCashflow": -6326384128,
+      "totalCash": 6912595968,
+      "totalDebt": 9178550272,
+      "debtToEquity": 57.12,
+      "currentRatio": 3.024,
+      "recommendationKey": "hold",
+      "numberOfAnalystOpinions": 15,
+      "targetMeanPrice": 43.06667,
+      "targetHighPrice": 65.0,
+      "targetLowPrice": 18.0,
+      "52WeekChange": -0.09848231,
+      "beta": 2.27,
+      "sharesOutstanding": 659227367,
+      "dividendYield": 0.0,
+      "ticker": "SMCI",
+      "business_summary": "Super Micro Computer, Inc., together with its subsidiaries, develops and sells server and storage solutions based on modular and open-standard architecture in the United States, Asia, Europe, and internationally. The company offers liquid and air-cooled AI servers for training and inferencing with integrated graphics processing units (GPUs) or PCIe based architectures; SuperBlade, MicroBlade, FlexTwin, GrandTwin, and BigTwin blade and multi-node systems; SuperStorage systems; Hyper, CloudDC, and WIO and rackmount systems; embedded (5G/IoT/Edge) systems; and MicroCloud server systems. It also provides workstations and networking devices; and modular server subsystems and accessories, including server boards, chassis, power supplies, and other accessories. In addition, the company offers remote system management solutions, such as Server Management suite comprising Supermicro Server Manager, Supermicro Power Management software, Supermicro Update Manager, SuperCloud Composer, SuperCloud Director, and SuperDoctor 5. Further, the company identifies service requirements; creates and executes project plans; conducts verification testing; offers training; and provides technical documentation. Additionally, it provides rack level services from design to deployment for full rack and cluster level deployments of AI and HPC datacenters; help desk services and on-site product support; and warranties, maintenance, and technical support services. The company serves enterprise data centers, cloud computing, artificial intelligence, 5G, and edge computing markets through direct and indirect sales force, distributors, value-added resellers, system integrators, and original equipment manufacturers. Super Micro Computer, Inc. has a strategic alliance with NetApp, Inc. Super Micro Computer, Inc. was incorporated in 1993 and is headquartered in San Jose, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "SMCI",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
   }
 }
