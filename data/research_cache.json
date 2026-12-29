@@ -1780,5 +1780,601 @@
       "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
       "coverage": "SEC data unavailable"
     }
+  },
+  "IBM": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "International Business Machines Corporation",
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "country": "United States",
+      "website": "https://www.ibm.com",
+      "marketCap": 266325606400,
+      "enterpriseValue": 323076587520,
+      "trailingPE": 24.043516,
+      "forwardPE": 21.253038,
+      "priceToSalesTrailing12Months": 3.8118393,
+      "priceToBook": 7.4944153,
+      "enterpriseToEbitda": 19.423,
+      "profitMargins": 0.15989,
+      "operatingMargins": 0.18383,
+      "returnOnEquity": 0.34769002,
+      "revenueGrowth": 0.047,
+      "earningsGrowth": 0.25,
+      "freeCashflow": 12354875392,
+      "operatingCashflow": 15831000064,
+      "totalCash": 11057999872,
+      "totalDebt": 67140001792,
+      "debtToEquity": 185.439,
+      "currentRatio": 0.855,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 24,
+      "targetMeanPrice": 276.35376,
+      "targetHighPrice": 345.0,
+      "targetLowPrice": 174.0,
+      "52WeekChange": -0.069372654,
+      "beta": 0.777,
+      "sharesOutstanding": 945120805,
+      "dividendYield": 2.38,
+      "ticker": "IBM",
+      "business_summary": "International Business Machines Corporation, together with its subsidiaries, provides integrated solutions and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through Software, Consulting, Infrastructure, and Financing segments. The Software segment offers hybrid cloud and AI platforms that allow clients to realize their digital and AI transformations across the applications, data, and environments in which they operate. The Consulting segment delivers strategy and technology services and intelligent operations, providing business transformation, technology implementation, managed services, application modernization, and AI-powered solutions. The Infrastructure segment provides on-premises and cloud-based server, and storage solutions, as well as life-cycle services for hybrid cloud infrastructure deployment. The Financing segment offers client and commercial financing, and facilitates IBM clients' acquisition of hardware, software, and services. It operates a data streaming platform. The company has partnerships with various companies, including hyperscalers, service providers, global system integrators, and software and hardware vendors that include Adobe, Amazon Web Services, Microsoft, Oracle, Salesforce, Samsung Electronics and SAP, and others. It also has a collaboration with Arm Holdings plc to develop new dual-architecture hardware for AI and data intensive workloads; partnership with three.ws to advance ai-powered 3d agent technology; and collaboration with Lightwell to help strengthen open source software supply chain. Additionally, it offers operational resilience, logistics, and future-ready technology to the UK Ministry of Defence through Team ORION. The company was formerly known as Computing-Tabulating-Recording Co. and changed its name to International Business Machines Corporation in 1924. International Business Machines Corporation was incorporated in 1911 and is headquartered in Armonk, New York.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22IBM%22+OR+%22International+Business+Machines+Corporation%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "IBM",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "GE": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "GE Aerospace",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "country": "United States",
+      "website": "https://www.geaerospace.com",
+      "marketCap": 371211042816,
+      "enterpriseValue": 382225022976,
+      "trailingPE": 41.05486,
+      "forwardPE": 38.443592,
+      "priceToSalesTrailing12Months": 7.0604653,
+      "priceToBook": 21.186012,
+      "enterpriseToEbitda": 32.905,
+      "profitMargins": 0.17313999,
+      "operatingMargins": 0.19681999,
+      "returnOnEquity": 0.50165004,
+      "revenueGrowth": 0.159,
+      "earningsGrowth": 0.089,
+      "freeCashflow": 6332375040,
+      "operatingCashflow": 9450999808,
+      "totalCash": 9802000384,
+      "totalDebt": 20587999232,
+      "debtToEquity": 115.989,
+      "currentRatio": 0.98,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 22,
+      "targetMeanPrice": 379.27274,
+      "targetHighPrice": 431.0,
+      "targetLowPrice": 245.0,
+      "52WeekChange": 0.15578663,
+      "beta": 1.365,
+      "sharesOutstanding": 1033351921,
+      "dividendYield": 0.52,
+      "ticker": "GE",
+      "business_summary": "General Electric Company, doing business as GE Aerospace, designs and produces commercial and defense aircraft engines, integrated engine components, electric power, and aircraft systems. The company operates through two segments, Commercial Engines & Services, and Defense & Propulsion Technologies. The Commercial Engines & Services segment designs, develops, manufactures, maintenance, repair, and overhaul (MRO) services of jet engines and sale of spare parts for commercial airframes, business aviation, and aeroderivative applications. The Defense & Propulsion Technologies designs, develops, manufactures, and services jet engines and avionics and power systems for governments, militaries, and commercial airframers, as well as MRO of engines and the sale of spare parts. This segment also offers aircraft components and systems, such as small turboprop engines, aeroengine mechanical transmissions, turbines, combustors and controls, additive manufacturing, propeller systems, ignition systems, sensors and engine accessories for fixed wing and rotorcraft applications for commercial and military end users under the Avio Aero, Unison, Dowty Propellers, and Colibrium Additive brands. The company operates in the United States, Europe, Asia, the Americas, the Middle East, and Africa. General Electric Company was incorporated in 1892 and is based in Evendale, Ohio.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22GE%22+OR+%22GE+Aerospace%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "GE",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "CAT": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Caterpillar Inc.",
+      "sector": "Industrials",
+      "industry": "Farm & Heavy Construction Machinery",
+      "country": "United States",
+      "website": "https://www.caterpillar.com",
+      "marketCap": 268292046848,
+      "enterpriseValue": 306390040576,
+      "trailingPE": 23.010597,
+      "forwardPE": 18.21412,
+      "priceToSalesTrailing12Months": 3.4496813,
+      "priceToBook": 12.488498,
+      "enterpriseToEbitda": 18.076,
+      "profitMargins": 0.15212,
+      "operatingMargins": 0.18761,
+      "returnOnEquity": 0.56135,
+      "revenueGrowth": 0.173,
+      "earningsGrowth": 0.461,
+      "freeCashflow": 3973250048,
+      "operatingCashflow": 14183999488,
+      "totalCash": 7102000128,
+      "totalDebt": 45200998400,
+      "debtToEquity": 210.413,
+      "currentRatio": 1.422,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 26,
+      "targetMeanPrice": 774.7604,
+      "targetHighPrice": 1013.0,
+      "targetLowPrice": 575.0,
+      "52WeekChange": 0.017576575,
+      "beta": 1.654,
+      "sharesOutstanding": 457594174,
+      "dividendYield": 1.11,
+      "ticker": "CAT",
+      "business_summary": "Caterpillar Inc. provides construction and mining equipment, off-highway diesel and natural gas engines, industrial gas turbines, and diesel-electric locomotives in the United States and internationally. The Construction Industries segment offers asphalt pavers, cold planers, compactors, forestry machines, material handlers, motor graders, pipelayers, road reclaimers, telehandlers, track-type tractors, and track and wheel excavators; backhoe, compact track, skid steer, track-type, and wheel loaders; and related parts and work tools. Its Resource Industries segment provides electric rope and hydraulic shovels, draglines, rotary drills, hard rock vehicles, mining trucks, wheel loaders, off-highway and articulated trucks, wide-body trucks, wheel tractor scrapers and dozers, and landfill and soil compactors; machinery components, and wear and maintenance components; and technology products and services for fleet management, equipment management analytics, autonomous machine capabilities, safety services, and mining performance solutions. The Energy & Transportation segment offers reciprocating engine powered generator sets; reciprocating engines, drivetrain, and integrated systems and solutions; centrifugal gas compressors and related services; and diesel-electric locomotive components, and other rail-related products. Its Financial Products segment provides operating and finance leases, revolving charge accounts, installment sale contracts, repair/rebuild financing, working capital loans, and wholesale financing; and insurance and risk management products and services. The All Other segment offers parts distribution; logistics and distribution services; electronics and control systems; dealer portfolio management; brand management and marketing strategy; and digital investment services. It also provides mining software solutions. The company was formerly known as Caterpillar Tractor Co. Caterpillar Inc. was incorporated in 1925 and is headquartered in Irving, Texas.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22CAT%22+OR+%22Caterpillar+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "CAT",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "QCOM": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "QUALCOMM Incorporated",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "country": "United States",
+      "website": "https://www.qualcomm.com",
+      "marketCap": 175918710784,
+      "enterpriseValue": 184229707776,
+      "trailingPE": 12.94567,
+      "forwardPE": 13.539454,
+      "priceToSalesTrailing12Months": 4.079747,
+      "priceToBook": 5.7974544,
+      "enterpriseToEbitda": 17.347,
+      "profitMargins": 0.31605,
+      "operatingMargins": 0.20849001,
+      "returnOnEquity": 0.52814996,
+      "revenueGrowth": -0.084,
+      "freeCashflow": 9107125248,
+      "operatingCashflow": 11144999936,
+      "totalCash": 7680999936,
+      "totalDebt": 15992000512,
+      "debtToEquity": 52.604,
+      "currentRatio": 1.859,
+      "recommendationKey": "hold",
+      "numberOfAnalystOpinions": 29,
+      "targetMeanPrice": 188.86208,
+      "targetHighPrice": 305.0,
+      "targetLowPrice": 100.0,
+      "52WeekChange": -0.049414754,
+      "beta": 1.728,
+      "sharesOutstanding": 1070000000,
+      "dividendYield": 2.23,
+      "ticker": "QCOM",
+      "business_summary": "QUALCOMM Incorporated engages in the development and commercialization of foundational technologies for the wireless industry in China, the United States, South Korea, and internationally. It operates through three segments: Qualcomm CDMA Technologies (QCT); Qualcomm Technology Licensing (QTL); and Qualcomm Strategic Initiatives (QSI). The QCT segment develops and supplies integrated circuits and system software with connectivity and computing technologies for use in mobile devices; automotive systems for connectivity, digital cockpit, and ADAS/AD; and IoT, including personal AI and compute devices and industrial, networking, and robotics products. The QTL segment grants licenses or provides rights to use portions of its intellectual property portfolio, which include various patent rights useful in the manufacture and sale of wireless products comprising products implementing LTE, and/or OFDMA-based 5G products and derivatives; and grants licenses to use cellular standard-essential patents, including 3G, 4G and 5G for cellular devices. The QSI segment invests in early-stage companies in various industries, including AI, automotive, consumer, enterprise, IoT, and data center, as well as non-marketable and marketable equity securities, and convertible debt instruments. It is also involved in Qualcomm government technologies and data center businesses; and modular businesses that provides software platforms, tools, and cloud-based services that enable developers and enterprises to build, deploy, and scale AI applications across heterogeneous computing environments. QUALCOMM Incorporated was incorporated in 1985 and is headquartered in San Diego, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "QCOM",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "INTU": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Intuit Inc.",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "country": "United States",
+      "website": "https://www.intuit.com",
+      "marketCap": 73750347776,
+      "enterpriseValue": 76293079040,
+      "trailingPE": 15.931703,
+      "forwardPE": 10.807156,
+      "priceToSalesTrailing12Months": 3.3649838,
+      "priceToBook": 4.0610495,
+      "enterpriseToEbitda": 10.601,
+      "profitMargins": 0.21969,
+      "operatingMargins": 0.29758,
+      "returnOnEquity": 0.25641,
+      "revenueGrowth": 0.121,
+      "earningsGrowth": 0.629,
+      "freeCashflow": 6919499776,
+      "operatingCashflow": 9262999552,
+      "totalCash": 5320999936,
+      "totalDebt": 7711000064,
+      "debtToEquity": 42.287,
+      "currentRatio": 1.445,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 32,
+      "targetMeanPrice": 355.4897,
+      "targetHighPrice": 670.0,
+      "targetLowPrice": 270.0,
+      "52WeekChange": -0.5781206,
+      "beta": 0.978,
+      "sharesOutstanding": 263469358,
+      "dividendYield": 1.94,
+      "ticker": "INTU",
+      "business_summary": "Intuit Inc. provides financial management, payments and capital, compliance, and marketing products and services in the United States. The company operates in two segments: Global Business Solutions and Consumer. Its Global Business Solutions segment provides QuickBooks services, which include financial and business management online services, desktop software, payroll solutions, time tracking, merchant payment processing and bill pay solutions, checking accounts, and financing services for small and mid-market businesses; and Mailchimp, a marketing automation and customer relationship management. The Consumer segment provides TurboTax, a do-it-yourself and assisted income tax preparation products and services; Credit Karma, a personal finance solution that provides recommendations for credit card, home, auto, and personal loan, and insurance products; online savings and checking accounts; and access to its credit scores and reports, credit and identity monitoring, credit report dispute, credit building tools, debt pay-down assistance, credit card rewards optimization, and connected account capabilities. This segment also offers ProTax offerings which include Lacerte, ProSeries, and ProFile desktop tax-preparation software products; and ProConnect Tax Online, electronic tax filing service, and bank products and related services. It sells products and services through direct sales channels, multichannel shop-and-buy experiences, online application stores, and partner and other channels. Intuit Inc. has a strategic collaboration with Aprio, LLP to develop AI-powered solutions designed to help identify tax planning opportunities, benchmark business performance, improve financial visibility, and support more informed decision-making across industries, including construction, dental, wealth management, and tax. Intuit Inc. was founded in 1983 and is headquartered in Mountain View, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22INTU%22+OR+%22Intuit+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "INTU",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "AMAT": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Applied Materials, Inc.",
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment & Materials",
+      "country": "United States",
+      "website": "https://www.appliedmaterials.com",
+      "marketCap": 239278899200,
+      "enterpriseValue": 237246906368,
+      "trailingPE": 24.087955,
+      "forwardPE": 12.25996,
+      "priceToSalesTrailing12Months": 6.946493,
+      "priceToBook": 9.198995,
+      "enterpriseToEbitda": 19.905,
+      "profitMargins": 0.29286,
+      "operatingMargins": 0.32944,
+      "returnOnEquity": 0.4337,
+      "revenueGrowth": 0.531,
+      "earningsGrowth": 0.433,
+      "freeCashflow": 2394249984,
+      "operatingCashflow": 8867999744,
+      "totalCash": 9338999808,
+      "totalDebt": 7306999808,
+      "debtToEquity": 27.99,
+      "currentRatio": 2.344,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 35,
+      "targetMeanPrice": 539.6857,
+      "targetHighPrice": 800.0,
+      "targetLowPrice": 370.0,
+      "52WeekChange": 0.13103974,
+      "beta": 1.711,
+      "sharesOutstanding": 787127571,
+      "dividendYield": 0.71,
+      "ticker": "AMAT",
+      "business_summary": "Applied Materials, Inc. provides materials engineering solutions, equipment, services, and software to the semiconductor and related industries in the United States, China, Korea, Taiwan, Japan, Southeast Asia, Europe, and internationally. The company operates through Semiconductor Systems and Applied Global Services (AGS) segments. The Semiconductor Systems segment includes semiconductor capital equipment to enable materials engineering steps, including etch, rapid thermal processing, deposition, chemical mechanical planarization, metrology and inspection, wafer packaging, and ion implantation. The AGS segment offers integrated solutions to optimize equipment and fab performance and productivity comprising spares, upgrades, services, and 200 millimeter and other equipment and factory automation software for semiconductor and other products. It serves manufacturers of semiconductor wafers and chips, and other electronic devices. Applied Materials, Inc. was incorporated in 1967 and is headquartered in Santa Clara, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22AMAT%22+OR+%22Applied+Materials%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "AMAT",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "TXN": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Texas Instruments Incorporated",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "country": "United States",
+      "website": "https://www.ti.com",
+      "marketCap": 269735854080,
+      "enterpriseValue": 275148865536,
+      "trailingPE": 38.28664,
+      "forwardPE": 25.07394,
+      "priceToSalesTrailing12Months": 12.989303,
+      "priceToBook": 14.063364,
+      "enterpriseToEbitda": 25.684,
+      "profitMargins": 0.34252998,
+      "operatingMargins": 0.41091,
+      "returnOnEquity": 0.39723998,
+      "revenueGrowth": 0.277,
+      "earningsGrowth": 0.77,
+      "freeCashflow": 4778625024,
+      "operatingCashflow": 9895999488,
+      "totalCash": 8142000128,
+      "totalDebt": 13555000320,
+      "debtToEquity": 70.654,
+      "currentRatio": 5.595,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 29,
+      "targetMeanPrice": 341.55173,
+      "targetHighPrice": 422.0,
+      "targetLowPrice": 278.0,
+      "52WeekChange": 0.67163754,
+      "beta": 1.393,
+      "sharesOutstanding": 913770316,
+      "dividendYield": 2.07,
+      "ticker": "TXN",
+      "business_summary": "Texas Instruments Incorporated designs, manufactures, and sells semiconductors to electronics designers and manufacturers in the United States, China, the rest of Asia, Europe, the Middle East, Africa, Japan, and internationally. It operates through Analog and Embedded Processing segments. The Analog segment offers power products to manage power requirements across various voltage levels, including battery-management solutions, DC/DC switching regulators, AC/DC and isolated controllers and converters, power switches, linear regulators, voltage references, multiphase controllers and power stages, and lighting products. This segment also provides signal chain products that sense, condition, and measure real-world signals and convert them into data to be transferred or converted for further processing and control, such as amplifiers, data converters, interface products, motor drives, clocks, and logic and sensing products. The Embedded Processing segment offers microcontrollers, processors, wireless connectivity, and radar products; and applications processors for specific computing activity. It also provides DLP products primarily for use in projecting high-definition images; calculators; and application-specific integrated circuits. Its products are used in various markets, such as industrial, automotive, personal electronics, communications equipment, enterprise systems, calculators, and others. The company markets and sells its semiconductor products through direct sales and distributors, as well as through its website. Texas Instruments Incorporated was founded in 1930 and is headquartered in Dallas, Texas.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22TXN%22+OR+%22Texas+Instruments+Incorporated%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "TXN",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "NOW": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "ServiceNow, Inc.",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "country": "United States",
+      "website": "https://www.servicenow.com",
+      "marketCap": 82638954496,
+      "enterpriseValue": 86446948352,
+      "trailingPE": 57.28058,
+      "forwardPE": 16.637308,
+      "priceToSalesTrailing12Months": 5.3553853,
+      "priceToBook": 6.3100333,
+      "enterpriseToEbitda": 26.722,
+      "profitMargins": 0.09364,
+      "operatingMargins": 0.12753999,
+      "returnOnEquity": 0.11846,
+      "revenueGrowth": 0.205,
+      "earningsGrowth": -0.442,
+      "freeCashflow": 5754250240,
+      "operatingCashflow": 5334000128,
+      "totalCash": 4607000064,
+      "totalDebt": 8415000064,
+      "debtToEquity": 64.256,
+      "currentRatio": 0.719,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 45,
+      "targetMeanPrice": 147.78311,
+      "targetHighPrice": 266.0,
+      "targetLowPrice": 70.0,
+      "52WeekChange": -0.48078662,
+      "beta": 1.019,
+      "sharesOutstanding": 1037917000,
+      "dividendYield": 0.0,
+      "ticker": "NOW",
+      "business_summary": "ServiceNow, Inc. provides cloud-based solution for digital workflows in the North America, Brazil, Europe, the Middle East and Africa, Asia Pacific, and internationally. The company provides asset management, integrated risk management, IT service management, Operational Technology management, Security Operations, strategic portfolio management, IT operations management products; customer service management product; field service management applications; and sales and order management services. It also offers human resources delivery; legal and contract operations; workplace service delivery products; app engine product; automation engine; platform privacy and security product; and source-to-pay operations. In addition, the company provides RaptorDB, a database built to manage workloads at scale; ServiceNow Impact that provides customers with software tools, guided plans, and AI-driven recommendations; customer support; and workflow data fabric. It serves government, financial services, healthcare and life science, manufacturing, Public Sector, retail, technology, and Telecom sectors through service providers and resale partners. The company has a strategic collaboration with Cohesity, Inc. to develop, operate, and safeguard autonomous AI agents and data with enterprise-grade reliability; and with ServiceNow to Advance Ai-Powered Solution for Mission-Critical Infrastructure Monitoring. The company was formerly known as Service-now.com and changed its name to ServiceNow, Inc. in May 2012. ServiceNow, Inc. has a strategic alliance with Accenture for integrated risk management and third-party risk management solutions, and with Tech Mahindra to validate and deliver production-ready, industry-specific enterprise AI and automation solutions at scale. ServiceNow, Inc. was founded in 2004 and is headquartered in Santa Clara, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      }
+    ],
+    "sec": {
+      "ticker": "NOW",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "PM": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Philip Morris International Inc.",
+      "sector": "Consumer Defensive",
+      "industry": "Tobacco",
+      "country": "United States",
+      "website": "https://www.pmi.com",
+      "marketCap": 289442332672,
+      "enterpriseValue": 332472352768,
+      "trailingPE": 27.10949,
+      "forwardPE": 20.62309,
+      "priceToSalesTrailing12Months": 6.709684,
+      "priceToBook": -36.46897,
+      "enterpriseToEbitda": 16.526,
+      "profitMargins": 0.24825001,
+      "operatingMargins": 0.41873002,
+      "revenueGrowth": 0.055,
+      "earningsGrowth": -0.048,
+      "freeCashflow": 11525125120,
+      "operatingCashflow": 15153999872,
+      "totalCash": 6693000192,
+      "totalDebt": 47730999296,
+      "currentRatio": 1.024,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 16,
+      "targetMeanPrice": 212.5,
+      "targetHighPrice": 240.0,
+      "targetLowPrice": 175.0,
+      "52WeekChange": 0.13850808,
+      "beta": 0.392,
+      "sharesOutstanding": 1558655629,
+      "dividendYield": 3.47,
+      "ticker": "PM",
+      "business_summary": "Philip Morris International Inc. operates as a tobacco company. The company offers cigarettes and smoke-free products, including heat-not-burn, e-vapor, and oral nicotine products under the IQOS, VEEV, and ZYN brands; and consumer accessories, such as lighters and matches. It also offers wellness products. The company was incorporated in 1987 and is headquartered in Stamford, Connecticut.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      }
+    ],
+    "sec": {
+      "ticker": "PM",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "ISRG": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Intuitive Surgical, Inc.",
+      "sector": "Healthcare",
+      "industry": "Medical Instruments & Supplies",
+      "country": "United States",
+      "website": "https://www.intuitive.com",
+      "marketCap": 151275307008,
+      "enterpriseValue": 147364413440,
+      "trailingPE": 52.769043,
+      "forwardPE": 34.978992,
+      "priceToSalesTrailing12Months": 13.065754,
+      "priceToBook": 9.461657,
+      "enterpriseToEbitda": 32.962,
+      "profitMargins": 0.25542,
+      "operatingMargins": 0.31702,
+      "returnOnEquity": 0.17932,
+      "revenueGrowth": 0.217,
+      "earningsGrowth": -0.236,
+      "freeCashflow": 3434800128,
+      "operatingCashflow": 4089499904,
+      "totalCash": 4042500096,
+      "totalDebt": 0,
+      "currentRatio": 3.327,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 32,
+      "targetMeanPrice": 488.62375,
+      "targetHighPrice": 685.0,
+      "targetLowPrice": 324.0,
+      "52WeekChange": -0.23830378,
+      "beta": 1.426,
+      "sharesOutstanding": 346643718,
+      "dividendYield": 0.0,
+      "ticker": "ISRG",
+      "business_summary": "Intuitive Surgical, Inc. develops, manufactures, and markets products that enable physicians and healthcare providers to enhance the quality of and access to minimally invasive care in the United States and internationally. It offers the da Vinci Surgical System that enables surgical procedures using a minimally invasive approach; and Ion endoluminal system, which extends its commercial offerings beyond surgery into diagnostic endoluminal procedures enabling minimally invasive biopsies in the lung. The company also provides a suite of stapling, energy, and core instrumentation for its multi-port da Vinci surgical systems; progressive learning pathways to support the use of its technology; infrastructure of customer service and support specialists, a complement of services to its customers, including installation, repair, maintenance, 24/7 technical support, and proactive system health monitoring; and integrated digital capabilities providing connected offerings, streamlining performance for hospitals with program-enhancing insights. It sells its products through direct sales organizations, such as capital and clinical sales teams. Intuitive Surgical, Inc. was incorporated in 1995 and is headquartered in Sunnyvale, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      }
+    ],
+    "sec": {
+      "ticker": "ISRG",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "DHR": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Danaher Corporation",
+      "sector": "Healthcare",
+      "industry": "Diagnostics & Research",
+      "country": "United States",
+      "website": "https://www.danaher.com",
+      "marketCap": 168214216704,
+      "enterpriseValue": 190326210560,
+      "trailingPE": 39.586094,
+      "forwardPE": 25.665276,
+      "priceToSalesTrailing12Months": 6.568815,
+      "priceToBook": 3.1365192,
+      "enterpriseToEbitda": 23.053,
+      "profitMargins": 0.16913,
+      "operatingMargins": 0.2197,
+      "returnOnEquity": 0.081920005,
+      "revenueGrowth": 0.083,
+      "earningsGrowth": 0.378,
+      "freeCashflow": 4746250240,
+      "operatingCashflow": 6858999808,
+      "totalCash": 5681999872,
+      "totalDebt": 27782000640,
+      "debtToEquity": 51.8,
+      "currentRatio": 1.634,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 23,
+      "targetMeanPrice": 263.56522,
+      "targetHighPrice": 310.0,
+      "targetLowPrice": 220.0,
+      "52WeekChange": 0.038416505,
+      "beta": 0.796,
+      "sharesOutstanding": 703530815,
+      "dividendYield": 0.67,
+      "ticker": "DHR",
+      "business_summary": "Danaher Corporation designs, manufactures, and markets professional, medical, research, and industrial products and services in the United States, China, and internationally. The company operates through Biotechnology, Life Sciences, and Diagnostics segments. The Biotechnology segment provides technologies, consumables, services, and solutions that advance, accelerate, and integrate the development and manufacture of therapeutics; cell line and cell culture media development services; cell culture media, process liquids and buffers for manufacturing, chromatography resins, filtration technologies, and aseptic fill finish; single-use hardware, consumables, and services, such as the design and installation of full manufacturing suites; lab filtration, separation, and purification; lab-scale protein purification and analytical tools; reagents, membranes, and services for diagnostic and assay development; and healthcare filtration solutions. The Life Sciences segment provides mass spectrometers; bioanalytical measurement systems; flow cytometry, genomics, lab automation, centrifugation, liquid handling automation instruments, antibodies and reagents, and particle counting and characterization; genome sample preparation; microscopes; protein consumables; filtration products; and genomic medicines, such as custom nucleic acid products, and plasmid DNA, RNA, and proteins under the ABCAM, ALDEVRON, BECKMAN COULTER, GENEDATA, IDT, LEICA MICROSYSTEMS, MOLECULAR DEVICES, PALL, PHENOMENEX, and SCIEX brands. The Diagnostics segment offers clinical instruments, consumables, software, and services that hospitals, physicians' offices, reference laboratories and other critical care settings use to diagnose disease and make treatment decisions. The company was formerly known as Diversified Mortgage Investors, Inc. and changed its name to Danaher Corporation in 1984. Danaher Corporation was incorporated in 1969 and is headquartered in Washington, the District Of Columbia.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22DHR%22+OR+%22Danaher+Corporation%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "DHR",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "VZ": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Verizon Communications Inc.",
+      "sector": "Communication Services",
+      "industry": "Telecom Services",
+      "country": "United States",
+      "website": "https://www.verizon.com",
+      "marketCap": 212742242304,
+      "enterpriseValue": 404807221248,
+      "trailingPE": 13.027919,
+      "forwardPE": 9.667322,
+      "priceToSalesTrailing12Months": 1.5262704,
+      "priceToBook": 2.0072737,
+      "enterpriseToEbitda": 7.772,
+      "profitMargins": 0.1178,
+      "operatingMargins": 0.23365,
+      "returnOnEquity": 0.15787,
+      "revenueGrowth": 0.015,
+      "earningsGrowth": 0.068,
+      "freeCashflow": 15992750080,
+      "operatingCashflow": 39049998336,
+      "totalCash": 4535000064,
+      "totalDebt": 195294003200,
+      "debtToEquity": 182.021,
+      "currentRatio": 0.626,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 22,
+      "targetMeanPrice": 50.31818,
+      "targetHighPrice": 56.0,
+      "targetLowPrice": 40.0,
+      "52WeekChange": 0.2670455,
+      "beta": 0.238,
+      "sharesOutstanding": 4144598336,
+      "dividendYield": 5.52,
+      "ticker": "VZ",
+      "business_summary": "Verizon Communications Inc., through its subsidiaries, engages in the provision of communications, technology, information, and streaming products and services to consumers, businesses, and governmental entities worldwide. It operates in two segments, Verizon Consumer Group (Consumer) and Verizon Business Group (Business). The Consumer segment provides wireless services across the wireless networks in the United States under the Verizon and TracFone brands and through wholesale and other arrangements; and fixed wireless access (FWA) broadband through its wireless networks, as well as related equipment and devices, such as smartphones, tablets, smartwatches, and other wireless-enabled connected devices. The segment also offers wireline services in the Mid-Atlantic and Northeastern United States, as well as Washington D.C. through its fiber-optic network, Verizon Fios product portfolio, and a copper-based network. The Business segment provides wireless and wireline communications services and products, including FWA and wireline broadband, advanced communication services, corporate networking, security and managed network, local and long-distance voice, and network access services to deliver various IoT services and products to businesses, government customers, and wireless and wireline carriers in the United States and internationally. The company distributes its products and services through direct channels, company-operated stores, digital and omnichannel platforms, indirect agents, business solution resellers, and national retailers. The company was formerly known as Bell Atlantic Corporation and changed its name to Verizon Communications Inc. in June 2000. Verizon Communications Inc. was incorporated in 1983 and is headquartered in New York, New York.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+      }
+    ],
+    "sec": {
+      "ticker": "VZ",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
   }
 }
