@@ -2376,5 +2376,595 @@
       "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
       "coverage": "SEC data unavailable"
     }
+  },
+  "AXP": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "American Express Company",
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "country": "United States",
+      "website": "https://www.americanexpress.com",
+      "marketCap": 205765574656,
+      "enterpriseValue": 222288592896,
+      "trailingPE": 17.287886,
+      "forwardPE": 15.187322,
+      "priceToSalesTrailing12Months": 2.8244328,
+      "priceToBook": 5.751935,
+      "profitMargins": 0.16823,
+      "operatingMargins": 0.19356,
+      "returnOnEquity": 0.35933998,
+      "revenueGrowth": 0.113,
+      "earningsGrowth": 0.309,
+      "operatingCashflow": 17625999360,
+      "totalCash": 43463000064,
+      "totalDebt": 59986001920,
+      "debtToEquity": 167.573,
+      "currentRatio": 1.578,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 24,
+      "targetMeanPrice": 364.29,
+      "targetHighPrice": 425.0,
+      "targetLowPrice": 329.0,
+      "52WeekChange": -0.1829372,
+      "beta": 1.072,
+      "sharesOutstanding": 670552018,
+      "dividendYield": 1.24,
+      "ticker": "AXP",
+      "business_summary": "American Express Company, together with its subsidiaries, operates as an integrated payments company in the United States, Europe, the Middle East and Africa, the Asia Pacific, Australia, New Zealand, Latin America, Canada, the Caribbean, and internationally. It operates through four segments: U.S. Consumer Services, Commercial Services, International Card Services, and Global Merchant and Network Services. The company offers credit and charge cards and complementary products and services, including travel, dining, and lifestyle and expense management products and services; and banking and other payment and financing products and services, including deposits and non-card lending. It also provides merchant acquisition and processing, servicing and settlement, fraud prevention, and point-of-sale marketing and information products and services, as well as network services. The company offers its products and services to consumers, small businesses, mid-sized companies, and large corporations through mobile and online applications, affiliate marketing, customer referral programs, third-party service providers and business partners, in-house sales teams, direct mail, telephone, and direct response advertising. American Express Company was founded in 1850 and is headquartered in New York, New York.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22AXP%22+OR+%22American+Express+Company%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "AXP",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "DIS": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "The Walt Disney Company",
+      "sector": "Communication Services",
+      "industry": "Entertainment",
+      "country": "United States",
+      "website": "https://thewaltdisneycompany.com",
+      "marketCap": 231096418304,
+      "enterpriseValue": 279408410624,
+      "trailingPE": 24.031971,
+      "forwardPE": 15.73576,
+      "priceToSalesTrailing12Months": 2.258036,
+      "priceToBook": 2.1034467,
+      "enterpriseToEbitda": 12.386,
+      "profitMargins": 0.09672,
+      "operatingMargins": 0.16565001,
+      "returnOnEquity": 0.09127,
+      "revenueGrowth": 0.155,
+      "earningsGrowth": 1.073,
+      "freeCashflow": 7451375104,
+      "operatingCashflow": 19270000640,
+      "totalCash": 6679000064,
+      "totalDebt": 47886000128,
+      "debtToEquity": 40.34,
+      "currentRatio": 0.741,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 32,
+      "targetMeanPrice": 139.89531,
+      "targetHighPrice": 195.0,
+      "targetLowPrice": 86.0,
+      "52WeekChange": 0.193362,
+      "beta": 1.353,
+      "sharesOutstanding": 1708029668,
+      "dividendYield": 1.48,
+      "ticker": "DIS",
+      "business_summary": "The Walt Disney Company operates as an entertainment company in Americas, Europe, and the Asia Pacific. It operates in three segments: Entertainment, Sports, and Experiences. It produces and distributes film and television content under the ABC Television Network, Disney, Freeform, FX, Fox, National Geographic, and Star brand television channels, as well as ABC television stations and A+E television networks; and produces original content under the Disney Branded Television, FX Productions, Lucasfilm, Marvel, National Geographic Studios, Pixar, Searchlight Pictures, Twentieth Century Studios, 20th Television, and Walt Disney Pictures banners. It provides consumer streaming services through Disney+, Disney+ Hotstar, and Hulu; sports-related video streaming content through ESPN, ESPN on ABC, ESPN+ DTC, and Star; sale/licensing of film and episodic content to television and video-on-demand services; theatrical, home entertainment, and music distribution services; DVD and Blu-ray discs, electronic home video licenses, and VOD rental services; staging and licensing of live entertainment events; and post-production services. Further, it licenses its intellectual property (IP) to a third party that owns and operates Tokyo Disney Resort; licenses trade names, characters, visual, literary, and other IP for use on merchandise, published materials, and games; operates a direct-to-home satellite distribution platform; sells branded merchandise through retail, online, and wholesale businesses; and publishes books, comic books, and magazines. The company has strategic alliance with Adobe to support Disney innovation with new AI-powered tools. The company was founded in 1923 and is based in Burbank, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "DIS",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "UBER": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Uber Technologies, Inc.",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "country": "United States",
+      "website": "https://www.uber.com",
+      "marketCap": 124269920256,
+      "enterpriseValue": 133242912768,
+      "trailingPE": 36.66265,
+      "forwardPE": 13.820762,
+      "priceToSalesTrailing12Months": 2.198456,
+      "priceToBook": 4.487208,
+      "enterpriseToEbitda": 17.015,
+      "profitMargins": 0.061300002,
+      "operatingMargins": 0.12444,
+      "returnOnEquity": 0.123339996,
+      "revenueGrowth": 0.096,
+      "earningsGrowth": -0.92,
+      "freeCashflow": 7413499904,
+      "operatingCashflow": 10734999552,
+      "totalCash": 10067999744,
+      "totalDebt": 17737000960,
+      "debtToEquity": 61.24,
+      "currentRatio": 1.232,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 46,
+      "targetMeanPrice": 94.67217,
+      "targetHighPrice": 150.0,
+      "targetLowPrice": 46.0,
+      "52WeekChange": -0.2433129,
+      "beta": 1.292,
+      "sharesOutstanding": 2041898070,
+      "dividendYield": 0.0,
+      "ticker": "UBER",
+      "business_summary": "Uber Technologies, Inc. develops and operates proprietary technology applications in the United States, Canada, Latin America, Europe, the Middle East, Africa, and the Asia Pacific. The company operates through three segments: Mobility, Delivery, and Freight. The Mobility segment connects consumers with a range of transportation modalities, such as ridesharing, carsharing, micromobility, rentals, public transit, taxis, and other modalities; and offers riders in a variety of vehicle types, as well as financial partnerships products and advertising services. The Delivery segment allows consumers to search for and discover restaurants to grocery, alcohol, convenience, and other retailers, as well as order a meal or other items, and either pick-up at the restaurant or have it delivered; and provides Uber direct, a white-label delivery-as-a-service for retailers and restaurants, as well as advertising services. The Freight segment manages transportation and logistics networks, which connects shippers and carriers in digital marketplace, including carriers upfronts, pricing, and shipment booking; and offers on-demand platform to automate logistics end-to-end transactions for small-and medium-sized businesses to global enterprises. Uber Technologies, Inc. has strategic partnership with Mews to embed ride booking, real-time tracking and integrated billing directly into the Mews platform. The company was formerly known as Ubercab, Inc. and changed its name to Uber Technologies, Inc. in February 2011. Uber Technologies, Inc. was founded in 2009 and is headquartered in San Francisco, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22UBER%22+OR+%22Uber+Technologies%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "UBER",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "BKNG": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Booking Holdings Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Travel Services",
+      "country": "United States",
+      "website": "https://www.bookingholdings.com",
+      "marketCap": 112730234880,
+      "enterpriseValue": 117720236032,
+      "trailingPE": 16.298925,
+      "forwardPE": 12.39239,
+      "priceToSalesTrailing12Months": 4.008044,
+      "priceToBook": -10.86595,
+      "enterpriseToEbitda": 11.973,
+      "profitMargins": 0.25521,
+      "operatingMargins": 0.32845002,
+      "revenueGrowth": -0.013,
+      "earningsGrowth": 0.068,
+      "freeCashflow": 7609124864,
+      "operatingCashflow": 9560999936,
+      "totalCash": 15813999616,
+      "totalDebt": 20803999744,
+      "currentRatio": 1.115,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 35,
+      "targetMeanPrice": 213.42857,
+      "targetHighPrice": 267.0,
+      "targetLowPrice": 150.0,
+      "52WeekChange": -0.29704684,
+      "beta": 1.138,
+      "sharesOutstanding": 743701257,
+      "dividendYield": 1.11,
+      "ticker": "BKNG",
+      "business_summary": "Booking Holdings Inc., together with its subsidiaries, provides online and traditional travel and restaurant reservations and related services in the United States, the Netherlands, the United Kingdom, and internationally. The company operates Booking.com, which offers online accommodation reservations; and Priceline, which provides discount travel reservations services, as well as online accommodation, flight, rental car reservation services, vacation packages, cruises, activity, and affiliate programs. It also operates Agoda that offers online accommodation reservation, flight, ground transportation, and attractions. In addition, the company operates KAYAK, an online meta-search service that allows consumers to search and compare travel itineraries and prices; and OpenTable for booking online restaurant reservations, as well as reservation management services to restaurants. Further, it offers travel-related insurance products, payment facilitation, and restaurant management services to consumers, travel service providers, and restaurants; and advertising services. The company was formerly known as The Priceline Group Inc. and changed its name to Booking Holdings Inc. in February 2018. Booking Holdings Inc. was founded in 1997 and is headquartered in Norwalk, Connecticut.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "BKNG",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "SPGI": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "S&P Global Inc.",
+      "sector": "Financial Services",
+      "industry": "Financial Data & Stock Exchanges",
+      "country": "United States",
+      "website": "https://www.spglobal.com",
+      "marketCap": 136426938368,
+      "enterpriseValue": 153036947456,
+      "trailingPE": 28.112307,
+      "forwardPE": 23.446426,
+      "priceToSalesTrailing12Months": 8.373346,
+      "priceToBook": 6.921708,
+      "enterpriseToEbitda": 18.212,
+      "profitMargins": 0.30602,
+      "operatingMargins": 0.44092998,
+      "returnOnEquity": 0.17875999,
+      "revenueGrowth": 0.068,
+      "earningsGrowth": 0.101,
+      "freeCashflow": 6038875136,
+      "operatingCashflow": 5830000128,
+      "totalCash": 2440999936,
+      "totalDebt": 13582999552,
+      "debtToEquity": 53.948,
+      "currentRatio": 0.736,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 21,
+      "targetMeanPrice": 533.0952,
+      "targetHighPrice": 572.0,
+      "targetLowPrice": 500.0,
+      "52WeekChange": -0.06253809,
+      "beta": 1.024,
+      "sharesOutstanding": 289900000,
+      "dividendYield": 0.82,
+      "ticker": "SPGI",
+      "business_summary": "S&P Global Inc., together with its subsidiaries, provides benchmarks, data, analytics, and workflow solutions in the global capital, energy and commodity, and automotive markets. It operates through four segments: S&P Global Market Intelligence, S&P Global Ratings, S&P Global Energy, and S&P Dow Jones Indices. The S&P Global Market Intelligence segment provides multi-asset-class data and analytics integrated with purpose-built workflow solutions. This segment offers Data, Analytics & Insights, a desktop product suite that provides data, analytics, and third-party research for global finance and corporate professionals; research, reference data, market data, derived analytics, and valuation services; enterprise solutions, such as software and workflow solutions; and credit and risk solutions for selling Ratings' credit ratings and related data and research, analytics, and financial risk solutions. The S&P Global Ratings segment operates as an independent provider of credit ratings, research, and analytics offering investors information and independent benchmarks for their investment and financial decisions as well as access to the capital markets. The S&P Global Energy segment provides information and benchmark prices for the energy and commodity markets. The S&P Dow Jones Indices segment operates as an index provider that maintains various valuation and index benchmarks for investment advisors, wealth managers, and institutional investors. It has operations in the United States, European region, Asia, and internationally. S&P Global Inc. was founded in 1860 and is headquartered in New York, New York.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      }
+    ],
+    "sec": {
+      "ticker": "SPGI",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "GS": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "The Goldman Sachs Group, Inc.",
+      "sector": "Financial Services",
+      "industry": "Capital Markets",
+      "country": "United States",
+      "website": "https://www.goldmansachs.com",
+      "marketCap": 235757780992,
+      "enterpriseValue": 47178285056,
+      "trailingPE": 11.752264,
+      "forwardPE": 11.018695,
+      "priceToSalesTrailing12Months": 3.3188493,
+      "priceToBook": 2.2276094,
+      "profitMargins": 0.31208,
+      "operatingMargins": 0.39498,
+      "returnOnEquity": 0.17712,
+      "revenueGrowth": 0.233,
+      "earningsGrowth": 0.388,
+      "operatingCashflow": -37858000896,
+      "totalCash": 1162912989184,
+      "totalDebt": 949425012736,
+      "debtToEquity": 756.014,
+      "currentRatio": 1.606,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 21,
+      "targetMeanPrice": 1010.5238,
+      "targetHighPrice": 1250.0,
+      "targetLowPrice": 730.0,
+      "52WeekChange": -0.08181083,
+      "beta": 1.285,
+      "sharesOutstanding": 288434583,
+      "dividendYield": 2.45,
+      "ticker": "GS",
+      "business_summary": "The Goldman Sachs Group, Inc., a financial institution, provides a range of financial services for corporations, financial institutions, governments, and individuals in the Americas, Europe, the Middle East, Africa, and Asia. It operates through three segments: Global Banking & Markets, Asset & Wealth Management, and Platform Solutions. The Global Banking & Markets segment provides financial advisory services, including strategic advisory assignments related to mergers and acquisitions, divestitures, corporate defense activities, restructurings, and spin-offs; equity and debt underwriting of public offerings and private placements; relationship lending and acquisition financing; secured lending through structured credit and asset-backed lending, such as warehouse, residential and commercial mortgage, corporate, consumer, auto, and student loans; financing through securities purchased under agreements to resell; and commodity financing through structured transactions. This segment also offers client execution activities for cash and derivative instruments; credit and interest rate products; and provision of mortgages, currencies, commodities, and equities related products. Its Asset & Wealth Management segment manages assets across various classes, including equity, fixed income, hedge funds, credit funds, private equity, real estate, currencies, commodities, and asset allocation strategies; and provides customized investment advisory solutions, wealth advisory services, personalized financial planning, and private banking services, as well as invests in corporate equity, credit, real estate, and infrastructure assets. The Platform Solutions segment offers credit cards; and transaction banking and other services, such as deposit-taking, payment solutions, and other cash management services for corporate and institutional clients. The Goldman Sachs Group, Inc. was founded in 1869 and is headquartered in New York, New York.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      }
+    ],
+    "sec": {
+      "ticker": "GS",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "MS": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Morgan Stanley",
+      "sector": "Financial Services",
+      "industry": "Capital Markets",
+      "country": "United States",
+      "website": "https://www.morganstanley.com",
+      "marketCap": 262513213440,
+      "enterpriseValue": 85548220416,
+      "trailingPE": 13.318795,
+      "forwardPE": 12.3594885,
+      "priceToSalesTrailing12Months": 3.2898865,
+      "priceToBook": 2.448572,
+      "profitMargins": 0.25634,
+      "operatingMargins": 0.40196,
+      "returnOnEquity": 0.18035,
+      "revenueGrowth": 0.108,
+      "earningsGrowth": 0.082,
+      "operatingCashflow": -58278998016,
+      "totalCash": 767412011008,
+      "totalDebt": 579486023680,
+      "debtToEquity": 489.762,
+      "currentRatio": 2.124,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 22,
+      "targetMeanPrice": 208.90909,
+      "targetHighPrice": 262.0,
+      "targetLowPrice": 185.0,
+      "52WeekChange": -0.062687576,
+      "beta": 1.231,
+      "sharesOutstanding": 1563043865,
+      "dividendYield": 2.74,
+      "ticker": "MS",
+      "business_summary": "Morgan Stanley, a financial holding company, provides various financial products and services to corporations, governments, financial institutions, and individuals in the Americas, Asia, Europe, the Middle East, and Africa. It operates through Institutional Securities, Wealth Management, and Investment Management segments. The company offers capital raising and financial advisory services, including services related to the underwriting of debt, equity securities, and other products, as well as advice on mergers and acquisitions, restructurings, and project finance. It also provides equity and fixed income products comprising sales, financing, prime brokerage, and market-making services; Asia wealth management; business-related investments services; originating corporate and commercial real estate loans, secured lending facilities, and extending securities-based and other financing; and research activities. In addition, the company offers financial advisor-led brokerage, investment advisory, custody, cash management, and administrative services; self-directed brokerage services; financial and wealth planning services; stock plan administration; securities-based lending, residential real estate loans, and other lending products; banking; and retirement plan services. Further, it provides equity, fixed income, alternatives and solutions, and liquidity and overlay services to benefit/defined contribution plans, foundations, endowments, government entities, sovereign wealth funds, insurance companies, third-party fund sponsors, corporations, and individuals. Morgan Stanley was founded in 1924 and is headquartered in New York, New York.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22MS%22+OR+%22Morgan+Stanley%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "MS",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "RTX": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "RTX Corporation",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "country": "United States",
+      "website": "https://www.rtx.com",
+      "marketCap": 283719860224,
+      "enterpriseValue": 315162886144,
+      "trailingPE": 34.186993,
+      "forwardPE": 26.012283,
+      "priceToSalesTrailing12Months": 2.9558156,
+      "priceToBook": 4.097003,
+      "enterpriseToEbitda": 18.583,
+      "profitMargins": 0.08754,
+      "operatingMargins": 0.13109,
+      "returnOnEquity": 0.1285,
+      "revenueGrowth": 0.111,
+      "earningsGrowth": 0.34,
+      "freeCashflow": 8301749760,
+      "operatingCashflow": 12435000320,
+      "totalCash": 9173000192,
+      "totalDebt": 38874001408,
+      "debtToEquity": 54.758,
+      "currentRatio": 1.045,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 24,
+      "targetMeanPrice": 227.83333,
+      "targetHighPrice": 250.0,
+      "targetLowPrice": 200.0,
+      "52WeekChange": 0.14618802,
+      "beta": 0.286,
+      "sharesOutstanding": 1349440548,
+      "dividendYield": 1.39,
+      "ticker": "RTX",
+      "business_summary": "RTX Corporation, an aerospace and defense company, provides systems and services for commercial, military, and government customers worldwide. It operates through three segments: Collins Aerospace (Collins), Pratt & Whitney, and Raytheon. The Collins segment offers aerospace and defense products, and aftermarket services for civil and military aircraft manufacturers and commercial airlines, as well as regional, business, and general aviation, defense, and commercial space operations. This segment designs, manufactures, and supplies electric power generation and management and distribution, environmental control, flight control, air data and aircraft sensing, engine control, and engine nacelle systems, as well as engine components; cabin interiors, including seating, oxygen, food and beverage preparation, storage and galley, lavatory, and wastewater management systems; connected aviation solutions and services; and systems solutions for connected battlespace, test and training range systems, crew escape systems, and simulation and training. It also provides spare parts, overhaul and repair, engineering and technical support, training and fleet management solutions, and asset and information management services. The Pratt & Whitney segment supplies aircraft engines for commercial, military, business jet, and general aviation customers; and produces, sells, and services military and commercial auxiliary power units, as well as offers fleet management and aftermarket maintenance, repair, and overhaul services. The Raytheon segment provides defensive and offensive threat detection, tracking, and mitigation capabilities for government and commercial customers. This segment offers sensors, mission orchestration and satellite control products, and software. The company was formerly known as Raytheon Technologies Corporation and changed its name to RTX Corporation in July 2023. RTX Corporation was incorporated in 1934 and is headquartered in Arlington, Virginia.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "RTX",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "HON": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Honeywell International Inc.",
+      "sector": "Industrials",
+      "industry": "Conglomerates",
+      "country": "United States",
+      "website": "https://www.honeywell.com",
+      "marketCap": 74547519488,
+      "enterpriseValue": 85838512128,
+      "trailingPE": 11.320481,
+      "forwardPE": 23.788523,
+      "priceToSalesTrailing12Months": 1.9751348,
+      "priceToBook": 3.3254995,
+      "enterpriseToEbitda": 9.519,
+      "profitMargins": 0.18684,
+      "operatingMargins": 0.20263,
+      "returnOnEquity": 0.44387,
+      "revenueGrowth": 0.013,
+      "earningsGrowth": -0.636,
+      "freeCashflow": 7022000128,
+      "operatingCashflow": 1947000064,
+      "totalCash": 6185999872,
+      "totalDebt": 17240000512,
+      "debtToEquity": 76.101,
+      "currentRatio": 0.96,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 23,
+      "targetMeanPrice": 255.3913,
+      "targetHighPrice": 290.0,
+      "targetLowPrice": 186.0,
+      "52WeekChange": 0.1343888,
+      "beta": 0.849,
+      "sharesOutstanding": 317358518,
+      "dividendYield": 1.19,
+      "ticker": "HON",
+      "business_summary": "Honeywell International Inc. engages in the industrial automation, building automation, and energy and sustainability solutions businesses in the United States, Europe, and internationally. The Industrial Automation segment provides automation control and instrumentation products and services; smart energy products; sensing technologies, including custom-engineered sensors and related services; gas detection technologies and personal protective equipment; and system design automation equipment, as well as software and analytics for manufacturing, distribution, and fulfillment operations. The Building Automation segment provides software applications for building control and optimization; sensors, switches, control systems, and instruments for energy management; access control; video surveillance; fire products; and installation, maintenance, and system upgrade services. The Energy and Sustainability Solutions segment, through its UOP business, delivers licensed process technology, equipment, engineering, catalysts, adsorbents, and services for refining, petrochemicals, low-carbon energy, gas and LNG, and industrial solutions, as well as connectivity, data integration, and software solutions. The company also offers Forge Cognition, a self-contained agentic AI and simulation platform for facility operations. The company was formerly known as AlliedSignal, Inc. Honeywell International Inc. was founded in 1885 and is headquartered in Charlotte, North Carolina.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "HON",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "UNH": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "UnitedHealth Group Incorporated",
+      "sector": "Healthcare",
+      "industry": "Healthcare Plans",
+      "country": "United States",
+      "website": "https://www.unitedhealthgroup.com",
+      "marketCap": 318276173824,
+      "enterpriseValue": 371507200000,
+      "trailingPE": 20.556133,
+      "forwardPE": 15.029504,
+      "priceToSalesTrailing12Months": 0.70718765,
+      "priceToBook": 3.24446,
+      "enterpriseToEbitda": 12.854,
+      "profitMargins": 0.03529,
+      "operatingMargins": 0.058530003,
+      "returnOnEquity": 0.15773,
+      "revenueGrowth": -0.004,
+      "earningsGrowth": 0.761,
+      "freeCashflow": 26501249024,
+      "operatingCashflow": 26194999296,
+      "totalCash": 28548999168,
+      "totalDebt": 74330996736,
+      "debtToEquity": 70.426,
+      "currentRatio": 0.739,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 26,
+      "targetMeanPrice": 464.69345,
+      "targetHighPrice": 531.0,
+      "targetLowPrice": 354.03,
+      "52WeekChange": 0.065087914,
+      "beta": 0.557,
+      "sharesOutstanding": 896022611,
+      "dividendYield": 2.61,
+      "ticker": "UNH",
+      "business_summary": "UnitedHealth Group Incorporated operates as a health care company in the United States and internationally. It operates through four segments: Optum Health, Optum Insight, Optum Rx; and UnitedHealthcare. The Optum Health segment provides care delivery, care management, wellness and consumer engagement, and health financial services with patients, consumers, care delivery systems, providers, employers, payers, and public-sector entities. The Optum Insight segment offers software and information products, advisory consulting arrangements, and managed services outsourcing contracts to hospital systems, physicians, health plans, public entities, life sciences companies and other organizations. The Optum Rx segment provides pharmacy care services and programs, including retail network contracting, home delivery, specialty and community health pharmacy services, infusion, and purchasing and clinical capabilities, as well as develops programs in the areas of step therapy, formulary management, drug adherence, and disease and drug therapy management. The UnitedHealthcare segment offers consumer-oriented health benefit plans and services for national employers, public sector employers, mid-sized employers, small businesses, and individuals; Medicaid plans, including Temporary Assistance to Needy Families; Children's Health Insurance Programs; Dual SNPs; Long-Term Services and Supports; Aged, Blind and Disabled; and other federal, state, and community health care programs. and health care benefits products and services to state programs caring for the economically disadvantaged, medically underserved, and those without the benefit of employer-funded health care coverage. UnitedHealth Group Incorporated was founded in 1974 and is based in Eden Prairie, Minnesota.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "UNH",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "LOW": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Lowe's Companies, Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Home Improvement Retail",
+      "country": "United States",
+      "website": "https://corporate.lowes.com",
+      "marketCap": 123279056896,
+      "enterpriseValue": 161567064064,
+      "trailingPE": 18.433723,
+      "forwardPE": 17.416965,
+      "priceToSalesTrailing12Months": 1.33455,
+      "priceToBook": -19.237436,
+      "enterpriseToEbitda": 12.715,
+      "profitMargins": 0.072519995,
+      "operatingMargins": 0.10942,
+      "revenueGrowth": 0.093,
+      "earningsGrowth": 0.034,
+      "freeCashflow": 6155500032,
+      "operatingCashflow": 10257000448,
+      "totalCash": 3735000064,
+      "totalDebt": 42022998016,
+      "currentRatio": 1.117,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 33,
+      "targetMeanPrice": 249.75758,
+      "targetHighPrice": 290.0,
+      "targetLowPrice": 190.0,
+      "52WeekChange": -0.100192785,
+      "beta": 0.756,
+      "sharesOutstanding": 561047916,
+      "dividendYield": 2.28,
+      "ticker": "LOW",
+      "business_summary": "Lowe's Companies, Inc., together with its subsidiaries, operates as a home improvement retailer in the United States and Canada. It provides a line of products for construction, maintenance, repair, remodeling, and decorating. The company also offers home improvement products, such as appliances, seasonal and outdoor living, lumber, lawn and garden, kitchens and bath, hardware, building materials, millwork, paint, rough plumbing, tools, electrical, flooring, and décor. In addition, it provides installation services through independent contractors in various product categories; and extended protection plans and repair services. Further, the company provides design, distribution, and installation services for interior surface finishes to home builders and property managers. It sells its national brand-name merchandise and private brand products to professional customers, individual homeowners, and renters. The company serves its products through Lowes.com website, mobile applications, retail home improvement stores and outlet stores, and its branches. Lowe's Companies, Inc. was founded in 1921 and is based in Mooresville, North Carolina.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "LOW",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "PFE": {
+    "research_date": "2026-12-29",
+    "snapshot": {
+      "longName": "Pfizer Inc.",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - General",
+      "country": "United States",
+      "website": "https://www.pfizer.com",
+      "marketCap": 152300093440,
+      "enterpriseValue": 201728098304,
+      "trailingPE": 38.17143,
+      "forwardPE": 9.280065,
+      "priceToSalesTrailing12Months": 2.3937523,
+      "priceToBook": 1.7112846,
+      "enterpriseToEbitda": 8.09,
+      "profitMargins": 0.06339,
+      "operatingMargins": 0.29066,
+      "returnOnEquity": 0.04468,
+      "revenueGrowth": -0.004,
+      "earningsGrowth": -0.097,
+      "freeCashflow": 13006999552,
+      "operatingCashflow": 14172999680,
+      "totalCash": 14279000064,
+      "totalDebt": 63408001024,
+      "debtToEquity": 71.006,
+      "currentRatio": 1.419,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 26,
+      "targetMeanPrice": 29.68269,
+      "targetHighPrice": 37.0,
+      "targetLowPrice": 23.0,
+      "52WeekChange": 0.068400025,
+      "beta": 0.312,
+      "sharesOutstanding": 5699853733,
+      "dividendYield": 6.44,
+      "ticker": "PFE",
+      "business_summary": "Pfizer Inc. discovers, develops, manufactures, markets, distributes, and sells biopharmaceutical products in the United States and internationally. It operates in three segments: Biopharma, PC1, and Pfizer Ignite. The company offers internal medicine products, including cardiovascular metabolic diseases products under the Eliquis brand; migraine products under the Nurtec ODT/Vydura and Zavzpret brand; vaccines under the Prevnar family, Abrysvo, Nimenrix, FSME/IMMUN-TicoVac, and Trumenba brands; and Paxlovid for the treatment of COVID-19. It also provides inflammation and immunology products, such as Xeljanz, Enbrel, Cibinqo, Litfulo, Eucrisa, and Velsipity; rare disease products for therapeutic areas comprising amyloidosis, hemophilia, and endocrine diseases under the Vyndaqel family, Genotropin, BeneFIX, Xyntha, Somavert, Ngenla, and Hympavzi brands; and anti-infective and immunoglobulin medicines under the Zavicefta, Octagam, and Panzyga brands. In addition, the company offers oncology products comprising ADCs, small molecules, bispecific, and other immunotherapies for the treatment of cancers, including breast cancer, genitourinary cancer, and hematologic malignancies, as well as melanoma, gastrointestinal, gynecological, and lung cancer under the Ibrance, Xtandi, Padcev, Adcetris, Inlyta, Lorbrena, Bosulif, Tukysa, Braftovi, Mektovi, Orgovyx, Elrexfio, Tivdak, and Talzenna brands. Further, it provides biosimilars under the Inflectra brand; oncology biosimilars comprising Retacrit, Ruxience, Zirabev, Trazimera and Nivestym, and other biosimilars; and sterile injectables, such as Sulperazon, Atgam, Fragmin, Solu Medrol, Solu Cortef, and Bicillin. The company has collaboration agreements with Bristol-Myers Squibb Company; Astellas Pharma US, Inc.; Merck KGaA; and BioNTech SE, as well as a strategic collaboration with Boltz, PBC to develop and deploy biomolecular AI foundation models. Pfizer Inc. was founded in 1849 and is headquartered in New York, New York.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      }
+    ],
+    "sec": {
+      "ticker": "PFE",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
   }
 }
