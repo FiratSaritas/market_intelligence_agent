@@ -4156,5 +4156,589 @@
       "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
       "coverage": "SEC data unavailable"
     }
+  },
+  "TSLA": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Tesla, Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Manufacturers",
+      "country": "United States",
+      "website": "https://www.tesla.com",
+      "marketCap": 1518807678976,
+      "enterpriseValue": 1490405687296,
+      "trailingPE": 422.24173,
+      "forwardPE": 177.86336,
+      "priceToSalesTrailing12Months": 14.664553,
+      "priceToBook": 17.010801,
+      "enterpriseToEbitda": 145.718,
+      "profitMargins": 0.031070001,
+      "operatingMargins": 0.03403,
+      "returnOnEquity": 0.03844,
+      "revenueGrowth": -0.002,
+      "earningsGrowth": -0.436,
+      "freeCashflow": 5210999808,
+      "operatingCashflow": 18709999616,
+      "totalCash": 45447000064,
+      "totalDebt": 16444999680,
+      "debtToEquity": 18.295,
+      "currentRatio": 1.739,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 43,
+      "targetMeanPrice": 407.37326,
+      "targetHighPrice": 600.0,
+      "targetLowPrice": 128.11,
+      "52WeekChange": -0.15095836,
+      "beta": 1.713,
+      "sharesOutstanding": 3952757946,
+      "dividendYield": 0.0,
+      "ticker": "TSLA",
+      "business_summary": "Tesla, Inc. designs, develops, manufactures, leases, and sells electric vehicles, and energy generation and storage systems in the United States, China, and internationally. The company operates in two segments, Automotive; and Energy Generation and Storage. The company offers electric vehicles, as well as sells automotive regulatory credits; and non-warranty maintenance services and collision, automotive insurance services, as well as part sales and retail merchandise sale. It also provides sedans and sport utility vehicles through direct and used vehicle sales, a network of Tesla Superchargers, and in-app upgrades; purchase financing and leasing services; services for electric vehicles through its company-owned service locations and Tesla mobile service technicians; and vehicle limited warranties and extended service plans. In addition, the company engages in the design, manufacture, installation, sale, and leasing of solar energy generation and energy storage products, and related services to residential, commercial, and industrial customers and utilities through its website, stores, and galleries, as well as through a network of channel partners. Further, it provides services and repairs to its energy product customers, including under warranty and extended service plans; and various financing options to its residential customers; lithium-ion battery energy storage products, such as Powerwall and Megapack; energy generation products, including solar panels and solar roof; self-driving development and artificial intelligence software, vehicle control and infotainment software, and battery and powertrain. The company was formerly known as Tesla Motors, Inc. and changed its name to Tesla, Inc. in February 2017. Tesla, Inc. was incorporated in 2003 and is headquartered in Austin, Texas.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22TSLA%22+OR+%22Tesla%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "TSLA",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "COIN": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Coinbase Global, Inc.",
+      "sector": "Financial Services",
+      "industry": "Financial Data & Stock Exchanges",
+      "country": "United States",
+      "website": "https://www.coinbase.com",
+      "marketCap": 25523193856,
+      "enterpriseValue": 23587995648,
+      "forwardPE": 43.052437,
+      "priceToSalesTrailing12Months": 4.690593,
+      "priceToBook": 1.8308549,
+      "enterpriseToEbitda": 86.88,
+      "profitMargins": -0.12894,
+      "operatingMargins": 0.00124,
+      "returnOnEquity": -0.046830002,
+      "revenueGrowth": -0.342,
+      "earningsGrowth": 0.674,
+      "freeCashflow": 3681990144,
+      "operatingCashflow": 1409211008,
+      "totalCash": 8820883456,
+      "totalDebt": 6885685760,
+      "debtToEquity": 49.395,
+      "currentRatio": 2.425,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 35,
+      "targetMeanPrice": 167.01886,
+      "targetHighPrice": 280.0,
+      "targetLowPrice": 85.0,
+      "52WeekChange": -0.57651126,
+      "beta": 3.407,
+      "sharesOutstanding": 223729527,
+      "dividendYield": 0.0,
+      "ticker": "COIN",
+      "business_summary": "Coinbase Global, Inc. operates platform for crypto assets in the United States and internationally. It provides the primary financial account in the crypto economy for consumers; a brokerage platform with a pool of liquidity across the crypto marketplace for institutions; and a suite of products granting access to build onchain for developers. The company was founded in 2012 and is based in New York, New York.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      }
+    ],
+    "sec": {
+      "ticker": "COIN",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "MSTR": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Strategy Inc",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "country": "United States",
+      "website": "https://www.strategy.com",
+      "marketCap": 27579924480,
+      "enterpriseValue": 40370184192,
+      "forwardPE": 3.6316707,
+      "priceToSalesTrailing12Months": 55.707676,
+      "priceToBook": 0.47654203,
+      "enterpriseToEbitda": -7.414,
+      "profitMargins": 0.0,
+      "operatingMargins": -11.00134,
+      "returnOnEquity": -0.21587,
+      "revenueGrowth": -0.025,
+      "earningsGrowth": 4.315,
+      "freeCashflow": -3240532992,
+      "operatingCashflow": -7362000,
+      "totalCash": 5905912832,
+      "totalDebt": 6776226816,
+      "debtToEquity": 9.893,
+      "currentRatio": 4.041,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 15,
+      "targetMeanPrice": 204.66667,
+      "targetHighPrice": 435.0,
+      "targetLowPrice": 75.0,
+      "52WeekChange": -0.59128594,
+      "beta": 3.713,
+      "sharesOutstanding": 420863238,
+      "dividendYield": 0.0,
+      "ticker": "MSTR",
+      "business_summary": "Strategy Inc, together with its subsidiaries, operates as a bitcoin treasury company in the United States, Europe, the Middle East, Africa, and internationally. It offers investors varying degrees of economic exposure to Bitcoin by offering a range of securities, including equity and fixed income instruments. The company also provides AI-powered enterprise analytics software, including Strategy One, which provides non-technical users with the ability to directly access novel and actionable insights for decision-making. In addition, the company provides Strategy Mosaic, a universal intelligence layer that offers enterprises with consistent definitions and governance across data sources, regardless of where that data resides or which tools access it. The company was formerly known as MicroStrategy Incorporated and changed its name to Strategy Inc in August 2025. The company was incorporated in 1989 and is headquartered in Tysons Corner, Virginia.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22MSTR%22+OR+%22Strategy+Inc%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "MSTR",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "HOOD": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Robinhood Markets, Inc.",
+      "sector": "Financial Services",
+      "industry": "Capital Markets",
+      "country": "United States",
+      "website": "https://robinhood.com",
+      "marketCap": 64898404352,
+      "enterpriseValue": 62698405888,
+      "trailingPE": 33.21198,
+      "forwardPE": 22.79196,
+      "priceToSalesTrailing12Months": 12.770249,
+      "priceToBook": 6.4927926,
+      "profitMargins": 0.39040002,
+      "operatingMargins": 0.45651,
+      "returnOnEquity": 0.21452999,
+      "revenueGrowth": 0.118,
+      "earningsGrowth": -0.164,
+      "operatingCashflow": 3046000128,
+      "totalCash": 24828999680,
+      "totalDebt": 22552000512,
+      "debtToEquity": 223.775,
+      "currentRatio": 1.131,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 32,
+      "targetMeanPrice": 115.81469,
+      "targetHighPrice": 170.0,
+      "targetLowPrice": 59.0,
+      "52WeekChange": -0.36050236,
+      "beta": 2.571,
+      "sharesOutstanding": 793425151,
+      "dividendYield": 0.0,
+      "ticker": "HOOD",
+      "business_summary": "Robinhood Markets, Inc. operates financial services platform in the United States. The company's platform allows users to invest in stocks, exchange-traded funds (ETFs), and American depository receipts. It offers fractional trading, recurring investments, access to investing on margin, fully-paid securities lending, cash sweep, instant withdrawals, retirement program, around-the-clock trading, joint investing accounts, event contracts, future contract services, and short selling. The company also provides various learning and education solutions comprise Snacks, an accessible digest of business news stories for a new generation of investors; Learn, which is an online collection of guides, feature tutorials, and financial dictionary; Newsfeeds that offer access to free, premium news from sites from various sites, such as Barron's, Reuters, and Dow Jones. In addition, the company offers In-App Education, a resource that covers investing fundamentals, including why people invest, a stock market overview, and tips on how to define investing goals, as well as allows customers to understand the basics of investing before their first trade; and Crypto Learn and Earn, an educational module available to various crypto customers through Robinhood Learn to teach customers the basics related to cryptocurrency. Further, it provides Robinhood credit cards, cash card and spending accounts, and wallets. Robinhood Markets, Inc. was incorporated in 2013 and is headquartered in Menlo Park, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22HOOD%22+OR+%22Robinhood+Markets%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "HOOD",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "SOFI": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "SoFi Technologies, Inc.",
+      "sector": "Financial Services",
+      "industry": "Credit Services",
+      "country": "United States",
+      "website": "https://www.sofi.com",
+      "marketCap": 16586399744,
+      "enterpriseValue": 17722273792,
+      "trailingPE": 23.236362,
+      "forwardPE": 14.23892,
+      "priceToSalesTrailing12Months": 3.5392632,
+      "priceToBook": 1.4671104,
+      "profitMargins": 0.15745,
+      "operatingMargins": 0.19354,
+      "returnOnEquity": 0.07351,
+      "revenueGrowth": 0.439,
+      "earningsGrowth": 0.644,
+      "operatingCashflow": -10208770048,
+      "totalCash": 2845937920,
+      "totalDebt": 3981809920,
+      "debtToEquity": 35.252,
+      "currentRatio": 1.086,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 22,
+      "targetMeanPrice": 20.37727,
+      "targetHighPrice": 30.0,
+      "targetLowPrice": 12.0,
+      "52WeekChange": -0.5048946,
+      "beta": 2.283,
+      "sharesOutstanding": 1297840447,
+      "dividendYield": 0.0,
+      "ticker": "SOFI",
+      "business_summary": "SoFi Technologies, Inc. provides various financial services in the United States, Latin America, Canada, and Hong Kong. The company operates through three segments: Lending, Technology Platform, and Financial Services. It offers lending and financial services and products that allows its members to borrow, save, spend, invest, and protect money; and personal loans, student loans, home loans, and related services. The company also operates Galileo, a technology platform that offers services to financial and non-financial institution; and Technisys, a cloud-native digital and core banking platform that provides software licenses and associated services, including implementation and maintenance. In addition, it provides SoFi Money offers checking and savings accounts, and cash management products; SoFi Invest, a mobile-first investment platform that offers access to trading and advisory solutions, such as investing and robo-advisory; and SoFI Crypto, a new digital asset trading platform. Further, the company offers SoFi Credit Card that provides cash back rewards on every purchase; Sofi Relay, a personal finance management product that allows to track all of their financial accounts comprising credit score and spending behaviors; SoFi Protect which offers insurance product; SoFi Travel, an application that manages travel search and booking experience; SoFi At Work provides financial benefits to employees, including student loan payments made on their employees' behalf; Lantern Credit, a financial services marketplace platform for seeking alternative products and provide product comparisons; and other lending as a service that offers pre-qualified borrower referrals and offers loans to third-party partner. The company was founded in 2011 and is based in San Francisco, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22SOFI%22+OR+%22SoFi+Technologies%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "SOFI",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "HIMS": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Hims & Hers Health, Inc.",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - Specialty & Generic",
+      "country": "United States",
+      "website": "https://www.hims.com",
+      "marketCap": 2953596416,
+      "enterpriseValue": 3802131456,
+      "forwardPE": 42.0,
+      "priceToSalesTrailing12Months": 1.0293037,
+      "priceToBook": 8.311346,
+      "enterpriseToEbitda": -50.335,
+      "profitMargins": -0.06651,
+      "operatingMargins": -0.06387,
+      "returnOnEquity": -0.40765998,
+      "revenueGrowth": 0.486,
+      "freeCashflow": 573203392,
+      "operatingCashflow": 180122000,
+      "totalCash": 712220992,
+      "totalDebt": 1560755968,
+      "debtToEquity": 439.282,
+      "currentRatio": 0.92,
+      "recommendationKey": "hold",
+      "numberOfAnalystOpinions": 13,
+      "targetMeanPrice": 22.5,
+      "targetHighPrice": 32.0,
+      "targetLowPrice": 14.0,
+      "52WeekChange": -0.6116828,
+      "beta": 2.639,
+      "sharesOutstanding": 226034799,
+      "dividendYield": 0.0,
+      "ticker": "HIMS",
+      "business_summary": "Hims & Hers Health, Inc. operates as a consumer-first health and wellness platform that connects consumers to licensed healthcare professionals in the United States, the United Kingdom, Canada, Germany, the Republic of Ireland, France, Spain, Australia, and internationally. The company offers a range of curated prescription and non-prescription health and wellness products and services available to purchase on its websites and mobile application directly by customers. It also provides personalized health and wellness products; over-the-counter drug and device products, cosmetics, and supplement products primarily focusing on general wellness, skincare, sexual health and wellness, and hair care under the Hims & Hers brand name; and laboratory testing services to measure a set of biomarkers. Additionally, it offers medical consultation, post-consultation support services, and delivery of laboratory testing results services. Further, the company provides treatments and products for various chronic conditions related to hormone health, weight loss, dermatology, and mental health. The company offers its products through retail partnerships, in stores, and online. The company was formerly known as Hims, Inc. and changed its name to Hims & Hers Health, Inc. in January 2021. The company was founded in 2017 and is based in San Francisco, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22HIMS%22+OR+%22Hims+%26+Hers+Health%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "HIMS",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "IONQ": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "IonQ, Inc.",
+      "sector": "Technology",
+      "industry": "Computer Hardware",
+      "country": "United States",
+      "website": "https://www.ionq.com",
+      "marketCap": 14835363840,
+      "enterpriseValue": 12979237888,
+      "trailingPE": 17.047873,
+      "forwardPE": -22.245358,
+      "priceToSalesTrailing12Months": 38.99538,
+      "priceToBook": 2.6264033,
+      "enterpriseToEbitda": -14.192,
+      "profitMargins": 0.67091006,
+      "operatingMargins": -3.06345,
+      "returnOnEquity": 0.06903,
+      "revenueGrowth": 3.36,
+      "freeCashflow": -120702872,
+      "operatingCashflow": -644828032,
+      "totalCash": 1069510016,
+      "totalDebt": 154254000,
+      "debtToEquity": 3.07,
+      "currentRatio": 4.237,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 15,
+      "targetMeanPrice": 53.45667,
+      "targetHighPrice": 70.0,
+      "targetLowPrice": 40.0,
+      "52WeekChange": -0.3473847,
+      "beta": 3.424,
+      "sharesOutstanding": 462881896,
+      "dividendYield": 0.0,
+      "ticker": "IONQ",
+      "business_summary": "IonQ, Inc. develops quantum computing systems in the United States, Switzerland, and Internationally. It sells access to quantum computers of various qubit capacities. The company also makes access to its quantum computers through cloud platforms, such as Amazon Web Services (AWS), Braket, Microsoft's Azure Quantum, and Google's Cloud Marketplace, as well as through its cloud service. The company engages in quantum-safe communications and quantum detection systems. It provides contracts associated with the design, development, construction, and sale of specialized quantum computing hardware systems; maintenance and support services; and consulting services related to co-developing algorithms on quantum computing systems. In addition, it provides semiconductor manufacturing services. The company has a collaboration agreement with University of Chicago; has a partnership with partnership with QuantumCT to accelerate quantum innovation and economic development. The company was founded in 2015 and is headquartered in College Park, Maryland.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22IONQ%22+OR+%22IonQ%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "IONQ",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "RKLB": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Rocket Lab Corporation",
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "country": "United States",
+      "website": "https://rocketlabcorp.com",
+      "marketCap": 36118413312,
+      "enterpriseValue": 29432895488,
+      "forwardPE": 749.7904,
+      "priceToSalesTrailing12Months": 40.955223,
+      "priceToBook": 5.912095,
+      "enterpriseToEbitda": -171.192,
+      "profitMargins": -0.25726,
+      "operatingMargins": -0.27635,
+      "returnOnEquity": -0.06406,
+      "revenueGrowth": 0.727,
+      "freeCashflow": -221815376,
+      "operatingCashflow": -191784992,
+      "totalCash": 4607954944,
+      "totalDebt": 120284000,
+      "debtToEquity": 2.073,
+      "currentRatio": 8.554,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 22,
+      "targetMeanPrice": 89.77273,
+      "targetHighPrice": 127.0,
+      "targetLowPrice": 40.0,
+      "52WeekChange": -0.23058909,
+      "beta": 3.157,
+      "sharesOutstanding": 632020915,
+      "dividendYield": 0.0,
+      "ticker": "RKLB",
+      "business_summary": "Rocket Lab Corporation, a space company, provides launch services and space systems solutions in the United States, Canada, Japan, and internationally. The company operates through launch services and space systems segments. The company provides launch services, spacecraft design services, spacecraft components, spacecraft manufacturing, optical systems, and other spacecraft and on-orbit management solutions and constellation management services, as well as designs and manufactures small and medium-class rockets and develops flight and ground software. It also designs, manufactures, and sells Electron, an orbital small launch vehicle for small spacecraft launch services, as well as develops Neutron launch vehicles for large constellation deployments, interplanetary missions, and potentially for human spaceflight. In addition, the company designs and manufactures a range of components and subsystems for its launch vehicles and spacecraft. It serves commercial, aerospace prime contractors, and government customers. Rocket Lab Corporation was formerly known as Rocket Lab USA, Inc. and changed its name to Rocket Lab Corporation in August 2021. The company was founded in 2006 and is headquartered in Long Beach, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RKLB%22+OR+%22Rocket+Lab+Corporation%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "RKLB",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "ASTS": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "AST SpaceMobile, Inc.",
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "country": "United States",
+      "website": "https://ast-science.com",
+      "marketCap": 10607269888,
+      "enterpriseValue": 9715766272,
+      "forwardPE": -17.444542,
+      "priceToSalesTrailing12Months": 74.23901,
+      "priceToBook": 4.608287,
+      "enterpriseToEbitda": -20.118,
+      "profitMargins": 0.0,
+      "operatingMargins": -3.93346,
+      "returnOnEquity": -0.43232,
+      "revenueGrowth": 1.871,
+      "freeCashflow": -1892670592,
+      "operatingCashflow": -249508000,
+      "totalCash": 2798910976,
+      "totalDebt": 4118731008,
+      "debtToEquity": 190.454,
+      "currentRatio": 13.651,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 13,
+      "targetMeanPrice": 53.32308,
+      "targetHighPrice": 108.0,
+      "targetLowPrice": 25.0,
+      "52WeekChange": -0.6451527,
+      "beta": 2.942,
+      "sharesOutstanding": 311349798,
+      "dividendYield": 0.0,
+      "ticker": "ASTS",
+      "business_summary": "AST SpaceMobile, Inc., together with its subsidiaries, designs and develops the constellation of BlueBird satellites in the United States. The company provides a cellular broadband network in space to be accessible directly by smartphones for commercial use and other applications, as well as for government use. Its SpaceMobile service provides cellular broadband services to end-users who are out of terrestrial cellular coverage. The company was founded in 2017 and is headquartered in Midland, Texas.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22ASTS%22+OR+%22AST+SpaceMobile%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "ASTS",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "RBLX": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Roblox Corporation",
+      "sector": "Communication Services",
+      "industry": "Electronic Gaming & Multimedia",
+      "country": "United States",
+      "website": "https://corp.roblox.com",
+      "marketCap": 56527040512,
+      "enterpriseValue": 55215038464,
+      "forwardPE": -62.853645,
+      "priceToSalesTrailing12Months": 9.584833,
+      "priceToBook": -78980.0,
+      "enterpriseToEbitda": -71.752,
+      "profitMargins": -0.16482,
+      "operatingMargins": -0.17386,
+      "returnOnEquity": -5.3993297,
+      "revenueGrowth": 0.156,
+      "freeCashflow": 1713751680,
+      "operatingCashflow": 1949357952,
+      "totalCash": 3196000000,
+      "totalDebt": 1910000000,
+      "currentRatio": 0.797,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 35,
+      "targetMeanPrice": 58.28971,
+      "targetHighPrice": 86.0,
+      "targetLowPrice": 32.0,
+      "52WeekChange": -0.04070407,
+      "beta": 1.404,
+      "sharesOutstanding": 671330395,
+      "dividendYield": 0.0,
+      "ticker": "RBLX",
+      "business_summary": "Roblox Corporation operates an immersive platform for connection and communication in the United States and internationally. It offers Roblox Client, an application that allows users to explore immersive experience; Roblox Studio, a free toolset that allows developers and creators to build, publish, and operate immersive experiences and other content; and Roblox Cloud, which provides services and infrastructure that power the platform. Roblox Corporation was incorporated in 2004 and is headquartered in San Mateo, California.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22RBLX%22+OR+%22Roblox+Corporation%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "RBLX",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "SHOP": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Shopify Inc.",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "country": "Canada",
+      "website": "https://www.shopify.com",
+      "marketCap": 228074618880,
+      "enterpriseValue": 223535628288,
+      "trailingPE": 108.760735,
+      "forwardPE": 71.92995,
+      "priceToSalesTrailing12Months": 16.099007,
+      "priceToBook": 17.887196,
+      "enterpriseToEbitda": 86.374,
+      "profitMargins": 0.15007,
+      "operatingMargins": 0.1807,
+      "returnOnEquity": 0.16833,
+      "revenueGrowth": 0.316,
+      "earningsGrowth": 0.795,
+      "freeCashflow": 1640999936,
+      "operatingCashflow": 2681999872,
+      "totalCash": 4727000064,
+      "totalDebt": 188000000,
+      "debtToEquity": 1.475,
+      "currentRatio": 4.86,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 50,
+      "targetMeanPrice": 177.7204,
+      "targetHighPrice": 220.0,
+      "targetLowPrice": 120.0,
+      "52WeekChange": 0.06919503,
+      "beta": 2.678,
+      "sharesOutstanding": 1208456928,
+      "dividendYield": 0.0,
+      "ticker": "SHOP",
+      "business_summary": "Shopify Inc., a commerce technology company, provides tools to start, scale, market, and run a business of various sizes in Canada, the United States, Europe, the Middle East, Africa, the Asia Pacific, and Latin America. The Company offers Shopify platform that enables merchants to manage products and inventory, process orders and payments, fulfill and ship orders, build customer relationships, source products, leverage analytics, and reporting and access financing for running their business across all of their sales channels, including web and mobile storefronts, physical retail locations, social media storefronts, and marketplaces. It also provides Shopify Payments, a fully integrated payment processing service that allows merchants to accept and process payment cards online and offline. In addition, the company engages in the sale of themes and apps; shipping labels through Shopify Shipping; point-of-sale hardware; advertising on the Shopify App Store; and Shop Campaigns for buyer acquisitions, as well as registration of domain names. The company was formerly known as Jaded Pixel Technologies Inc. and changed its name to Shopify Inc. in November 2011. Shopify Inc. was incorporated in 2004 and is based in Ottawa, Canada.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "Expecting value: line 1 column 1 (char 0)"
+      }
+    ],
+    "sec": {
+      "ticker": "SHOP",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "MELI": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "MercadoLibre, Inc.",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "country": "Uruguay",
+      "website": "https://www.mercadolibre.com",
+      "marketCap": 75724800000,
+      "enterpriseValue": 84510801920,
+      "trailingPE": 39.411083,
+      "forwardPE": 28.380745,
+      "priceToSalesTrailing12Months": 1.9657037,
+      "priceToBook": 9.234726,
+      "enterpriseToEbitda": 21.444,
+      "profitMargins": 0.049060002,
+      "operatingMargins": 0.07422,
+      "returnOnEquity": 0.26217,
+      "revenueGrowth": 0.451,
+      "earningsGrowth": 0.063,
+      "freeCashflow": -2572999936,
+      "operatingCashflow": 13895999488,
+      "totalCash": 7398000128,
+      "totalDebt": 16184000512,
+      "debtToEquity": 197.366,
+      "currentRatio": 1.17,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 26,
+      "targetMeanPrice": 2120.067,
+      "targetHighPrice": 2700.0,
+      "targetLowPrice": 1600.0,
+      "52WeekChange": -0.25003463,
+      "beta": 1.393,
+      "sharesOutstanding": 50696802,
+      "dividendYield": 0.0,
+      "ticker": "MELI",
+      "business_summary": "MercadoLibre, Inc. operates online commerce platforms in Brazil, Mexico, Argentina, and internationally. The company operates Mercado Libre Marketplace, an online commerce platform that can be accessed through mobile app or website; and Mercado Pago, a financial technology solution platform, which offers comprehensive set of financial technology services to users and other users of its e-commerce platform. It also provides Mercado Fondo that allows users to invest funds deposited in their Mercado Pago accounts; Mercado Credito, which grants loans and obtains better funding alternatives; and Mercado Mercado Envios that facilitates the shipping of goods from the Company and sellers to buyers. In addition, the company provides Mercado Libre Classifieds, where users can list vehicles, properties, and services; Mercado Ads, an advertising platform, which enables retailers and brands to promote their products and services on the platform. MercadoLibre, Inc. was incorporated in 1999 and is headquartered in Montevideo, Uruguay.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22MELI%22+OR+%22MercadoLibre%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "MELI",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
   }
 }
