@@ -4740,5 +4740,605 @@
       "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
       "coverage": "SEC data unavailable"
     }
+  },
+  "SE": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Sea Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "country": "Singapore",
+      "website": "https://www.sea.com",
+      "marketCap": 44399001600,
+      "enterpriseValue": 41403936768,
+      "trailingPE": 26.075539,
+      "forwardPE": 15.33839,
+      "priceToSalesTrailing12Months": 1.464375,
+      "priceToBook": 3.3799598,
+      "enterpriseToEbitda": 14.621,
+      "profitMargins": 0.057940003,
+      "operatingMargins": 0.08156,
+      "returnOnEquity": 0.15234,
+      "revenueGrowth": 0.434,
+      "earningsGrowth": 0.322,
+      "freeCashflow": 262447504,
+      "operatingCashflow": 5541139968,
+      "totalCash": 8018123776,
+      "totalDebt": 3355928064,
+      "debtToEquity": 24.943,
+      "currentRatio": 1.425,
+      "recommendationKey": "none",
+      "numberOfAnalystOpinions": 29,
+      "targetMeanPrice": 128.48344,
+      "targetHighPrice": 170.0,
+      "targetLowPrice": 70.0,
+      "52WeekChange": -0.41976953,
+      "beta": 1.557,
+      "sharesOutstanding": 566956729,
+      "dividendYield": 0.0,
+      "ticker": "SE",
+      "business_summary": "Sea Limited, through its subsidiaries, operates as a technology company in Southeast Asia, Latin America, the rest of Asia, and internationally. The company operates through E-commerce, Digital Financial Services, and Digital Entertainment segments. It offers Garena, a digital entertainment platform for users to access mobile and PC online games, as well as promotes eSports operations and develops games. The company also operates the Shopee e-commerce platform, a mobile-centric marketplace that provides integrated payments, logistics and fulfillment infrastructure, and other value-added services. In addition, it offers Monee digital financial services comprising consumer, and small and medium-sized enterprises (SME) credit, e- wallets, payment processing, banking, Insurtech, and wealth services; and acts as an underwriter for various life and non-life insurance products under the MoneeInsure tradename, as well as insurance agency services. It serves buyers, such as individuals and households; and sellers, including small and medium businesses, brands, and large retailers. The company was formerly known as Garena Interactive Holding Limited and changed its name to Sea Limited in April 2017. Sea Limited was incorporated in 2009 and is headquartered in Singapore.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "SE",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "BABA": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Alibaba Group Holding Limited",
+      "sector": "Consumer Cyclical",
+      "industry": "Internet Retail",
+      "country": "China",
+      "website": "https://www.alibabagroup.com",
+      "marketCap": 203095064576,
+      "enterpriseValue": 98998673408,
+      "trailingPE": 12.121842,
+      "forwardPE": 8.987956,
+      "priceToSalesTrailing12Months": 0.19004025,
+      "priceToBook": 1.108594,
+      "enterpriseToEbitda": 0.771,
+      "profitMargins": 0.109589994,
+      "operatingMargins": 0.06678,
+      "returnOnEquity": 0.096999995,
+      "revenueGrowth": 0.096,
+      "earningsGrowth": 1.965,
+      "freeCashflow": -79205498880,
+      "operatingCashflow": 84077002752,
+      "totalCash": 427241013248,
+      "totalDebt": 267208998912,
+      "debtToEquity": 21.571,
+      "currentRatio": 1.502,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 40,
+      "targetMeanPrice": 154.7959,
+      "targetHighPrice": 205.65637,
+      "targetLowPrice": 78.15127,
+      "52WeekChange": -0.44276166,
+      "beta": 0.431,
+      "sharesOutstanding": 2489520139,
+      "dividendYield": 1.29,
+      "ticker": "BABA",
+      "business_summary": "Alibaba Group Holding Limited, through its subsidiaries, provides technology infrastructure and marketing reach to help merchants, brands, retailers, and other businesses in the People's Republic of China and internationally. It operates through the Alibaba China E-Commerce Group, Alibaba International Digital Commerce Group, Cloud Intelligence Group, and All Others segments. The Alibaba China E-commerce Group segment operates Taobao and Tmall, which are digital retail platforms; Taobao Instant Commerce, a local services and on-demand delivery platform; 1688.com, a domestic wholesale marketplace; and Xianyu, a consumer-to-consumer community and marketplace for idle goods. Its Alibaba International Digital Commerce Group segment includes AliExpress, a global e-commerce platform; Trendyol, an e-commerce platform in Turkey; Lazada, an e-commerce platform in Southeast Asia; Daraz, an e-commerce platform in South Asia, primarily in Pakistan and Bangladesh; and Alibaba.com, an integrated international online wholesale marketplace. The Cloud Intelligence Group segment offers a suite of cloud services based on infrastructure-as-a-service, platform-as-a-service, and model-as-a-service. Its All Others segment comprises Amap, a provider of mobile digital maps, navigation, and real-time traffic information in China; Cainiao, which provides logistics solutions; Youku, an online long-form video platform in China; Freshippo, a retail platform for groceries and fresh goods; and Alibaba Health, a pharmaceutical and healthcare services platform. Alibaba Group Holding Limited was incorporated in 1999 and is based in Hangzhou, China.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "BABA",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "TSM": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Taiwan Semiconductor Manufacturing Company Limited",
+      "sector": "Technology",
+      "industry": "Semiconductors",
+      "country": "Taiwan",
+      "website": "https://www.tsmc.com",
+      "marketCap": 1770558193664,
+      "enterpriseValue": 11312769794048,
+      "trailingPE": 22.124434,
+      "forwardPE": 14.573611,
+      "priceToSalesTrailing12Months": 0.3580634,
+      "priceToBook": 65.57283,
+      "enterpriseToEbitda": 3.142,
+      "profitMargins": 0.51116,
+      "operatingMargins": 0.57961,
+      "returnOnEquity": 0.4186,
+      "revenueGrowth": 0.509,
+      "earningsGrowth": 0.687,
+      "freeCashflow": 1042594725888,
+      "operatingCashflow": 3127625383936,
+      "totalCash": 4016968302592,
+      "totalDebt": 1069741834240,
+      "debtToEquity": 15.188,
+      "currentRatio": 2.584,
+      "recommendationKey": "none",
+      "numberOfAnalystOpinions": 20,
+      "targetMeanPrice": 592.09296,
+      "targetHighPrice": 1000.0,
+      "targetLowPrice": 440.0,
+      "52WeekChange": 0.12734866,
+      "beta": 1.236,
+      "sharesOutstanding": 5186472994,
+      "dividendYield": 1.18,
+      "ticker": "TSM",
+      "business_summary": "Taiwan Semiconductor Manufacturing Company Limited, together with its subsidiaries, manufactures, packages, tests, and sells integrated circuits and other semiconductor devices in Taiwan, China, Europe, the Middle East, Africa, Japan, the United States, and internationally. It provides various wafer fabrication processes, such as processes to manufacture complementary metal- oxide-semiconductor (CMOS) logic, mixed-signal, radio frequency, embedded memory, bipolar CMOS mixed-signal, and others. The company also involved in providing customer and engineering support services; manufacturing of masks; investment in technology start-up companies; research, designing, developing, manufacturing, packaging, testing, and sale of color filters; and investment activities. Its products are used in high performance computing, smartphones, Internet of things, automotive, and digital consumer electronics. Taiwan Semiconductor Manufacturing Company Limited was incorporated in 1987 and is headquartered in Hsinchu City, Taiwan.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "TSM",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "NVO": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Novo Nordisk A/S",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - General",
+      "country": "Denmark",
+      "website": "https://www.novonordisk.com",
+      "marketCap": 175308439552,
+      "enterpriseValue": 265864675328,
+      "trailingPE": 10.058082,
+      "forwardPE": 11.419876,
+      "priceToSalesTrailing12Months": 0.52542615,
+      "priceToBook": 5.3655868,
+      "enterpriseToEbitda": 1.464,
+      "profitMargins": 0.33921,
+      "operatingMargins": 0.50778997,
+      "returnOnEquity": 0.58384,
+      "revenueGrowth": 0.056,
+      "earningsGrowth": -0.158,
+      "freeCashflow": 32748875776,
+      "operatingCashflow": 127325003776,
+      "totalCash": 46351998976,
+      "totalDebt": 134480003072,
+      "debtToEquity": 61.744,
+      "currentRatio": 0.845,
+      "recommendationKey": "hold",
+      "numberOfAnalystOpinions": 13,
+      "targetMeanPrice": 44.625023,
+      "targetHighPrice": 61.811974,
+      "targetLowPrice": 38.038116,
+      "52WeekChange": -0.2077437,
+      "beta": 0.345,
+      "sharesOutstanding": 3326544869,
+      "dividendYield": 4.46,
+      "ticker": "NVO",
+      "business_summary": "Novo Nordisk A/S, together with its subsidiaries, engages in the research and development, manufacture, and distribution of pharmaceutical products. It operates through two segments, Obesity and Diabetes Care, and Rare Disease. The Obesity and Diabetes care segment provides products for diabetes, obesity, cardiovascular, and other emerging therapy areas. The Rare Disease segment offers products in the areas of rare blood disorders, rare endocrine disorders, and hormone replacement therapy. The company also provides NovoPen 6 and NovoPen Echo Plus, smart insulin pens; Dose Check, an insulin dose guidance application; growth hormone pens and injection needles; and Wegovy pill an oral glucagon-like peptide-1 (GLP-1) receptor agonist therapy for weight management. The company has a collaboration with Anthropic accelerate the development of new medicines and advance AI-driven software development. It operates in Europe, Canada, the United States, Japan, Korea, Oceania, Southeast Asia, Mainland China, Hong Kong and Taiwan, Latin America, the Middle East, and Africa. It has a strategic collaboration with Orbis Medicines to discover and develop oral macrocycle therapeutics for cardiometabolic diseases. The company was formerly known as Novo Industri A/S and changed its name to Novo Nordisk A/S in April 1989. The company was founded in 1923 and is headquartered in Bagsvaerd, Denmark.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "NVO",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "SAP": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "SAP SE",
+      "sector": "Technology",
+      "industry": "Software - Application",
+      "country": "Germany",
+      "website": "https://www.sap.com",
+      "marketCap": 238550941696,
+      "enterpriseValue": 3344660430848,
+      "trailingPE": 25.738482,
+      "forwardPE": 21.813858,
+      "priceToSalesTrailing12Months": 6.0565906,
+      "priceToBook": 64.85251,
+      "enterpriseToEbitda": 272.944,
+      "profitMargins": 0.20413,
+      "operatingMargins": 0.29121,
+      "returnOnEquity": 0.18178,
+      "revenueGrowth": 0.132,
+      "earningsGrowth": 0.134,
+      "freeCashflow": 10038750208,
+      "operatingCashflow": 9882999808,
+      "totalCash": 10997000192,
+      "totalDebt": 10588000256,
+      "debtToEquity": 22.789,
+      "currentRatio": 1.157,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 12,
+      "targetMeanPrice": 283.75,
+      "targetHighPrice": 333.0,
+      "targetLowPrice": 263.0,
+      "52WeekChange": -0.14993209,
+      "beta": 0.728,
+      "sharesOutstanding": 1154204232,
+      "dividendYield": 1.42,
+      "ticker": "SAP",
+      "business_summary": "SAP SE, together with its subsidiaries, provides enterprise application and business solutions worldwide. It offers SAP Business AI; SAP S/4HANA that provides software capabilities for finance, risk and project management, procurement, manufacturing, supply chain and asset management, and research and development; SAP SuccessFactors solutions for human resources, including HR, time, payroll, talent and employee experience management, and analytics and planning; and spend management solutions that covers direct and indirect spend, travel and expense, and external workforce management. The company also provides SAP customer experience solutions; SAP Business Technology platform that enables customers and partners to build, integrate, and automate applications; and SAP Business Network, a business-to-business collaboration platform that helps digitalize key business processes across the supply chain and enables communication between trading partners. In addition, it offers SAP Signavio to help customers to discover, analyze, and understand business process operations; industry solutions that provide customers and partners with industry-specific solutions; and SAP LeanIX to visualize enterprise architecture, assess interdependencies and the potential impact of IT modernization, and manage the transition toward the target landscape. Further, the company provides WalkMe to execute workflows; SAP Enable Now, which offers e-learning content embedded in SAP workflows; Taulia solutions for working capital management; and sustainability solutions and services. Additionally, it provides services and support solutions. The company has a strategic collaboration with Fresenius SE & Co. KGaA and Avelios Medical GmbH for the development of a cloud-native, hospital information system that enables digitalization of clinical and administrative processes with AI integration. SAP SE was founded in 1972 and is headquartered in Walldorf, Germany.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "SAP",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "ASML": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "ASML Holding N.V.",
+      "sector": "Technology",
+      "industry": "Semiconductor Equipment & Materials",
+      "country": "Netherlands",
+      "website": "https://www.asml.com",
+      "marketCap": 527124267008,
+      "enterpriseValue": 29259770888192,
+      "trailingPE": 33.653297,
+      "forwardPE": 21.348152,
+      "priceToSalesTrailing12Months": 13.353877,
+      "priceToBook": 1174.3485,
+      "enterpriseToEbitda": 1808.279,
+      "profitMargins": 0.34135,
+      "operatingMargins": 0.38551998,
+      "returnOnEquity": 0.65636003,
+      "revenueGrowth": 0.552,
+      "earningsGrowth": 1.359,
+      "freeCashflow": 10374124544,
+      "operatingCashflow": 22725300224,
+      "totalCash": 12735099904,
+      "totalDebt": 1963000064,
+      "debtToEquity": 8.897,
+      "currentRatio": 1.487,
+      "recommendationKey": "strong_buy",
+      "numberOfAnalystOpinions": 17,
+      "targetMeanPrice": 1948.5865,
+      "targetHighPrice": 2786.8584,
+      "targetLowPrice": 820.229,
+      "52WeekChange": 0.28547657,
+      "beta": 1.367,
+      "sharesOutstanding": 385417742,
+      "dividendYield": 0.68,
+      "ticker": "ASML",
+      "business_summary": "ASML Holding N.V. provides lithography solutions for the development, production, marketing, sales, upgrading, and servicing of advanced semiconductor equipment systems. The company offers lithography, metrology, and inspection systems. It also provides extreme ultraviolet lithography systems; and deep ultraviolet lithography systems comprising immersion and dry lithography systems solutions to manufacture various range of semiconductor nodes and technologies. In addition, the company offers metrology and inspection systems, including YieldStar optical metrology systems, a diffraction-based wafer metrology platform to assess the quality of patterns on the wafers; and HMI electron beam solutions to locate and analyze individual chip defects. Further, it provides computational lithography solutions, and lithography systems and control software solutions; and refurbishes and upgrades lithography systems, as well as offers customer support and related services. Additionally, the company offers hardware, software, and services to chipmakers to produce the patterns of integrated circuits. It operates in Japan, South Korea, Singapore, Taiwan, China, rest of Asia, the Netherlands, rest of Europe, the Middle East, Africa, and the United States. The company was formerly known as ASM Lithography Holding N.V. and changed its name to ASML Holding N.V. in 2001. ASML Holding N.V. was founded in 1984 and is headquartered in Veldhoven, the Netherlands.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "ASML",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "AZN": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "AstraZeneca PLC",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - General",
+      "country": "United Kingdom",
+      "website": "https://www.astrazeneca.com",
+      "marketCap": 272435429376,
+      "enterpriseValue": 300306694144,
+      "trailingPE": 24.602242,
+      "forwardPE": 15.609602,
+      "priceToSalesTrailing12Months": 4.367072,
+      "priceToBook": 5.2670083,
+      "enterpriseToEbitda": 14.112,
+      "profitMargins": 0.17681,
+      "operatingMargins": 0.25803,
+      "returnOnEquity": 0.22568001,
+      "revenueGrowth": 0.067,
+      "earningsGrowth": 0.235,
+      "freeCashflow": 5628000256,
+      "operatingCashflow": 13232000000,
+      "totalCash": 8166000128,
+      "totalDebt": 34325000192,
+      "debtToEquity": 66.247,
+      "currentRatio": 1.006,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 12,
+      "targetMeanPrice": 212.08833,
+      "targetHighPrice": 240.0,
+      "targetLowPrice": 158.0,
+      "52WeekChange": -0.038942695,
+      "beta": 0.16,
+      "sharesOutstanding": 1550924624,
+      "dividendYield": 1.81,
+      "ticker": "AZN",
+      "business_summary": "AstraZeneca PLC, a biopharmaceutical company, focuses on the discovery, development, manufacture, and commercialization of prescription medicines. The company offers Imjudo, Datroway, Iressa, Tagrisso, Imfinzi, Lynparza, Calquence, Enhertu, Orpathys, Truqap, Zoladex, Faslodex, Crestor, Andexxa, Onglyza, Symlin, XIGDUO XR, Atacand, Atacand HCT, Atacand Plus, Farxiga/Forxiga, Plendil, Modip, Splendil, Munobal, Flodil, Tenormin, Tenormine, Prenormine, Atenol, Zestril, Brilinta/Brilique, Komboglyze, Qtern, Wainua, Byetta, Lokelma, Seloken ZOK, Toprol-XL, Betaloc ZOK, XIGDUO, Accolate, Accoleit, Vanticon, Bricanyl Respules, Eklira Genuair/Tudorza/Bretaris, Pulmicort Turbuhaler, Symbicort Turbuhaler, Airsupra, Bricanyl Turbuhaler, Fasenra, Rhinocort, Tezspire, Bevespi Aerosphere, Daliresp/Daxas, Oxis Turbuhaler, Saphnelo, Breztri Aerosphere, Duaklir Genuair, Pulmicort Respules, and Symbicort pMDI. It also provides Beyfortus, Kavigale, Evusheld, Fluenz/FluMist, Synagis, Kanuma, Ultomiris, Koselugo, Voydeya, Soliris, Strensiq, Nexium, and other medicines. The company offers its products for ocology, cardiovascular, renal and metabolism, respiratory & immunology, vaccines and immune, and therapies for rare diseases. It serves primary and specialty care physicians through distributors and local representative offices in the United Kingdom, USA, rest of Europe, Asia, Africa, and Australasia. It has a strategic agreement with Tempus and Pathos to develop the multimodal foundation model in oncology; CSPC Pharmaceutical Group Limited to advance the discovery and development of oral candidates; Nucs AI Inc. to develop AI-driven Response Prediction for Therapeutic Radioconjugates; and Carterra, Inc. to advances lab-in-the-loop drug discovery through new scientific research collaboration. The company was formerly known as Zeneca Group PLC and changed its name to AstraZeneca PLC in April 1999. AstraZeneca PLC was incorporated in 1992 and is based in Cambridge, the United Kingdom.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22AZN%22+OR+%22AstraZeneca+PLC%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "AZN",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "SHEL": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Shell plc",
+      "sector": "Energy",
+      "industry": "Oil & Gas Integrated",
+      "country": "United Kingdom",
+      "website": "https://www.shell.com",
+      "marketCap": 276282277888,
+      "enterpriseValue": 325054300160,
+      "trailingPE": 8.576388,
+      "forwardPE": 8.7047615,
+      "priceToSalesTrailing12Months": 0.8599022,
+      "priceToBook": 1.4263442,
+      "enterpriseToEbitda": 4.811,
+      "profitMargins": 0.1018,
+      "operatingMargins": 0.1525,
+      "returnOnEquity": 0.17432,
+      "revenueGrowth": 0.362,
+      "earningsGrowth": 1.367,
+      "freeCashflow": 29048250368,
+      "operatingCashflow": 57976000512,
+      "totalCash": 36424998912,
+      "totalDebt": 76074999808,
+      "debtToEquity": 38.13,
+      "currentRatio": 1.377,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 17,
+      "targetMeanPrice": 111.11176,
+      "targetHighPrice": 129.0,
+      "targetLowPrice": 101.0,
+      "52WeekChange": 0.35070765,
+      "beta": -0.209,
+      "sharesOutstanding": 2796379254,
+      "dividendYield": 3.15,
+      "ticker": "SHEL",
+      "business_summary": "Shell plc operates as an energy and petrochemical company in Europe, Asia, Oceania, Africa, the United States, and other parts of the Americas. It operates through the following segments: Integrated Gas, Upstream, Marketing, Chemicals and Products, and Renewables and Energy Solutions. The company explores for and extracts natural gas to produce liquefied natural gas or convert it into gas-to-liquids (GTL) fuels and other products; explores for and extracts crude oil, natural gas, and natural gas liquids; and operates marketing and transportation of oil, gas, and liquids, supported by the infrastructure required to deliver them to market or to process them within Shell's chemical manufacturing plants and refineries. It is also involved in marketing, which includes mobility, lubricants, and sectors focused on decarbonization; operates a retail network, including electric vehicle charging, convenience retail, and the wholesale commercial fuels business for transport and industry; sells products for road transport and machinery in manufacturing, mining, power generation, agriculture, and construction; and provides low-carbon energy solutions, such as biofuels, to a broad range of commercial customers, including those in the aviation, marine, and agriculture sectors. In addition, the company offers chemicals and products, including chemicals manufacturing plants with their own marketing network, and refineries that turn crude oil and other feedstocks into a range of oil products, which are moved and marketed around the world for domestic, industrial, and transport use; and operates a pipeline business, trading, and optimization of crude oil, oil products, and petrochemicals. The company was formerly known as Royal Dutch Shell plc and changed its name to Shell plc in January 2022. Shell plc was founded in 1897 and is headquartered in London, United Kingdom.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22SHEL%22+OR+%22Shell+plc%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "SHEL",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "RIO": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Rio Tinto Group",
+      "sector": "Basic Materials",
+      "industry": "Other Industrial Metals & Mining",
+      "country": "United Kingdom",
+      "website": "https://www.riotinto.com",
+      "marketCap": 124183093248,
+      "enterpriseValue": 145632280576,
+      "trailingPE": 10.345528,
+      "forwardPE": 9.585952,
+      "priceToSalesTrailing12Months": 2.0096629,
+      "priceToBook": 1.8962349,
+      "enterpriseToEbitda": 6.356,
+      "profitMargins": 0.19584998,
+      "operatingMargins": 0.26689,
+      "returnOnEquity": 0.19312,
+      "revenueGrowth": 0.155,
+      "earningsGrowth": 0.469,
+      "freeCashflow": 3595500032,
+      "operatingCashflow": 19081000960,
+      "totalCash": 9507000320,
+      "totalDebt": 22851999744,
+      "debtToEquity": 31.872,
+      "currentRatio": 1.424,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 7,
+      "targetMeanPrice": 99.5,
+      "targetHighPrice": 112.0,
+      "targetLowPrice": 86.5,
+      "52WeekChange": -0.031238258,
+      "beta": 0.713,
+      "sharesOutstanding": 1254747447,
+      "dividendYield": 6.0,
+      "ticker": "RIO",
+      "business_summary": "Rio Tinto Group engages in exploring, mining, and processing mineral resources worldwide. The company operates through Iron Ore; Aluminium and lithium; and Copper segments. The Iron Ore segment engages in the iron ore mining, and salt and gypsum production in Western Australia. The Aluminum and lithium segment is involved in bauxite mining; alumina refining; and aluminium smelting, and recycling, as well as mining and processing of lithium. The Copper segment engages in mining and refining of copper, gold, silver, molybdenum, and other by-products and exploration activities. It also owns and operates open pit and underground mines; and refineries, smelters, processing plants and power, and shipping facilities. The company was founded in 1873 and is headquartered in London, the United Kingdom.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "RIO",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "PBR": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Petróleo Brasileiro S.A. - Petrobras",
+      "sector": "Energy",
+      "industry": "Oil & Gas Integrated",
+      "country": "Brazil",
+      "website": "https://petrobras.com.br",
+      "marketCap": 106267598848,
+      "enterpriseValue": 408229576704,
+      "trailingPE": 3.907583,
+      "forwardPE": 3.9895194,
+      "priceToSalesTrailing12Months": 0.1801329,
+      "priceToBook": 1.0583637,
+      "enterpriseToEbitda": 1.514,
+      "profitMargins": 0.23803,
+      "operatingMargins": 0.38102,
+      "returnOnEquity": 0.30236998,
+      "revenueGrowth": 0.324,
+      "earningsGrowth": 0.215,
+      "freeCashflow": 115579871232,
+      "operatingCashflow": 222489001984,
+      "totalCash": 62635999232,
+      "totalDebt": 362505011200,
+      "debtToEquity": 71.694,
+      "currentRatio": 0.898,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 13,
+      "targetMeanPrice": 21.01923,
+      "targetHighPrice": 27.0,
+      "targetLowPrice": 16.5,
+      "52WeekChange": 0.40675104,
+      "beta": -0.188,
+      "sharesOutstanding": 3721115691,
+      "dividendYield": 13.26,
+      "ticker": "PBR",
+      "business_summary": "Petróleo Brasileiro S.A. - Petrobras explores, produces, and sells oil and gas in Brazil, China, the United States, the Americas, Asia, Europe, Singapore, and internationally. It operates through three segments: Exploration and Production; Refining, Transportation & Marketing; and Gas & Low Carbon Energies. The Exploration and Production segment explores, develops, and produces crude oil, natural gas liquids, and natural gas primarily for supplies to the domestic refineries. Its Refining, Transportation and Marketing segment engages in the refining, logistics, transport, acquisition, and export of crude oil; trading of oil products; and production of fertilizers, as well as holding interests in petrochemical companies. The Gas and Low Carbon Energies segment is involved in the logistic and trading of natural gas and electricity; transportation and trading of liquefied natural gas; generation of electricity through thermoelectric power plants; renewable energy business; low carbon business; and natural gas processing business, as well as production of biodiesel and its co-products. It also engages in prospecting, drilling, refining, processing, trading, and transporting crude oil from producing onshore and offshore oil fields, and shale or other rocks, as well as oil products, natural gas, and other liquid hydrocarbons. In addition, the company engages in research, development, production, transportation, distribution, and trading of energy. Petróleo Brasileiro S.A. - Petrobras was incorporated in 1953 and is headquartered in Rio De Janeiro, Brazil.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "PBR",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "GSK": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "GSK plc",
+      "sector": "Healthcare",
+      "industry": "Drug Manufacturers - General",
+      "country": "United Kingdom",
+      "website": "https://www.gsk.com",
+      "marketCap": 98032771072,
+      "enterpriseValue": 118828859392,
+      "trailingPE": 16.947735,
+      "forwardPE": 9.874518,
+      "priceToSalesTrailing12Months": 2.9226,
+      "priceToBook": 3.8813837,
+      "enterpriseToEbitda": 10.34,
+      "profitMargins": 0.12971,
+      "operatingMargins": 0.30543,
+      "returnOnEquity": 0.2827,
+      "revenueGrowth": 0.04,
+      "earningsGrowth": -0.228,
+      "freeCashflow": 5553500160,
+      "operatingCashflow": 8917999616,
+      "totalCash": 2961999872,
+      "totalDebt": 23801999360,
+      "debtToEquity": 129.626,
+      "currentRatio": 0.864,
+      "recommendationKey": "hold",
+      "numberOfAnalystOpinions": 9,
+      "targetMeanPrice": 56.76444,
+      "targetHighPrice": 70.0,
+      "targetLowPrice": 49.0,
+      "52WeekChange": 0.00081562996,
+      "beta": 0.26,
+      "sharesOutstanding": 2015476398,
+      "dividendYield": 3.74,
+      "ticker": "GSK",
+      "business_summary": "GSK plc, together with its subsidiaries, engages in the research, development, and manufacture of vaccines, specialty medicines, and general medicines to prevent and treat disease in the United Kingdom, the United States, and internationally. It operates through Commercial Operations and Total R&D segments. The company offers specialty medicines that include oncology, respiratory/immunology, inflammation, and inhaled medicines for HIV, respiratory eosinophildriven diseases, lupus and lupus nephritis, ovarian cancer, and endometrial cancer. It also provides vaccines for Shingles, Meningitis, RSV, Seasonal Influenza, Hepatitis, Diphtheria, Tetanus, Acellular Pertussis, Rotavirus, Pertussis, Polio, Haemophilus, Invasive Diseases, Pneumonia, Acute Otitis Media, Measles, Mumps, Rubella and Chickenpox, and Human Papilloma Virus. Additionally, the company offers general medicines for asthma, COPD, bacterial infection, benign prostatic hyperplasia, allergic rhinitis, and inflammatory skin conditions. It also focuses on the discovery, development, and commercialization of oral small molecule therapies for patients with unmet needs in oncology and inflammatory diseases. It has a collaboration agreement with CureVac to develop mRNA vaccines for infectious diseases; and strategic research collaboration with Engitix Ltd. to identify and validate novel therapeutic targets driving liver fibrosis regression. The company has a strategic alliance with AN2 Therapeutics, Inc. for the development of new therapies for TB. GSK plc was formerly known as GlaxoSmithKline plc and changed its name to GSK plc in May 2022. The company was founded in 1715 and is headquartered in London, United Kingdom.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "GSK",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "UL": {
+    "research_date": "2026-12-30",
+    "snapshot": {
+      "longName": "Unilever PLC",
+      "sector": "Consumer Defensive",
+      "industry": "Household & Personal Products",
+      "country": "United Kingdom",
+      "website": "https://www.unilever.com",
+      "marketCap": 139172151296,
+      "enterpriseValue": 168696692736,
+      "trailingPE": 13.056565,
+      "forwardPE": 16.707718,
+      "priceToSalesTrailing12Months": 2.7493513,
+      "priceToBook": 7.649207,
+      "enterpriseToEbitda": 15.511,
+      "profitMargins": 0.18319,
+      "operatingMargins": 0.20030001,
+      "returnOnEquity": 0.31869,
+      "revenueGrowth": 0.005,
+      "earningsGrowth": -0.056,
+      "freeCashflow": 6732624896,
+      "operatingCashflow": 8636999680,
+      "totalCash": 5943000064,
+      "totalDebt": 32110000128,
+      "debtToEquity": 175.397,
+      "currentRatio": 0.74,
+      "recommendationKey": "buy",
+      "numberOfAnalystOpinions": 5,
+      "targetMeanPrice": 72.63239,
+      "targetHighPrice": 79.4656,
+      "targetLowPrice": 66.615425,
+      "52WeekChange": -0.00290519,
+      "beta": 0.45,
+      "sharesOutstanding": 2153367701,
+      "dividendYield": 3.2,
+      "ticker": "UL",
+      "business_summary": "Unilever PLC operates as a fast-moving consumer goods company in the Asia Pacific, Africa, the Americas, and Europe. It operates through four segments: Beauty & Wellbeing, Personal Care, Home Care, and Foods. The Beauty & Wellbeing segment offers hair care, such as shampoo, conditioner, and styling; face, hand, and body moisturizer skin care products; and Prestige Beauty and Wellbeing products. The Personal Care segment provides soap and shower skin cleansing products; and deodorant and oral care, including toothpaste, toothbrush, and mouthwash products. The Home Care segment offers washing powders and liquids, and rinse conditioner fabric care products; and a range of home and hygiene cleaning products. The Foods segment provides cooking aids and mini meals comprising soups, bouillons, and seasonings, as well as mayonnaise and ketchup condiments; and Unilever food solutions. The company provides its products under the AXE, Clear, Cif, Closeup, Comfort, Dermalogica, Domestos, Dove, Dove Men+Care, Hellmann's, Horlicks, Knorr, LUX, Lifebuoy, Liquid I.V., Nexxus, Nutrafol, OMO, Pond's, Paula's Choice, Pepsodent, Radiant, Rexona, Sunlight, Sunsilk, Surf, TRESemmé, and Vaseline brand names. Unilever PLC was founded in 1860 and is headquartered in London, the United Kingdom.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22UL%22+OR+%22Unilever+PLC%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "UL",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
   }
 }
