@@ -5340,5 +5340,334 @@
       "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
       "coverage": "SEC data unavailable"
     }
+  },
+  "SONY": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "Sony Group Corporation",
+      "sector": "Technology",
+      "industry": "Consumer Electronics",
+      "country": "Japan",
+      "website": "https://www.sony.com",
+      "marketCap": 153546309632,
+      "enterpriseValue": 684815548416,
+      "trailingPE": 19.694029,
+      "forwardPE": 22.17647,
+      "priceToSalesTrailing12Months": 0.011795544,
+      "priceToBook": 2.8505764,
+      "enterpriseToEbitda": 0.298,
+      "profitMargins": -0.010290001,
+      "operatingMargins": 0.15024,
+      "returnOnEquity": 0.15049,
+      "revenueGrowth": 0.103,
+      "earningsGrowth": 0.273,
+      "freeCashflow": 2302711955456,
+      "operatingCashflow": 2129360977920,
+      "totalCash": 2009334022144,
+      "totalDebt": 2086850002944,
+      "debtToEquity": 23.178,
+      "currentRatio": 1.247,
+      "recommendationKey": "none",
+      "numberOfAnalystOpinions": 4,
+      "targetMeanPrice": 31.75,
+      "targetHighPrice": 34.0,
+      "targetLowPrice": 26.0,
+      "52WeekChange": 0.03125,
+      "beta": 0.791,
+      "sharesOutstanding": 5818352087,
+      "dividendYield": 0.71,
+      "ticker": "SONY",
+      "business_summary": "Sony Group Corporation develops, designs, produces, manufactures, supplies, and sells electronic equipment, instruments, and devices for consumer, professional, and industrial use in Japan, the United States, Europe, China, the Asia-Pacific, and internationally. The company operates through Game & Network Services, Music, Pictures, Entertainment Technology & Services, and Imaging & Sensing Solutions. It develops, designs, produces, manufactures, provides, and sells smartphones and image sensors; plans, produces, manufactures, and sells music software, performances and merchandise, song lyrics and music management, licensing, animation works, and game applications. The company is also involved in the production, acquisition, sale, and distribution of motion pictures and television programs; operates television networks and direct-to-consumer distribution services; insurance business, including life insurance and non-life insurance; internet banking; production and sale of digital software add-on content; manufacturing and sales of home video game consoles; and interchangeable lens, projectors, and medical equipment, as well as offers NEIRO, a program which combines performance and visual storytelling. It has a strategic partnership with TCL Electronics Holdings Limited in the home entertainment sector; and a non-binding memorandum of understanding with Taiwan Semiconductor Manufacturing Company Limited for a strategic partnership regarding the development and manufacturing of image sensors. The company was formerly known as Sony Corporation and changed its name to Sony Group Corporation in April 2021. Sony Group Corporation was incorporated in 1946 and is headquartered in Tokyo, Japan.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22SONY%22+OR+%22Sony+Group+Corporation%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "SONY",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "TM": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "Toyota Motor Corporation",
+      "sector": "Consumer Cyclical",
+      "industry": "Auto Manufacturers",
+      "country": "Japan",
+      "website": "https://global.toyota",
+      "marketCap": 260974821376,
+      "enterpriseValue": 34024410054656,
+      "trailingPE": 10.142726,
+      "forwardPE": 14.095691,
+      "priceToSalesTrailing12Months": 0.004922506,
+      "priceToBook": 17.703268,
+      "enterpriseToEbitda": 5.714,
+      "profitMargins": 0.08132,
+      "operatingMargins": 0.074640006,
+      "returnOnEquity": 0.115839995,
+      "revenueGrowth": 0.086,
+      "earningsGrowth": -0.101,
+      "freeCashflow": -3042246393856,
+      "operatingCashflow": 4132235116544,
+      "totalCash": 14226496159744,
+      "totalDebt": 43199817056256,
+      "debtToEquity": 112.774,
+      "currentRatio": 1.193,
+      "recommendationKey": "none",
+      "numberOfAnalystOpinions": 4,
+      "targetMeanPrice": 238.07802,
+      "targetHighPrice": 253.0,
+      "targetLowPrice": 230.0,
+      "52WeekChange": 0.027095199,
+      "beta": 0.335,
+      "sharesOutstanding": 1173289700,
+      "dividendYield": 2.84,
+      "ticker": "TM",
+      "business_summary": "Toyota Motor Corporation designs, manufactures, assembles, and sells passenger vehicles, minivans and commercial vehicles, and related parts and accessories in Japan, North America, Europe, Asia, Central and South America, Oceania, Africa, the Middle East, and internationally. The company operates through Automotive, Financial Services, and All Other segments. The company offers subcompact and compact cars; mini-vehicles; mid-size, luxury, sports, and specialty cars; recreational and sport-utility vehicles; pickup trucks; minivans; trucks; and buses. It also develops and sells battery and hybrid electric vehicles and batteries. In addition, the company provides financial services, such as retail financing and leasing, wholesale financing, insurance, and credit cards. Further, it operates GAZOO.com, a web portal for automobile information, as well as engages in telecommunications and other businesses. It offers vehicles under the Toyota and Lexus brand names. It has strategic manufacturing alliance with Joby Aviation, Inc. to establish a joint venture to realize air mobility. Toyota Motor Corporation was founded in 1933 and is headquartered in Toyota, Japan.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22TM%22+OR+%22Toyota+Motor+Corporation%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "TM",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "SPY": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "State Street SPDR S&P 500 ETF Trust",
+      "trailingPE": 22.133303,
+      "priceToBook": 1.6998508,
+      "sharesOutstanding": 917782016,
+      "dividendYield": 1.03,
+      "ticker": "SPY",
+      "business_summary": "The trust seeks to achieve its investment objective by holding a portfolio of the common stocks that are included in the index (the “Portfolio”), with the weight of each stock in the Portfolio substantially corresponding to the weight of such stock in the index.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22SPY%22+OR+%22State+Street+SPDR+S%26P+500+ETF+Trust%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+      }
+    ],
+    "sec": {
+      "ticker": "SPY",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "QQQ": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "Invesco QQQ Trust",
+      "trailingPE": 25.150751,
+      "priceToBook": 1.8716565,
+      "sharesOutstanding": 393100000,
+      "dividendYield": 0.47,
+      "ticker": "QQQ",
+      "business_summary": "To maintain the correspondence between the composition and weights of the securities in the trust (the \"securities\") and the stocks in the NASDAQ-100 Index®, the adviser adjusts the securities from time to time to conform to periodic changes in the identity and/or relative weights of index securities. The composition and weighting of the securities portion of a portfolio deposit are also adjusted to conform to changes in the index.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "QQQ",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "IWM": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "iShares Russell 2000 ETF",
+      "trailingPE": 13.751108,
+      "priceToBook": 1.2000787,
+      "sharesOutstanding": 281049984,
+      "dividendYield": 1.0,
+      "ticker": "IWM",
+      "business_summary": "The underlying index is a float-adjusted capitalization-weighted index of equity securities issued by the approximately 1,933 smallest issuers in the Russell 3000 Index. The fund may use derivatives to gain or reduce exposure to the components of the underlying index or exposure to one or more market risk factors associated with such components.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "IWM",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "DIA": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "State Street SPDR Dow Jones Industrial Average ETF Trust",
+      "trailingPE": 19.33284,
+      "priceToBook": 1.3925414,
+      "sharesOutstanding": 81242896,
+      "dividendYield": 1.41,
+      "ticker": "DIA",
+      "business_summary": "The Trust’s Portfolio consists of substantially all of the component common stocks that comprise the DJIA, which are weighted in accordance with the terms of the Trust Agreement.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "DIA",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "GLD": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "SPDR Gold Shares",
+      "priceToBook": 1.8952812,
+      "sharesOutstanding": 260300000,
+      "dividendYield": 0.0,
+      "ticker": "GLD",
+      "business_summary": "The Trust holds gold bars and from time to time, issues Baskets in exchange for deposits of gold and distributes gold in connection with redemptions of Baskets. The investment objective of the Trust is for the Shares to reflect the performance of the price of gold bullion, less the Trust’s expenses. The Sponsor believes that, for many investors, the Shares represent a cost-effective investment in gold.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "GLD",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "SLV": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "iShares Silver Trust",
+      "priceToBook": 1.7060145,
+      "sharesOutstanding": 341449984,
+      "dividendYield": 0.0,
+      "ticker": "SLV",
+      "business_summary": "The Trust seeks to reflect such performance before payment of the Trust's expenses and liabilities. It is not actively managed. The Trust does not engage in any activities designed to obtain a profit from, or to ameliorate losses caused by, changes in the price of silver.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "SLV",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "TLT": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "iShares 20+ Year Treasury Bond ETF",
+      "forwardPE": -3958.5,
+      "priceToBook": 0.5318241,
+      "sharesOutstanding": 109700000,
+      "dividendYield": 4.8,
+      "ticker": "TLT",
+      "business_summary": "The underlying index consists of publicly-issued U.S. Treasury securities that have a remaining maturity greater than twenty years and have $300 million or more of outstanding face value, excluding amounts held by the Federal Reserve System (the “Fed”). The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in U.S. Treasury securities that manager believes will help the fund track the underlying index.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Max retries exceeded with url: /api/v2/doc/doc?query=%22TLT%22+OR+%22iShares+20%2B+Year+Treasury+Bond+ETF%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h (Caused by ConnectTimeoutError(<HTTPSConnection(host='api.gdeltproject.org', port=443) at 0x7f437cbf7210>, 'Connection to api.gdeltproject.org timed out. (connect timeout=10)'))"
+      }
+    ],
+    "sec": {
+      "ticker": "TLT",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "HYG": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "iShares iBoxx $ High Yield Corporate Bond ETF",
+      "trailingPE": 10.461086,
+      "forwardPE": 1268.0,
+      "priceToBook": 0.8648796,
+      "sharesOutstanding": 195600000,
+      "dividendYield": 6.12,
+      "ticker": "HYG",
+      "business_summary": "The underlying index is a rules-based index consisting of U.S. dollar-denominated, high yield corporate bonds for sale in the U.S. The fund will invest at least 80% of its assets in the component securities of the underlying index, and the fund will invest at least 90% of its assets in fixed income securities of the types included in the underlying index that the advisor believes will help the fund track the underlying index.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "HYG",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "EEM": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "iShares MSCI Emerging Markets ETF",
+      "trailingPE": 4.137449,
+      "priceToBook": 1.072509,
+      "sharesOutstanding": 752400000,
+      "dividendYield": 1.86,
+      "ticker": "EEM",
+      "business_summary": "The fund generally will invest at least 80% of its assets in the component securities of its underlying index and in investments that have economic characteristics that are substantially identical to the component securities of its underlying index. The index is designed to measure equity market performance in the global emerging markets. The underlying index includes large- and mid-capitalization companies and may change over time.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "EEM",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "XLE": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "State Street Energy Select Sector SPDR ETF",
+      "trailingPE": 13.813765,
+      "priceToBook": 1.2025328,
+      "sharesOutstanding": 186424000,
+      "dividendYield": 2.45,
+      "ticker": "XLE",
+      "business_summary": "In seeking to track the performance of the index, the fund employs a replication strategy. It generally invests substantially all, but at least 95%, of its total assets in the securities comprising the index. The index includes companies that have been identified as Energy companies by the GICS®, including securities of companies from the following industries: oil, gas and consumable fuels; and energy equipment and services. It is non-diversified.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "XLE",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
   }
 }
