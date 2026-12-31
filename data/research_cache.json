@@ -1,19 +1,19 @@
 {
   "AAPL": {
-    "research_date": "2026-12-28",
+    "research_date": "2026-12-31",
     "snapshot": {
       "longName": "Apple Inc.",
       "sector": "Technology",
       "industry": "Consumer Electronics",
       "country": "United States",
       "website": "https://www.apple.com",
-      "marketCap": 5023339642880,
-      "enterpriseValue": 5061096243200,
-      "trailingPE": 38.49332,
-      "forwardPE": 32.69384,
-      "priceToSalesTrailing12Months": 10.490775,
-      "priceToBook": 44.816547,
-      "enterpriseToEbitda": 29.513,
+      "marketCap": 4940651560960,
+      "enterpriseValue": 4978408161280,
+      "trailingPE": 37.85969,
+      "forwardPE": 32.155674,
+      "priceToSalesTrailing12Months": 10.318089,
+      "priceToBook": 44.07883,
+      "enterpriseToEbitda": 29.031,
       "profitMargins": 0.27604,
       "operatingMargins": 0.33009997,
       "returnOnEquity": 1.42257,
@@ -30,10 +30,10 @@
       "targetMeanPrice": 350.33212,
       "targetHighPrice": 425.0,
       "targetLowPrice": 250.0,
-      "52WeekChange": 0.2626753,
+      "52WeekChange": 0.2631501,
       "beta": 1.071,
       "sharesOutstanding": 14532182000,
-      "dividendYield": 0.31,
+      "dividendYield": 0.32,
       "ticker": "AAPL",
       "business_summary": "Apple Inc. designs, manufactures, and markets smartphones, personal computers, tablets, wearables, and accessories. The company offers iPhone, a line of smartphones; Mac, a line of personal computers; iPad, a line of multi-purpose tablets; and wearables, home, and accessories, including Apple Watch, AirPods, Beats products, Apple Vision Pro, Apple TV 4K, HomePod, and Apple HomeView, as well as Apple branded and third-party accessories. It also provides advertising services comprising third-party licensing arrangements and own advertising platforms; AppleCare and cloud services; and payment services, including Apple Card and Apple Pay. In addition, the company operates App Store that allow customers to discover and download applications and digital content, such as books, music, video, games, and podcasts. Further, it provides digital content through subscription-based services, including Apple Arcade, a game service; Apple Fitness+, a personalized fitness service; Apple Music, which offers users a curated listening experience; Apple News+, a news and magazine service; and Apple TV, which offers original content and live sports. The company sells its products and resells third-party products through its retail and online stores, and direct sales force; its services through its various service platforms; and third-party cellular network carriers and other resellers. It serves consumer, small and mid-sized business, education, enterprise, and government markets. The company operates in North and South America, European countries, India, the Middle East, Africa, China mainland, Hong Kong, Taiwan, Japan, Australia, New Zealand, and rest of Asia. The company was formerly known as Apple Computer, Inc. and changed its name to Apple Inc. in January 2007. Apple Inc. was founded in 1976 and is headquartered in Cupertino, California.",
       "quote_currency": "USD"
@@ -50,20 +50,20 @@
     }
   },
   "MSFT": {
-    "research_date": "2026-12-28",
+    "research_date": "2026-12-31",
     "snapshot": {
       "longName": "Microsoft Corporation",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "country": "United States",
       "website": "https://www.microsoft.com",
-      "marketCap": 3465285206016,
-      "enterpriseValue": 3534707228672,
-      "trailingPE": 24.354385,
-      "forwardPE": 19.222055,
-      "priceToSalesTrailing12Months": 10.002411,
-      "priceToBook": 7.3657875,
-      "enterpriseToEbitda": 17.185,
+      "marketCap": 3432164360192,
+      "enterpriseValue": 3501586382848,
+      "trailingPE": 24.121609,
+      "forwardPE": 19.038332,
+      "priceToSalesTrailing12Months": 9.906809,
+      "priceToBook": 7.295386,
+      "enterpriseToEbitda": 17.024,
       "profitMargins": 0.41169998,
       "operatingMargins": 0.47104,
       "returnOnEquity": 0.34221,
@@ -80,10 +80,10 @@
       "targetMeanPrice": 635.32465,
       "targetHighPrice": 870.0,
       "targetLowPrice": 440.0,
-      "52WeekChange": -0.042024255,
+      "52WeekChange": -0.045035362,
       "beta": 1.057,
       "sharesOutstanding": 7426194552,
-      "dividendYield": 0.84,
+      "dividendYield": 0.85,
       "ticker": "MSFT",
       "business_summary": "Microsoft Corporation, a technology company, develops and supports a portfolio of technology solutions for individuals and businesses worldwide. Its products include operating systems, server applications, business solution applications, software development tools, desktop and server management tools, and video games; and devices, such as PCs, tablets, gaming and entertainment consoles, other intelligent devices, and related accessories. The company's Productivity and Business Processes segment offers Microsoft 365 Commercial, Enterprise Mobility + Security, Power BI, Exchange, SharePoint, Microsoft Teams, Microsoft 365 Security and Compliance, Microsoft 365 Copilot, and Windows Commercial on-premises and Office licensed on-premises. This segment also provides Microsoft 365 Consumer products and cloud services; LinkedIn, including talent solutions, marketing solutions, subscriptions, and sales solutions; Dynamics 365, a set of cloud-based applications; and on-premises ERP and CRM applications. Its Intelligent Cloud segment offers server products and cloud services; cloud and AI consumption-based services, GitHub cloud services, health and life sciences cloud services, as well as virtual desktop offerings, and other cloud services; SQL Server, Windows Server, Visual Studio, System Center, and related client access licenses; and enterprise support services, industry solutions, Microsoft partner network, and learning experience. The company's More Personal Computing segment provides Windows OEM licensing and devices comprising Surface and PC accessories; XBOX hardware, and XBOX first- and third-party content and services; XBOX Game Pass and other subscriptions; XBOX Cloud Gaming, advertising, and other cloud services; and search advertising consisting of Bing, Copilot, Microsoft News, Microsoft Edge, and third-party affiliates. It sells its products through partners and retail networks. The company was founded in 1975 and is headquartered in Redmond, Washington.",
       "quote_currency": "USD"
@@ -100,20 +100,20 @@
     }
   },
   "NVDA": {
-    "research_date": "2026-12-28",
+    "research_date": "2026-12-31",
     "snapshot": {
       "longName": "NVIDIA Corporation",
       "sector": "Technology",
       "industry": "Semiconductors",
       "country": "United States",
       "website": "https://www.nvidia.com",
-      "marketCap": 3403919917056,
-      "enterpriseValue": 3365901959168,
-      "trailingPE": 15.234157,
-      "forwardPE": 8.523114,
-      "priceToSalesTrailing12Months": 9.408084,
-      "priceToBook": 12.798232,
-      "enterpriseToEbitda": 13.836,
+      "marketCap": 3280079945728,
+      "enterpriseValue": 3242061987840,
+      "trailingPE": 14.6799135,
+      "forwardPE": 8.21303,
+      "priceToSalesTrailing12Months": 9.065803,
+      "priceToBook": 12.332611,
+      "enterpriseToEbitda": 13.326,
       "profitMargins": 0.62535,
       "operatingMargins": 0.66082,
       "returnOnEquity": 1.17364,
@@ -127,20 +127,20 @@
       "currentRatio": 4.084,
       "recommendationKey": "buy",
       "numberOfAnalystOpinions": 59,
-      "targetMeanPrice": 233.3939,
+      "targetMeanPrice": 231.90237,
       "targetHighPrice": 360.0,
       "targetLowPrice": 135.0,
-      "52WeekChange": -0.24646688,
+      "52WeekChange": -0.24873996,
       "beta": 2.318,
       "sharesOutstanding": 24000000000,
-      "dividendYield": 0.71,
+      "dividendYield": 0.73,
       "ticker": "NVDA",
       "business_summary": "NVIDIA Corporation operates as a data center scale AI infrastructure company in the United States, Taiwan, China, Hong Kong, Europe, and internationally. It operates through Compute & Networking, and Graphics segments. The Compute & Networking segment provides data center accelerated computing and networking platforms and artificial intelligence solutions and software, and automotive platforms and autonomous and electric vehicle solutions, including software. The Graphics segment offers GeForce GPUs for gaming and PCs; Quadro/NVIDIA RTX GPUs for enterprise workstation graphics. The company's products are used in gaming, professional visualization, data center, and automotive markets. It sells its products to original equipment manufacturers, original device manufacturers, system integrators and distributors, independent software vendors, cloud service providers, add-in board manufacturers, distributors, automotive manufacturers and tier-1 automotive suppliers, and other ecosystem participants. It has a collaboration with Cisco to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. It has a collaboration with ChipAgents to develop Build-A-Chip-Bench, a benchmark for AI agents carrying chip design tasks and The Company has a strategic alliance with MediaTek to build the next generations of AI computing platforms. NVIDIA Corporation was incorporated in 1993 and is headquartered in Santa Clara, California.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "Expecting value: line 1 column 1 (char 0)"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -150,20 +150,20 @@
     }
   },
   "AMZN": {
-    "research_date": "2026-12-28",
+    "research_date": "2026-12-31",
     "snapshot": {
       "longName": "Amazon.com, Inc.",
       "sector": "Consumer Cyclical",
       "industry": "Internet Retail",
       "country": "United States",
       "website": "https://www.amazon.com",
-      "marketCap": 2965070413824,
-      "enterpriseValue": 3155685539840,
-      "trailingPE": 22.16734,
-      "forwardPE": 25.084734,
-      "priceToSalesTrailing12Months": 3.7181664,
-      "priceToBook": 4.8312984,
-      "enterpriseToEbitda": 17.177,
+      "marketCap": 2939443478528,
+      "enterpriseValue": 3130058604544,
+      "trailingPE": 21.957996,
+      "forwardPE": 24.867926,
+      "priceToSalesTrailing12Months": 3.6860304,
+      "priceToBook": 4.7895412,
+      "enterpriseToEbitda": 17.037,
       "profitMargins": 0.16900998,
       "operatingMargins": 0.13087,
       "returnOnEquity": 0.27416,
@@ -180,7 +180,7 @@
       "targetMeanPrice": 327.2036,
       "targetHighPrice": 405.0,
       "targetLowPrice": 230.0,
-      "52WeekChange": 0.18158317,
+      "52WeekChange": 0.18702888,
       "beta": 1.46,
       "sharesOutstanding": 10813138306,
       "dividendYield": 0.0,
@@ -200,20 +200,20 @@
     }
   },
   "GOOGL": {
-    "research_date": "2026-12-28",
+    "research_date": "2026-12-31",
     "snapshot": {
       "longName": "Alphabet Inc.",
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
       "country": "United States",
       "website": "https://abc.xyz",
-      "marketCap": 3601035427840,
-      "enterpriseValue": 3504291446784,
-      "trailingPE": 15.311553,
-      "forwardPE": 18.938486,
-      "priceToSalesTrailing12Months": 7.64392,
-      "priceToBook": 5.460053,
-      "enterpriseToEbitda": 18.889,
+      "marketCap": 3467522342912,
+      "enterpriseValue": 3370778624000,
+      "trailingPE": 14.743857,
+      "forwardPE": 18.236317,
+      "priceToSalesTrailing12Months": 7.360512,
+      "priceToBook": 5.2576146,
+      "enterpriseToEbitda": 18.17,
       "profitMargins": 0.50031,
       "operatingMargins": 0.33321,
       "returnOnEquity": 0.44286,
@@ -227,20 +227,20 @@
       "currentRatio": 2.786,
       "recommendationKey": "strong_buy",
       "numberOfAnalystOpinions": 56,
-      "targetMeanPrice": 391.76465,
+      "targetMeanPrice": 393.43787,
       "targetHighPrice": 500.0,
       "targetLowPrice": 300.0,
-      "52WeekChange": -0.065856636,
+      "52WeekChange": -0.08769965,
       "beta": 1.197,
       "sharesOutstanding": 5888000000,
-      "dividendYield": 0.3,
+      "dividendYield": 0.31,
       "ticker": "GOOGL",
       "business_summary": "Alphabet Inc. offers various products and platforms in the United States, Europe, the Middle East, Africa, the Asia-Pacific, Canada, and Latin America. It operates through Google Services, Google Cloud, and Other Bets segments. The Google Services segment provides products and services, including ads, Android, Chrome, devices, Gmail, Google Drive, Google Maps, Google Photos, Google Play, Search, and YouTube. It is also involved in the sale of apps and in-app purchases and digital content in Google Play and YouTube; and devices, as well as the provision of YouTube consumer subscription services, such as YouTube TV, YouTube Music and Premium, NFL Sunday Ticket, and Google One. The Google Cloud segment offers consumption-based fees and subscriptions for AI solutions, including AI infrastructure, Vertex AI platform, and Gemini enterprise. It also provides cybersecurity, and data and analytics services; Google Workspace that include cloud-based communication and collaboration tools for enterprises, such as Calendar, Gmail, Docs, Drive, and Meet; and other enterprise services. The Other Bets segment sells transportation and internet services. Alphabet Inc. was incorporated in 1998 and is headquartered in Mountain View, California.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "Expecting value: line 1 column 1 (char 0)"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -250,20 +250,20 @@
     }
   },
   "META": {
-    "research_date": "2026-12-28",
+    "research_date": "2026-12-31",
     "snapshot": {
       "longName": "Meta Platforms, Inc.",
       "sector": "Communication Services",
       "industry": "Internet Content & Information",
       "country": "United States",
       "website": "https://www.meta.com",
-      "marketCap": 1883668611072,
-      "enterpriseValue": 1916061614080,
-      "trailingPE": 25.14125,
-      "forwardPE": 20.72362,
-      "priceToSalesTrailing12Months": 7.79648,
-      "priceToBook": 6.914805,
-      "enterpriseToEbitda": 16.491,
+      "marketCap": 1802635706368,
+      "enterpriseValue": 1835028709376,
+      "trailingPE": 24.059708,
+      "forwardPE": 19.832117,
+      "priceToSalesTrailing12Months": 7.4610863,
+      "priceToBook": 6.617339,
+      "enterpriseToEbitda": 15.793,
       "profitMargins": 0.31145,
       "operatingMargins": 0.37777,
       "returnOnEquity": 0.32264,
@@ -280,17 +280,17 @@
       "targetMeanPrice": 840.88336,
       "targetHighPrice": 1050.0,
       "targetLowPrice": 685.0,
-      "52WeekChange": 0.11872053,
+      "52WeekChange": 0.09389627,
       "beta": 1.258,
       "sharesOutstanding": 2214472367,
-      "dividendYield": 0.29,
+      "dividendYield": 0.3,
       "ticker": "META",
       "business_summary": "Meta Platforms, Inc. engages in the development of products that enable people to connect and share with friends and family through mobile devices, personal computers, virtual reality (VR) headsets, and AI glasses in the United States, Canada, Europe, Asia-Pacific, and internationally. It operates through two segments, Family of Apps (FoA) and Reality Labs (RL). The FoA segment offers Facebook, which enables people to build community through feed, reels, stories, groups, marketplace, and other; Instagram that brings people closer through Instagram feed, stories, reels, live, and messaging; Messenger, a messaging application for people to connect with friends, family, communities, and businesses across platforms and devices through text, audio, and video calls; Meta AI, an assistant that's available across apps, as a stand-alone app, on AI glasses, and on the web; Threads, an application for text-based updates and public conversations; and WhatsApp, a messaging application that is used by people and businesses to communicate and transact. The RL segment provides virtual and augmented reality products, including consumer hardware, software, and content that help people feel connected, as well as Meta Quest devices that enable social experiences across gaming, fitness, entertainment, and more. The segment also includes wearables such as AI glasses like Ray Ban Meta and Oakley Meta glasses; and the Meta Ray Ban Display, which combines AI glasses with an integrated lens display and the Meta Neural Band, a wrist worn device using electromyography that lets people control their AI glasses through neuromuscular signals. Meta Platforms, Inc. has a collaboration with Microsoft Corporation, NVIDIA Corporation, Advanced Micro Devices, Inc., Broadcom Inc., and OpenAI, L.L.C. The company was formerly known as Facebook, Inc. and changed its name to Meta Platforms, Inc. in October 2021. The company was incorporated in 2004 and is headquartered in Menlo Park, California.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22META%22+OR+%22Meta+Platforms%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -300,20 +300,20 @@
     }
   },
   "AVGO": {
-    "research_date": "2026-12-28",
+    "research_date": "2026-12-31",
     "snapshot": {
       "longName": "Broadcom Inc.",
       "sector": "Technology",
       "industry": "Semiconductors",
       "country": "United States",
       "website": "https://www.broadcom.com",
-      "marketCap": 1905840619520,
-      "enterpriseValue": 1934614462464,
-      "trailingPE": 42.790546,
-      "forwardPE": 12.930826,
-      "priceToSalesTrailing12Months": 17.89001,
-      "priceToBook": 16.942968,
-      "enterpriseToEbitda": 30.284,
+      "marketCap": 1883403714560,
+      "enterpriseValue": 1912177688576,
+      "trailingPE": 42.286785,
+      "forwardPE": 12.778596,
+      "priceToSalesTrailing12Months": 17.679396,
+      "priceToBook": 16.743504,
+      "enterpriseToEbitda": 29.933,
       "profitMargins": 0.42679,
       "operatingMargins": 0.51745,
       "returnOnEquity": 0.46925,
@@ -330,17 +330,17 @@
       "targetMeanPrice": 502.06512,
       "targetHighPrice": 690.0,
       "targetLowPrice": 350.0,
-      "52WeekChange": 0.14021575,
+      "52WeekChange": 0.14989889,
       "beta": 1.503,
       "sharesOutstanding": 4783976303,
-      "dividendYield": 0.72,
+      "dividendYield": 0.73,
       "ticker": "AVGO",
       "business_summary": "Broadcom Inc. designs, develops, and supplies various semiconductor devices and infrastructure software solutions internationally. It operates through Semiconductor Solutions and Infrastructure Software segments. The company offers networking connectivity, such as custom silicon solutions, ethernet switching & routing, ethernet NIC controllers, physical layer devices, and fiber optic components; wireless device connectivity, including RF semiconductor devices, connectivity solutions, custom touch controllers, and inductive charging ASICS; servers and storage system solutions, such as PCIE switches, RAID and HBA products, fibre channel products, and HDD & SSD solutions; broadband solutions, includes set-top box, and broadband access; and industrial. It also offers a private cloud software portfolio, including the VMware Cloud Foundation, Edge, vSphere foundation, telco cloud platform, live recovery, application networking and security, agent and application platform services; mainframe software, such as AIOPS & automation, database & data management, DEVX & DEVOPS, cybersecurity & compliance management, beyond code programs, foundational & open mainframe solutions; cybersecurity, such as endpoint, network, information, application security, and identity & access management; enterprise software; and fibre channel networking. Its products are used in various applications in enterprise and data center networking, including artificial intelligence networking and connectivity, home connectivity, set-top boxes, broadband access, telecommunication equipment, wireless device and base stations, data center servers and storage systems, factory automation, power generation and alternative energy systems, and electronic displays. Broadcom Inc. was founded in 1961 and is headquartered in Palo Alto, California.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22AVGO%22+OR+%22Broadcom+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -350,19 +350,19 @@
     }
   },
   "BRK-B": {
-    "research_date": "2026-12-28",
+    "research_date": "2026-12-31",
     "snapshot": {
       "longName": "Berkshire Hathaway Inc.",
       "sector": "Financial Services",
       "industry": "Insurance - Diversified",
       "country": "United States",
       "website": "https://www.berkshirehathaway.com",
-      "marketCap": 1248877477888,
-      "enterpriseValue": -243559415808,
-      "trailingPE": 16.452282,
-      "forwardPE": 25.763678,
-      "priceToSalesTrailing12Months": 3.1588202,
-      "priceToBook": 0.001095872,
+      "marketCap": 1256355659776,
+      "enterpriseValue": -243554418688,
+      "trailingPE": 16.550797,
+      "forwardPE": 25.91795,
+      "priceToSalesTrailing12Months": 3.1777349,
+      "priceToBook": 0.0011024341,
       "enterpriseToEbitda": -2.04,
       "profitMargins": 0.19497,
       "operatingMargins": 0.26602,
@@ -380,7 +380,7 @@
       "targetMeanPrice": 564.6667,
       "targetHighPrice": 628.0,
       "targetLowPrice": 510.0,
-      "52WeekChange": 0.17321622,
+      "52WeekChange": 0.17552972,
       "beta": 0.549,
       "sharesOutstanding": 1403805594,
       "dividendYield": 0.0,
@@ -390,7 +390,7 @@
     },
     "news": [
       {
-        "error": "Expecting value: line 1 column 1 (char 0)"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -5666,6 +5666,92 @@
     ],
     "sec": {
       "ticker": "XLE",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "XLK": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "State Street Technology Select Sector SPDR ETF",
+      "trailingPE": 25.427341,
+      "priceToBook": 1.1064243,
+      "sharesOutstanding": 272056000,
+      "dividendYield": 0.52,
+      "ticker": "XLK",
+      "business_summary": "In seeking to track the performance of the index, the fund employs a replication strategy, which means that the fund typically invests in substantially all of the securities represented in the index in approximately the same proportions as the index. It generally invests substantially all, but at least 95%, of its total assets in the securities comprising the index. The fund is non-diversified.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "XLK",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "SMH": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "VanEck Semiconductor ETF",
+      "trailingPE": 28.42245,
+      "sharesOutstanding": 11670900,
+      "dividendYield": 0.25,
+      "ticker": "SMH",
+      "business_summary": "The fund normally invests at least 80% of its total assets in securities that comprise the fund's benchmark index. The index includes common stocks and depositary receipts of U.S. exchange-listed companies in the semiconductor industry. Such companies may include medium-capitalization companies and foreign companies that are listed on a U.S. exchange. The fund is non-diversified.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "SMH",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "ITA": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "iShares U.S. Aerospace & Defense ETF",
+      "trailingPE": 30.747993,
+      "dividendYield": 0.26,
+      "ticker": "ITA",
+      "business_summary": "The index measures the performance of the aerospace and defense sector of the U.S. equity market, as defined by SPDJI. The fund generally will invest at least 80% of its assets in the component securities of its index and in investments that have economic characteristics that are substantially identical to the component securities of its index and may invest up to 20% of its assets in certain futures, options and swap contracts, cash and cash equivalents. The fund is non-diversified.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "ITA",
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
+      "coverage": "SEC data unavailable"
+    }
+  },
+  "XBI": {
+    "research_date": "2026-12-31",
+    "snapshot": {
+      "longName": "State Street SPDR S&P Biotech ETF",
+      "dividendYield": 0.34,
+      "ticker": "XBI",
+      "business_summary": "In seeking to track the performance of the S&P Biotechnology Select Industry Index (the \"index\"), the fund employs a sampling strategy. Under normal market conditions, it will invest at least 80% of its net assets (plus the amount of borrowings for investment purposes) in the securities comprising the index it seeks to track.",
+      "quote_currency": "USD"
+    },
+    "news": [
+      {
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+      }
+    ],
+    "sec": {
+      "ticker": "XBI",
       "error": "403 Client Error: Forbidden for url: https://www.sec.gov/files/company_tickers.json",
       "coverage": "SEC data unavailable"
     }
