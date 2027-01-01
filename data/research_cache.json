@@ -400,20 +400,20 @@
     }
   },
   "LLY": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Eli Lilly and Company",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
       "country": "United States",
       "website": "https://www.lilly.com",
-      "marketCap": 1202336563200,
-      "enterpriseValue": 1246954520576,
-      "trailingPE": 43.81078,
-      "forwardPE": 26.524265,
-      "priceToSalesTrailing12Months": 13.905954,
-      "priceToBook": 29.871645,
-      "enterpriseToEbitda": 26.823,
+      "marketCap": 1181778182144,
+      "enterpriseValue": 1226396139520,
+      "trailingPE": 43.06167,
+      "forwardPE": 26.070734,
+      "priceToSalesTrailing12Months": 13.66818,
+      "priceToBook": 29.360878,
+      "enterpriseToEbitda": 26.38,
       "profitMargins": 0.31898,
       "operatingMargins": 0.51254004,
       "returnOnEquity": 0.86024004,
@@ -430,7 +430,7 @@
       "targetMeanPrice": 1531.4257,
       "targetHighPrice": 1795.0,
       "targetLowPrice": 960.0,
-      "52WeekChange": 0.25129545,
+      "52WeekChange": 0.23963308,
       "beta": 0.402,
       "sharesOutstanding": 890745031,
       "dividendYield": 0.59,
@@ -440,7 +440,7 @@
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22LLY%22+OR+%22Eli+Lilly+and+Company%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -450,19 +450,19 @@
     }
   },
   "JPM": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "JPMorgan Chase & Co.",
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
       "country": "United States",
       "website": "https://www.jpmorganchase.com",
-      "marketCap": 827222392832,
-      "enterpriseValue": 592003334144,
-      "trailingPE": 13.066275,
-      "forwardPE": 12.167303,
-      "priceToSalesTrailing12Months": 4.3370705,
-      "priceToBook": 2.3545508,
+      "marketCap": 810731044864,
+      "enterpriseValue": 575512051712,
+      "trailingPE": 12.805789,
+      "forwardPE": 11.924739,
+      "priceToSalesTrailing12Months": 4.2506075,
+      "priceToBook": 2.307611,
       "profitMargins": 0.34592,
       "operatingMargins": 0.44787997,
       "returnOnEquity": 0.18013,
@@ -473,13 +473,13 @@
       "totalDebt": 1335691968512,
       "recommendationKey": "buy",
       "numberOfAnalystOpinions": 24,
-      "targetMeanPrice": 369.95834,
+      "targetMeanPrice": 369.20834,
       "targetHighPrice": 425.0,
       "targetLowPrice": 312.0,
-      "52WeekChange": -0.037837863,
+      "52WeekChange": -0.05302936,
       "beta": 1.026,
       "sharesOutstanding": 2655609509,
-      "dividendYield": 2.12,
+      "dividendYield": 2.14,
       "ticker": "JPM",
       "business_summary": "JPMorgan Chase & Co. operates as a bank and financial holding company in the United States, rest of North America, Europe, the Middle East, Africa, the Asia Pacific, Latin America, and the Caribbean. It operates in three segments: Consumer & Community Banking, Commercial & Investment Bank, and Asset & Wealth Management. The company offers deposit, investment and lending products, and cash management; mortgage origination and servicing activities; residential mortgages and home equity loans; and credit cards, payment solutions, travel services, merchant offers, lifestyle benefits, auto loans, and leases to consumers and small businesses through bank branches, ATMs, and digital and telephone banking. It also provides investment banking, market-making, financing, custody, and securities products and services; corporate strategy and structure advisory, equity and debt market capital-raising, and loan origination and syndication services; cash and derivative instruments, risk management solutions, prime brokerage, clearing, and research; and fund services, liquidity and trading services, and data solutions products for large corporations, financial institutions, merchants, start-ups, small and midsized companies, local governments, municipalities, nonprofits, and commercial real estate clients. In addition, the company offers multi-asset investment management solutions in equities, fixed income, alternatives, and money market funds to institutional clients and retail investors; retirement products and services, estate planning, lending, deposits, and investment management products to high-net-worth clients; and financial transaction processing. JPMorgan Chase & Co. was founded in 1799 and is headquartered in New York, New York.",
       "quote_currency": "USD"
@@ -496,20 +496,20 @@
     }
   },
   "WMT": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Walmart Inc.",
       "sector": "Consumer Defensive",
       "industry": "Discount Stores",
       "country": "United States",
       "website": "https://www.stock.walmart.com",
-      "marketCap": 987512373248,
-      "enterpriseValue": 1063152386048,
-      "trailingPE": 47.59924,
-      "forwardPE": 38.644005,
-      "priceToSalesTrailing12Months": 1.3252016,
-      "priceToBook": 9.857718,
-      "enterpriseToEbitda": 23.184,
+      "marketCap": 975634694144,
+      "enterpriseValue": 1051274706944,
+      "trailingPE": 47.02672,
+      "forwardPE": 38.1792,
+      "priceToSalesTrailing12Months": 1.3092623,
+      "priceToBook": 9.739151,
+      "enterpriseToEbitda": 22.925,
       "profitMargins": 0.02802,
       "operatingMargins": 0.04073,
       "returnOnEquity": 0.20552999,
@@ -526,17 +526,17 @@
       "targetMeanPrice": 136.5238,
       "targetHighPrice": 155.0,
       "targetLowPrice": 81.0,
-      "52WeekChange": 0.10823786,
+      "52WeekChange": 0.09347284,
       "beta": 0.508,
       "sharesOutstanding": 7918469898,
-      "dividendYield": 0.79,
+      "dividendYield": 0.8,
       "ticker": "WMT",
       "business_summary": "Walmart Inc. engages in the operation of retail and wholesale stores and clubs, ecommerce websites, and mobile applications worldwide. The company operates through three segments: Walmart U.S., Walmart International, and Sam's Club U.S. It operates supercenters, supermarkets, warehouse clubs, cash and carry stores, and discount stores under Walmart and Walmart Neighborhood Market brands; membership-only warehouse clubs; and ecommerce websites, such as walmart.com.mx, walmart.ca, flipkart.com, PhonePe and other sites. It offers grocery items, including dry grocery, snacks, dairy, meat, produce, deli and bakery, frozen foods, alcoholic and nonalcoholic beverages, as well as consumables, such as health and beauty aids, pet supplies, household chemicals, paper goods, and baby products; and fuel and other categories. In addition, it is involved in the provision of health and wellness products covering pharmacy, optical and hearing services, over-the-counter drugs, and protein and nutrition products; and home, hardlines, and seasonal items, including home improvement, outdoor living, gardening, furniture, apparel, jewelry, tools and power equipment, housewares, toys, and mattresses. Further, the company offers consumer electronics and accessories, software, video games, office supplies, appliances, and third-party gift cards. Additionally, it operates digital payment platforms; offers financial services and related products, including money transfers, bill payments, money orders, check cashing, prepaid access, co-branded credit cards, installment lending, and earned wage access; and markets lines of merchandise under private and licensed brands. The company was formerly known as Wal-Mart Stores, Inc. and changed its name to Walmart Inc. in February 2018. Walmart Inc. was founded in 1945 and is based in Bentonville, Arkansas.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22WMT%22+OR+%22Walmart+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -546,20 +546,20 @@
     }
   },
   "XOM": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "ExxonMobil Holdings Corporation",
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "country": "United States",
       "website": "https://corporate.exxonmobil.com",
-      "marketCap": 653328318464,
-      "enterpriseValue": 682156294144,
-      "trailingPE": 16.477365,
-      "forwardPE": 13.147202,
-      "priceToSalesTrailing12Months": 1.6828297,
-      "priceToBook": 2.458063,
-      "enterpriseToEbitda": 8.75,
+      "marketCap": 667891073024,
+      "enterpriseValue": 696719114240,
+      "trailingPE": 16.844648,
+      "forwardPE": 13.446436,
+      "priceToSalesTrailing12Months": 1.7203401,
+      "priceToBook": 2.5128536,
+      "enterpriseToEbitda": 8.936,
       "profitMargins": 0.10463,
       "operatingMargins": 0.12875,
       "returnOnEquity": 0.15528,
@@ -573,20 +573,20 @@
       "currentRatio": 1.193,
       "recommendationKey": "buy",
       "numberOfAnalystOpinions": 23,
-      "targetMeanPrice": 183.56522,
+      "targetMeanPrice": 183.3913,
       "targetHighPrice": 213.0,
       "targetLowPrice": 162.0,
-      "52WeekChange": 0.32879782,
+      "52WeekChange": 0.31928253,
       "beta": 0.193,
       "sharesOutstanding": 4079222444,
-      "dividendYield": 2.67,
+      "dividendYield": 2.65,
       "ticker": "XOM",
       "business_summary": "ExxonMobil Holdings Corporation engages in the exploration and production of crude oil and natural gas in the United States, Canada, and internationally. The company operates through Upstream, Energy Products, Chemical Products, and Specialty Products segments. Its Upstream segment explores for and produces crude oil and natural gas. The Energy Products segment offers fuels, aromatics, and catalysts, as well as licensing services. Its Chemical Products segment manufactures and sells olefins, polyolefins, and intermediates. The Specialty Products segment offers finished lubricants, basestocks, waxes, synthetics, elastomers, and resins. It is also involved in the manufacture, trade, transport, and sale of crude oil, natural gas, petroleum products, petrochemicals, and other specialty products; and pursuit of lower-emission and business opportunities, including carbon capture and storage, hydrogen, lower-emission fuels, Proxxima resin systems, carbon materials, low-carbon data center, and lithium. In addition, the company offers aviation fuel. It sells its products under the Exxon, Esso, and Mobil brands. The company was formerly known as Exxon Mobil Corporation and changed its name to ExxonMobil Holdings Corporation in July 2026. ExxonMobil Holdings Corporation was founded in 1870 and is headquartered in Spring, Texas.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22XOM%22+OR+%22ExxonMobil+Holdings+Corporation%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -596,20 +596,20 @@
     }
   },
   "V": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Visa Inc.",
       "sector": "Financial Services",
       "industry": "Credit Services",
       "country": "United States",
       "website": "https://corporate.visa.com",
-      "marketCap": 834106097664,
-      "enterpriseValue": 828810985472,
-      "trailingPE": 36.315746,
-      "forwardPE": 26.114573,
-      "priceToSalesTrailing12Months": 18.171059,
-      "priceToBook": 23.342726,
-      "enterpriseToEbitda": 26.03,
+      "marketCap": 809553231872,
+      "enterpriseValue": 804690067456,
+      "trailingPE": 34.878716,
+      "forwardPE": 25.319157,
+      "priceToSalesTrailing12Months": 17.636173,
+      "priceToBook": 22.655605,
+      "enterpriseToEbitda": 25.273,
       "profitMargins": 0.51203996,
       "operatingMargins": 0.66306996,
       "returnOnEquity": 0.63507,
@@ -626,7 +626,7 @@
       "targetMeanPrice": 462.65683,
       "targetHighPrice": 500.0,
       "targetLowPrice": 358.0,
-      "52WeekChange": 0.26169598,
+      "52WeekChange": 0.2788906,
       "beta": 0.768,
       "sharesOutstanding": 1722972355,
       "dividendYield": 0.7,
@@ -636,7 +636,7 @@
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22V%22+OR+%22Visa+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -646,20 +646,20 @@
     }
   },
   "MA": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Mastercard Incorporated",
       "sector": "Financial Services",
       "industry": "Credit Services",
       "country": "United States",
       "website": "https://www.mastercard.com",
-      "marketCap": 597182513152,
-      "enterpriseValue": 610643542016,
-      "trailingPE": 35.870747,
-      "forwardPE": 29.568394,
-      "priceToSalesTrailing12Months": 16.456749,
-      "priceToBook": 88.53028,
-      "enterpriseToEbitda": 26.516,
+      "marketCap": 578112454656,
+      "enterpriseValue": 591573483520,
+      "trailingPE": 34.725273,
+      "forwardPE": 28.618597,
+      "priceToSalesTrailing12Months": 15.93123,
+      "priceToBook": 85.70321,
+      "enterpriseToEbitda": 25.688,
       "profitMargins": 0.46732,
       "operatingMargins": 0.60069,
       "returnOnEquity": 2.31366,
@@ -676,17 +676,17 @@
       "targetMeanPrice": 734.78375,
       "targetHighPrice": 800.0,
       "targetLowPrice": 570.0,
-      "52WeekChange": 0.18617404,
+      "52WeekChange": 0.20135665,
       "beta": 0.752,
       "sharesOutstanding": 864657109,
-      "dividendYield": 0.58,
+      "dividendYield": 0.59,
       "ticker": "MA",
       "business_summary": "Mastercard Incorporated, a technology company, provides transaction processing and other payment-related products and services in the United States and internationally. The company offers products and services for account holders, merchants, financial institutions, digital partners, businesses, governments, and other organizations, such as programs that enable issuers to provide consumers with credits to defer payments; payment products and solutions that allow its customers to access funds in deposit and other accounts; prepaid programs services; consumer bill payment services; and commercial credit, debit, and prepaid payment products and solutions. It also provides solutions that enable businesses or governments to make payments to businesses, including Virtual Card Number, which is generated dynamically from an existing account and leverages the credit limit of the funding account; and a platform to optimize supplier payment enablement campaigns for financial institutions. In addition, the company offers Mastercard Move, which partners with digital messaging and payment platforms to enable consumers to send money directly within applications to other consumers; and partners with central banks, fintechs, and financial institutions, as well as enables various cross-border payment flows. Further, it provides security solutions; marketing, personalization, and issuer and merchant loyalty services; business and operational intelligence, advanced analytics and AI, consulting and agentic solutions, and payments and portfolio optimization; digital and authentication; processing and gateway solutions; and other solutions. The company offers payment solutions and services under the MasterCard, Maestro, and Cirrus names. Mastercard Incorporated was founded in 1966 and is headquartered in Purchase, New York.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22MA%22+OR+%22Mastercard+Incorporated%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -696,20 +696,20 @@
     }
   },
   "ORCL": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Oracle Corporation",
       "sector": "Technology",
       "industry": "Software - Infrastructure",
       "country": "United States",
       "website": "https://www.oracle.com",
-      "marketCap": 376859230208,
-      "enterpriseValue": 535407230976,
-      "trailingPE": 20.484642,
-      "forwardPE": 11.044844,
-      "priceToSalesTrailing12Months": 4.843451,
-      "priceToBook": 4.9397144,
-      "enterpriseToEbitda": 13.502,
+      "marketCap": 348604203008,
+      "enterpriseValue": 507152203776,
+      "trailingPE": 18.948805,
+      "forwardPE": 10.216757,
+      "priceToSalesTrailing12Months": 4.480313,
+      "priceToBook": 4.5693593,
+      "enterpriseToEbitda": 12.789,
       "profitMargins": 0.22804001,
       "operatingMargins": 0.35271,
       "returnOnEquity": 0.31636,
@@ -726,17 +726,17 @@
       "targetMeanPrice": 204.25269,
       "targetHighPrice": 400.0,
       "targetLowPrice": 100.0,
-      "52WeekChange": -0.38560754,
+      "52WeekChange": -0.42046905,
       "beta": 1.813,
       "sharesOutstanding": 3139447000,
-      "dividendYield": 1.67,
+      "dividendYield": 1.76,
       "ticker": "ORCL",
       "business_summary": "Oracle Corporation offers products and services that build, run and support enterprise information technology frameworks worldwide. Its Oracle cloud software as a service offering includes various cloud software applications, including Oracle Fusion cloud enterprise resource planning ERP, Oracle Fusion cloud enterprise performance management EPM, Oracle Fusion cloud supply chain and manufacturing management SCM, Oracle Fusion cloud human capital management HCM, and NetSuite applications suite, Oracle Health applications, as well as Oracle Fusion Sales, Service, and Marketing. The company also offers cloud-based industry solutions for various industries; Oracle cloud license and on-premise license; and Oracle license support services. In addition, it provides cloud and license business' infrastructure technologies, such as the Oracle Database and MySQL Database; Java, a software development language; and middleware, including development tools and others. The company's cloud and license business' infrastructure technologies also comprise cloud-based compute, storage, and networking capabilities; and Oracle autonomous database, as well as AI, Internet-of-Things, machine learning, digital assistant, and blockchain. Further, it provides hardware products and other hardware-related software offerings, including Oracle engineered systems, enterprise servers, storage solutions, industry-specific hardware, virtualization software, operating systems, management software, and related hardware support services, and consulting and advanced customer services. It markets and sells its cloud, license, hardware, support, and services offerings directly to businesses in various industries, government agencies, and educational institutions, as well as through indirect channels. Oracle Corporation has a strategic alliance with Metron, Inc. The company was founded in 1977 and is headquartered in Austin, Texas.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "Expecting value: line 1 column 1 (char 0)"
       }
     ],
     "sec": {
@@ -746,20 +746,20 @@
     }
   },
   "COST": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Costco Wholesale Corporation",
       "sector": "Consumer Defensive",
       "industry": "Discount Stores",
       "country": "United States",
       "website": "https://www.costco.com",
-      "marketCap": 466765152256,
-      "enterpriseValue": 452068114432,
-      "trailingPE": 46.99777,
-      "forwardPE": 41.96449,
-      "priceToSalesTrailing12Months": 1.4978952,
-      "priceToBook": 19.559097,
-      "enterpriseToEbitda": 31.357,
+      "marketCap": 466569887744,
+      "enterpriseValue": 451872882688,
+      "trailingPE": 47.96396,
+      "forwardPE": 41.94693,
+      "priceToSalesTrailing12Months": 1.4972687,
+      "priceToBook": 19.550915,
+      "enterpriseToEbitda": 31.343,
       "profitMargins": 0.03125,
       "operatingMargins": 0.03748,
       "returnOnEquity": 0.35958,
@@ -776,7 +776,7 @@
       "targetMeanPrice": 1119.4722,
       "targetHighPrice": 1315.0,
       "targetLowPrice": 770.0,
-      "52WeekChange": 0.21198606,
+      "52WeekChange": 0.23327088,
       "beta": 0.823,
       "sharesOutstanding": 443773236,
       "dividendYield": 0.56,
@@ -786,7 +786,7 @@
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22COST%22+OR+%22Costco+Wholesale+Corporation%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -796,20 +796,20 @@
     }
   },
   "NFLX": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Netflix, Inc.",
       "sector": "Communication Services",
       "industry": "Entertainment",
       "country": "United States",
       "website": "https://www.netflix.com",
-      "marketCap": 269333905408,
-      "enterpriseValue": 278640754688,
-      "trailingPE": 18.956646,
-      "forwardPE": 17.451574,
-      "priceToSalesTrailing12Months": 5.4154196,
-      "priceToBook": 9.196578,
-      "enterpriseToEbitda": 17.462,
+      "marketCap": 255988367360,
+      "enterpriseValue": 265295200256,
+      "trailingPE": 18.017342,
+      "forwardPE": 16.586845,
+      "priceToSalesTrailing12Months": 5.1470847,
+      "priceToBook": 8.740886,
+      "enterpriseToEbitda": 16.626,
       "profitMargins": 0.29691,
       "operatingMargins": 0.31296,
       "returnOnEquity": 0.53463,
@@ -826,7 +826,7 @@
       "targetMeanPrice": 83.24091,
       "targetHighPrice": 126.0,
       "targetLowPrice": 57.0,
-      "52WeekChange": -0.30334574,
+      "52WeekChange": -0.31552917,
       "beta": 1.59,
       "sharesOutstanding": 4106325903,
       "dividendYield": 0.0,
@@ -836,7 +836,7 @@
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22NFLX%22+OR+%22Netflix%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -846,20 +846,20 @@
     }
   },
   "ABBV": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "AbbVie Inc.",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
       "country": "United States",
       "website": "https://www.abbvie.com",
-      "marketCap": 517239865344,
-      "enterpriseValue": 587827904512,
-      "trailingPE": 50.278347,
-      "forwardPE": 18.036665,
-      "priceToSalesTrailing12Months": 7.8353057,
-      "priceToBook": -112.84998,
-      "enterpriseToEbitda": 18.456,
+      "marketCap": 513987444736,
+      "enterpriseValue": 584575483904,
+      "trailingPE": 49.962196,
+      "forwardPE": 17.91103,
+      "priceToSalesTrailing12Months": 7.786037,
+      "priceToBook": -112.14038,
+      "enterpriseToEbitda": 18.353,
       "profitMargins": 0.15666,
       "operatingMargins": 0.36635,
       "revenueGrowth": 0.103,
@@ -874,17 +874,17 @@
       "targetMeanPrice": 318.64285,
       "targetHighPrice": 350.0,
       "targetLowPrice": 237.0,
-      "52WeekChange": 0.2676313,
+      "52WeekChange": 0.27334177,
       "beta": 0.199,
       "sharesOutstanding": 1767616306,
-      "dividendYield": 2.36,
+      "dividendYield": 2.37,
       "ticker": "ABBV",
       "business_summary": "AbbVie Inc., a research-based biopharmaceutical company, engages in the research and development, manufacturing, commercializing, and sale of medicines and therapies worldwide. The company offers Skyrizi to treat autoimmune diseases; Rinvoq to treat inflammatory diseases; Imbruvica for the treatment of adult patients with blood cancers; Venclexta to treat blood cancers; Elahere to treat various cancer; and Epkinly to treat lymphoma; and Emrelis for the treatment of lung cancer. It also provides facial injectables, plastics and regenerative medicine, body contouring, and skincare products; botox Cosmetic for the treatment of glabellar lines, crow's feet, forehead lines, and platysma bands; Juvederm Collection to treat volume loss in the temples, undereye, cheeks, chin, lips and lower face; Vraylar to treat schizophrenia, bipolar disorder, and depressive disorder; Duodopa to treat Parkinson's disease; Ubrelvy to treat migraine; Qulipta for episodic and chronic migraine; and Vyalev for the treatment of motor fluctuations, as well as Botox Therapeutic to treat chronic migraine, overactive bladder, spasticity, cervical dystonia, and other conditions. In addition, the company offers Ozurdex for visual impairment; Lumigan/Ganfort and Alphagan/Combigan for the reduction of elevated intraocular pressure in patients with open angle glaucoma or ocular hypertension; and other eye care products, including Refresh/Optive, Xen, Durysta, and Restasis. Further, it provides Mavyret to treat chronic hepatitis C virus genotype 1-6 infection; Creon, a pancreatic enzyme therapy; and Linzess/Constella to treat irritable bowel syndrome with constipation and chronic idiopathic constipation. The company was incorporated in 2012 and is headquartered in North Chicago, Illinois.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22ABBV%22+OR+%22AbbVie+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -894,20 +894,20 @@
     }
   },
   "JNJ": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Johnson & Johnson",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
       "country": "United States",
       "website": "https://www.jnj.com",
-      "marketCap": 620508348416,
-      "enterpriseValue": 647931297792,
-      "trailingPE": 39.113808,
-      "forwardPE": 22.921984,
-      "priceToSalesTrailing12Months": 6.246624,
-      "priceToBook": 7.6102753,
-      "enterpriseToEbitda": 18.78,
+      "marketCap": 618895376384,
+      "enterpriseValue": 646318391296,
+      "trailingPE": 39.01214,
+      "forwardPE": 22.862402,
+      "priceToSalesTrailing12Months": 6.2303863,
+      "priceToBook": 7.590493,
+      "enterpriseToEbitda": 18.733,
       "profitMargins": 0.16203,
       "operatingMargins": 0.26588,
       "returnOnEquity": 0.20018,
@@ -924,7 +924,7 @@
       "targetMeanPrice": 285.75635,
       "targetHighPrice": 320.0,
       "targetLowPrice": 220.0,
-      "52WeekChange": 0.24185777,
+      "52WeekChange": 0.24393535,
       "beta": 0.204,
       "sharesOutstanding": 2407310266,
       "dividendYield": 2.08,
@@ -934,7 +934,7 @@
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22JNJ%22+OR+%22Johnson+%26+Johnson%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -944,20 +944,20 @@
     }
   },
   "HD": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "The Home Depot, Inc.",
       "sector": "Consumer Cyclical",
       "industry": "Home Improvement Retail",
       "country": "United States",
       "website": "https://www.homedepot.com",
-      "marketCap": 331686084608,
-      "enterpriseValue": 391689076736,
-      "trailingPE": 23.083334,
-      "forwardPE": 21.219305,
-      "priceToSalesTrailing12Months": 1.9371697,
-      "priceToBook": 18.29389,
-      "enterpriseToEbitda": 15.814,
+      "marketCap": 319173001216,
+      "enterpriseValue": 379176026112,
+      "trailingPE": 22.446314,
+      "forwardPE": 20.393524,
+      "priceToSalesTrailing12Months": 1.8640887,
+      "priceToBook": 17.60374,
+      "enterpriseToEbitda": 15.308,
       "profitMargins": 0.08375,
       "operatingMargins": 0.11919,
       "returnOnEquity": 0.94803,
@@ -974,17 +974,17 @@
       "targetMeanPrice": 375.65625,
       "targetHighPrice": 420.0,
       "targetLowPrice": 310.0,
-      "52WeekChange": -0.04331559,
+      "52WeekChange": -0.061679482,
       "beta": 0.907,
       "sharesOutstanding": 997852247,
-      "dividendYield": 2.8,
+      "dividendYield": 2.87,
       "ticker": "HD",
       "business_summary": "The Home Depot, Inc. operates as a home improvement retailer in the United States and internationally. It sells various building materials, home improvement products, lawn and garden products, and décor products, as well as facilities maintenance, repair, and operations products. The company also offers installation services for flooring, water heaters, baths, garage doors, cabinets, cabinet makeovers, countertops, sheds, furnaces and central air systems, windows, and window coverings. In addition, it provides tool and equipment rental services. The company serves consumers, such as do-it-yourself homeowners and do-it-for-me customers; and professional renovators/remodelers, general contractors, homebuilders, maintenance professionals, handymen, property managers, building service contractors and specialty tradespeople, such as electricians, landscapers, insulation installers, plumbers, painters, pool contractors, roofers, and wallboard and ceiling installers. It sells its products through websites and its mobile applications, including homedepot.com; homedepot.ca and homedepot.com.mx; blinds.com, justblinds.com, and americanblinds.com for custom window coverings; constructionresourcesusa.com or design-oriented surfaces, appliances, and architectural specialty products; thecompanystore.com, an online site for textiles and décor products; hdsupply.com for maintenance, repair, and operations products and related services; and srsdistribution.com, heritagelandscapesupplygroup.com, heritagepoolsupplygroup.com, and gms.com for roofing and building materials, landscape, and pool products; and The Home Depot stores. The Home Depot, Inc. was incorporated in 1978 and is headquartered in Atlanta, Georgia.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22HD%22+OR+%22The+Home+Depot%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
