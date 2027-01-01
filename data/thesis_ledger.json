@@ -1,6 +1,95 @@
 {
-  "theses": {},
-  "universe_cursor": 56,
-  "last_run": "2027-01-01T18:31:19.668417+00:00",
+  "theses": {
+    "UNH": {
+      "updated_at": "2027-01-01T18:40:21.003289+00:00",
+      "action": "BUY",
+      "conviction": 70,
+      "thesis": "UNH combines a massive, cash‑generative payer franchise with a fast‑growing Optum platform that delivers higher‑margin data, analytics and pharmacy services. The stock trades at a forward PE ~15x and EV/EBITDA ~13x, well below industry averages, offering a defensive yet growth‑oriented upside in a risk‑off market.",
+      "thesis_breakers": [
+        "Major litigation settlement >$5B",
+        "Significant downgrade by rating agencies",
+        "Unexpected loss of a large employer contract"
+      ]
+    },
+    "COP": {
+      "updated_at": "2027-01-01T18:40:21.003289+00:00",
+      "action": "BUY",
+      "conviction": 70,
+      "thesis": "Low‑beta, low‑cost upstream player with a 44% YTD price rally, strong cash generation (FCF $11.5 bn), modest debt load (Debt/Equity 35%), and an attractive EV/EBITDA of 5.97x versus sector average ~7x. Forward PE 12.6x suggests upside to analyst mean target $154 and upside to high target $185 if oil rebounds to $85‑$90.",
+      "thesis_breakers": [
+        "Sustained oil price weakness",
+        "Unexpected capital expenditure surge",
+        "Regulatory curtailment of LNG projects"
+      ]
+    },
+    "BLK": {
+      "updated_at": "2027-01-01T18:40:21.003289+00:00",
+      "action": "BUY",
+      "conviction": 65,
+      "thesis": "BlackRock’s scale, strong fee‑capture on iShares ETFs, and a solid balance sheet position it to benefit from a rebound in equity markets and continued ESG demand, offsetting short‑term flow headwinds.",
+      "thesis_breakers": [
+        "Quarterly net outflows >5% of AUM",
+        "Downgrade to underweight by at least two major brokerages",
+        "Unexpected increase in effective tax rate above 25%"
+      ]
+    },
+    "HON": {
+      "updated_at": "2027-01-01T18:40:21.003289+00:00",
+      "action": "BUY",
+      "conviction": 55,
+      "thesis": "Honeywell trades at a deep EV/EBITDA multiple (9.3x) and a trailing PE of 11.3x while delivering 18.7% profit margins and a 44% ROE. Free cash flow of $7.0B supports dividend yield (1.23%) and debt reduction. The stock has outperformed the broader market (+6.5% 3m) despite a weak earnings growth trend, suggesting pricing inefficiency that can be captured as the company executes its automation and sustainability roadmap.",
+      "thesis_breakers": [
+        "Guidance cut >0.5% YoY",
+        "Debt/EBITDA rises above 4x",
+        "Significant adverse regulatory action on UOP technology"
+      ]
+    },
+    "LOW": {
+      "updated_at": "2027-01-01T18:40:21.003289+00:00",
+      "action": "BUY",
+      "conviction": 55,
+      "thesis": "Lowe's trades at a 16.9x forward PE with 9.3% YoY revenue growth, solid free cash flow ($6.2B) and a 2.35% dividend yield. The market is undervaluing its exposure to renovation spend, which is more rate‑insensitive than new construction. A mean‑reversion in price (currently 18% above its 3‑month low) and a target price of $250 imply ~17% upside.",
+      "thesis_breakers": [
+        "Q4 earnings miss",
+        "Guidance cut >5% YoY",
+        "Dividend suspension"
+      ]
+    },
+    "PFE": {
+      "updated_at": "2027-01-01T18:40:21.003289+00:00",
+      "action": "WATCH",
+      "conviction": 55,
+      "thesis": "Pfizer trades at a forward PE of ~9x and EV/EBITDA ~8x, well below peer averages, while delivering a 6.5% dividend yield. The balance sheet is cash‑rich but levered (debt/equity 71). Earnings growth is negative (-9.7% YoY) and margins are modest, so upside hinges on pipeline progress (rare‑disease, oncology) and sustained cash‑flow from legacy brands (Eliquis, Prevnar).",
+      "thesis_breakers": [
+        "Major litigation settlement >$5 bn",
+        "Eliquis patent expires without extension",
+        "Dividend cut >50%"
+      ]
+    },
+    "NEE": {
+      "updated_at": "2027-01-01T18:40:21.003289+00:00",
+      "action": "HOLD",
+      "conviction": 55,
+      "thesis": "NEE combines a regulated utility franchise (FPL) that delivers stable cash flow and a 3% dividend with an aggressive renewable‑energy build‑out. The upside is capped by a $114 bn debt pile and negative free‑cash‑flow, which become material in a risk‑off, higher‑rate backdrop. Holding at current levels lets investors capture the dividend while monitoring debt‑reduction and rate‑case outcomes.",
+      "thesis_breakers": [
+        "Credit rating downgrade to junk",
+        "Dividend suspension or cut below 2%",
+        "Debt/Equity breaches 200%"
+      ]
+    },
+    "T": {
+      "updated_at": "2027-01-01T18:40:21.003289+00:00",
+      "action": "BUY",
+      "conviction": 55,
+      "thesis": "AT&T trades at a sub‑10x forward earnings multiple with a 4.6% dividend yield, offering defensive cash flow in a risk‑off market. Modest revenue growth (5.3% YoY) and solid operating margins (22.6%) support upside to the consensus target of $27.5, provided the company contains costs and avoids a dividend reduction. The high leverage (Debt/Equity 145%) is a risk but is mitigated by strong free cash flow (~$12bn) and a sizable cash pile.",
+      "thesis_breakers": [
+        "Quarterly earnings decline >10% YoY",
+        "Dividend cut or suspension",
+        "Debt/Equity breaches 150%"
+      ]
+    }
+  },
+  "universe_cursor": 68,
+  "last_run": "2027-01-01T18:40:21.003289+00:00",
   "universe_size": 124
 }
