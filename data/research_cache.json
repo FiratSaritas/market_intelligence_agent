@@ -1588,20 +1588,20 @@
     }
   },
   "PEP": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "PepsiCo, Inc.",
       "sector": "Consumer Defensive",
       "industry": "Beverages - Non-Alcoholic",
       "country": "United States",
       "website": "https://www.pepsico.com",
-      "marketCap": 193659142144,
-      "enterpriseValue": 234326835200,
-      "trailingPE": 17.875473,
-      "forwardPE": 16.615047,
-      "priceToSalesTrailing12Months": 1.9712659,
-      "priceToBook": 8.695466,
-      "enterpriseToEbitda": 12.223,
+      "marketCap": 189775314944,
+      "enterpriseValue": 230688325632,
+      "trailingPE": 17.516981,
+      "forwardPE": 16.281834,
+      "priceToSalesTrailing12Months": 1.9317323,
+      "priceToBook": 8.521079,
+      "enterpriseToEbitda": 12.033,
       "profitMargins": 0.11091,
       "operatingMargins": 0.16046,
       "returnOnEquity": 0.52187,
@@ -1618,17 +1618,17 @@
       "targetMeanPrice": 141.54546,
       "targetHighPrice": 165.0,
       "targetLowPrice": 106.0,
-      "52WeekChange": -0.016014993,
+      "52WeekChange": -0.020881653,
       "beta": 0.305,
       "sharesOutstanding": 1362741092,
-      "dividendYield": 4.17,
+      "dividendYield": 4.25,
       "ticker": "PEP",
       "business_summary": "PepsiCo, Inc. engages in the manufacture, marketing, distribution, and sale of various beverages and convenient foods worldwide. The company operates through six segments: PepsiCo Foods North America; PepsiCo Beverages North America; International Beverages Franchise; Europe, Middle East and Africa; Latin America Foods; and Asia Pacific Foods. It offers cereals, chips, dips, granola bars, oatmeal, pasta, rice, and syrups and mixes; refrigerated dips and spreads; beverage concentrates, fountain syrups, and finished goods; and ready-to-drink tea and coffee products. The company also provides SodaStream sparkling water makers and related products, as well as various dairy products under the Agusha, Chudo, and Domik v Derevne brands. It serves wholesale and other distributors, foodservice customers, grocery stores, drug stores, convenience stores, discount/dollar stores, mass merchandisers, membership stores, hard discounters, e-commerce retailers and authorized independent bottlers, and others through a network of direct-store-delivery, customer warehouse, and distributor networks, as well as directly to consumers through e-commerce platforms and retailers. PepsiCo, Inc. was founded in 1898 and is based in Purchase, New York.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22PEP%22+OR+%22PepsiCo%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -1638,20 +1638,20 @@
     }
   },
   "MCD": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "McDonald's Corporation",
       "sector": "Consumer Cyclical",
       "industry": "Restaurants",
       "country": "United States",
       "website": "https://www.mcdonalds.com",
-      "marketCap": 204187058176,
-      "enterpriseValue": 255931400192,
-      "trailingPE": 22.888052,
-      "forwardPE": 21.235264,
-      "priceToSalesTrailing12Months": 7.349617,
-      "priceToBook": -595.2778,
-      "enterpriseToEbitda": 16.977,
+      "marketCap": 203654184960,
+      "enterpriseValue": 257004191744,
+      "trailingPE": 22.828321,
+      "forwardPE": 21.179846,
+      "priceToSalesTrailing12Months": 7.330436,
+      "priceToBook": -593.72424,
+      "enterpriseToEbitda": 17.048,
       "profitMargins": 0.32377,
       "operatingMargins": 0.46077,
       "revenueGrowth": 0.011,
@@ -1666,17 +1666,17 @@
       "targetMeanPrice": 298.7,
       "targetHighPrice": 360.0,
       "targetLowPrice": 230.0,
-      "52WeekChange": -0.06968528,
+      "52WeekChange": -0.04850626,
       "beta": 0.399,
       "sharesOutstanding": 705784744,
-      "dividendYield": 2.69,
+      "dividendYield": 2.68,
       "ticker": "MCD",
       "business_summary": "McDonald's Corporation owns, operates, and franchises restaurants under the McDonald's brand in the United States and internationally. It offers food and beverages, including hamburgers and cheeseburgers, various chicken sandwiches, fries, shakes, frozen desserts, sundaes, soft serve cones, cookies, pies, soft drinks, coffee, and other beverages; and full or limited breakfast, as well as sells various other products during limited-time promotions. The company owns and operates franchised restaurants under various structures, including conventional franchise, developmental license, or affiliate. McDonald's Corporation was founded in 1940 and is based in Chicago, Illinois.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       }
     ],
     "sec": {
@@ -1686,20 +1686,20 @@
     }
   },
   "TMO": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Thermo Fisher Scientific Inc.",
       "sector": "Healthcare",
       "industry": "Diagnostics & Research",
       "country": "United States",
       "website": "https://www.thermofisher.com",
-      "marketCap": 269166821376,
-      "enterpriseValue": 305278582784,
-      "trailingPE": 38.315666,
-      "forwardPE": 26.14455,
-      "priceToSalesTrailing12Months": 5.684501,
-      "priceToBook": 4.9152894,
-      "enterpriseToEbitda": 25.163,
+      "marketCap": 266904813568,
+      "enterpriseValue": 302347812864,
+      "trailingPE": 37.99367,
+      "forwardPE": 25.924837,
+      "priceToSalesTrailing12Months": 5.63673,
+      "priceToBook": 4.8739824,
+      "enterpriseToEbitda": 24.922,
       "profitMargins": 0.14935,
       "operatingMargins": 0.19062,
       "returnOnEquity": 0.13379,
@@ -1716,7 +1716,7 @@
       "targetMeanPrice": 766.0064,
       "targetHighPrice": 850.0,
       "targetLowPrice": 590.0,
-      "52WeekChange": 0.24475706,
+      "52WeekChange": 0.21577692,
       "beta": 0.841,
       "sharesOutstanding": 370515868,
       "dividendYield": 0.26,
@@ -1726,7 +1726,7 @@
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22TMO%22+OR+%22Thermo+Fisher+Scientific+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -1736,19 +1736,19 @@
     }
   },
   "WFC": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Wells Fargo & Company",
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
       "country": "United States",
       "website": "https://www.wellsfargo.com",
-      "marketCap": 238707130368,
-      "enterpriseValue": 260944723968,
-      "trailingPE": 11.152875,
-      "forwardPE": 9.952179,
-      "priceToSalesTrailing12Months": 2.872114,
-      "priceToBook": 1.5044079,
+      "marketCap": 234324426752,
+      "enterpriseValue": 255601442816,
+      "trailingPE": 10.948106,
+      "forwardPE": 9.769455,
+      "priceToSalesTrailing12Months": 2.8193812,
+      "priceToBook": 1.4767867,
       "profitMargins": 0.2764,
       "operatingMargins": 0.32911,
       "returnOnEquity": 0.1291,
@@ -1762,17 +1762,17 @@
       "targetMeanPrice": 96.96154,
       "targetHighPrice": 108.0,
       "targetLowPrice": 79.0,
-      "52WeekChange": -0.15531105,
+      "52WeekChange": -0.18004203,
       "beta": 0.917,
       "sharesOutstanding": 3001850317,
-      "dividendYield": 2.51,
+      "dividendYield": 2.56,
       "ticker": "WFC",
       "business_summary": "Wells Fargo & Company, a financial services company, provides diversified banking, investment, mortgage, and consumer and commercial finance products and services in the United States and internationally. It operates through four segments: Consumer Banking and Lending; Commercial Banking; Corporate and Investment Banking; and Wealth and Investment Management. The company's financial products and services includes checking and savings accounts, and credit and debit cards, as well as home, auto, personal, and small business lending services. It also provides personalized wealth management, brokerage, financial planning, lending, private banking, trust and fiduciary products and services; and financial solutions to private, family owned and public companies through products and services including banking and credit products across multiple industry sectors and municipalities, secured lending and lease products, and treasury management. In addition, it offers a suite of capital markets, banking, and financial products and services, such as corporate banking, investment banking, treasury management, commercial real estate lending and servicing, equity, and fixed income solutions, as well as sales, trading, and research capabilities services to corporate, commercial real estate, government, and institutional clients. Wells Fargo & Company was founded in 1852 and is headquartered in San Francisco, California.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
       }
     ],
     "sec": {
@@ -1782,20 +1782,20 @@
     }
   },
   "IBM": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "International Business Machines Corporation",
       "sector": "Technology",
       "industry": "Information Technology Services",
       "country": "United States",
       "website": "https://www.ibm.com",
-      "marketCap": 266325606400,
-      "enterpriseValue": 323076587520,
-      "trailingPE": 24.043516,
-      "forwardPE": 21.253038,
-      "priceToSalesTrailing12Months": 3.8118393,
-      "priceToBook": 7.4944153,
-      "enterpriseToEbitda": 19.423,
+      "marketCap": 263896645632,
+      "enterpriseValue": 320647626752,
+      "trailingPE": 23.824232,
+      "forwardPE": 21.059206,
+      "priceToSalesTrailing12Months": 3.7770743,
+      "priceToBook": 7.426064,
+      "enterpriseToEbitda": 19.277,
       "profitMargins": 0.15989,
       "operatingMargins": 0.18383,
       "returnOnEquity": 0.34769002,
@@ -1812,17 +1812,17 @@
       "targetMeanPrice": 276.35376,
       "targetHighPrice": 345.0,
       "targetLowPrice": 174.0,
-      "52WeekChange": -0.069372654,
+      "52WeekChange": -0.042126954,
       "beta": 0.777,
       "sharesOutstanding": 945120805,
-      "dividendYield": 2.38,
+      "dividendYield": 2.42,
       "ticker": "IBM",
       "business_summary": "International Business Machines Corporation, together with its subsidiaries, provides integrated solutions and services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It operates through Software, Consulting, Infrastructure, and Financing segments. The Software segment offers hybrid cloud and AI platforms that allow clients to realize their digital and AI transformations across the applications, data, and environments in which they operate. The Consulting segment delivers strategy and technology services and intelligent operations, providing business transformation, technology implementation, managed services, application modernization, and AI-powered solutions. The Infrastructure segment provides on-premises and cloud-based server, and storage solutions, as well as life-cycle services for hybrid cloud infrastructure deployment. The Financing segment offers client and commercial financing, and facilitates IBM clients' acquisition of hardware, software, and services. It operates a data streaming platform. The company has partnerships with various companies, including hyperscalers, service providers, global system integrators, and software and hardware vendors that include Adobe, Amazon Web Services, Microsoft, Oracle, Salesforce, Samsung Electronics and SAP, and others. It also has a collaboration with Arm Holdings plc to develop new dual-architecture hardware for AI and data intensive workloads; partnership with three.ws to advance ai-powered 3d agent technology; and collaboration with Lightwell to help strengthen open source software supply chain. Additionally, it offers operational resilience, logistics, and future-ready technology to the UK Ministry of Defence through Team ORION. The company was formerly known as Computing-Tabulating-Recording Co. and changed its name to International Business Machines Corporation in 1924. International Business Machines Corporation was incorporated in 1911 and is headquartered in Armonk, New York.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22IBM%22+OR+%22International+Business+Machines+Corporation%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -1832,20 +1832,20 @@
     }
   },
   "GE": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "GE Aerospace",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "country": "United States",
       "website": "https://www.geaerospace.com",
-      "marketCap": 371211042816,
-      "enterpriseValue": 382225022976,
-      "trailingPE": 41.05486,
-      "forwardPE": 38.443592,
-      "priceToSalesTrailing12Months": 7.0604653,
-      "priceToBook": 21.186012,
-      "enterpriseToEbitda": 32.905,
+      "marketCap": 352331661312,
+      "enterpriseValue": 363345674240,
+      "trailingPE": 38.966858,
+      "forwardPE": 36.488396,
+      "priceToSalesTrailing12Months": 6.701378,
+      "priceToBook": 20.108517,
+      "enterpriseToEbitda": 31.28,
       "profitMargins": 0.17313999,
       "operatingMargins": 0.19681999,
       "returnOnEquity": 0.50165004,
@@ -1862,17 +1862,17 @@
       "targetMeanPrice": 379.27274,
       "targetHighPrice": 431.0,
       "targetLowPrice": 245.0,
-      "52WeekChange": 0.15578663,
+      "52WeekChange": 0.06300855,
       "beta": 1.365,
       "sharesOutstanding": 1033351921,
-      "dividendYield": 0.52,
+      "dividendYield": 0.55,
       "ticker": "GE",
       "business_summary": "General Electric Company, doing business as GE Aerospace, designs and produces commercial and defense aircraft engines, integrated engine components, electric power, and aircraft systems. The company operates through two segments, Commercial Engines & Services, and Defense & Propulsion Technologies. The Commercial Engines & Services segment designs, develops, manufactures, maintenance, repair, and overhaul (MRO) services of jet engines and sale of spare parts for commercial airframes, business aviation, and aeroderivative applications. The Defense & Propulsion Technologies designs, develops, manufactures, and services jet engines and avionics and power systems for governments, militaries, and commercial airframers, as well as MRO of engines and the sale of spare parts. This segment also offers aircraft components and systems, such as small turboprop engines, aeroengine mechanical transmissions, turbines, combustors and controls, additive manufacturing, propeller systems, ignition systems, sensors and engine accessories for fixed wing and rotorcraft applications for commercial and military end users under the Avio Aero, Unison, Dowty Propellers, and Colibrium Additive brands. The company operates in the United States, Europe, Asia, the Americas, the Middle East, and Africa. General Electric Company was incorporated in 1892 and is based in Evendale, Ohio.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22GE%22+OR+%22GE+Aerospace%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -1882,20 +1882,20 @@
     }
   },
   "CAT": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Caterpillar Inc.",
       "sector": "Industrials",
       "industry": "Farm & Heavy Construction Machinery",
       "country": "United States",
       "website": "https://www.caterpillar.com",
-      "marketCap": 268292046848,
-      "enterpriseValue": 306390040576,
-      "trailingPE": 23.010597,
-      "forwardPE": 18.21412,
-      "priceToSalesTrailing12Months": 3.4496813,
-      "priceToBook": 12.488498,
-      "enterpriseToEbitda": 18.076,
+      "marketCap": 259794518016,
+      "enterpriseValue": 297892511744,
+      "trailingPE": 22.28179,
+      "forwardPE": 17.63723,
+      "priceToSalesTrailing12Months": 3.3404205,
+      "priceToBook": 12.092954,
+      "enterpriseToEbitda": 17.575,
       "profitMargins": 0.15212,
       "operatingMargins": 0.18761,
       "returnOnEquity": 0.56135,
@@ -1912,17 +1912,17 @@
       "targetMeanPrice": 774.7604,
       "targetHighPrice": 1013.0,
       "targetLowPrice": 575.0,
-      "52WeekChange": 0.017576575,
+      "52WeekChange": -0.051252484,
       "beta": 1.654,
       "sharesOutstanding": 457594174,
-      "dividendYield": 1.11,
+      "dividendYield": 1.15,
       "ticker": "CAT",
       "business_summary": "Caterpillar Inc. provides construction and mining equipment, off-highway diesel and natural gas engines, industrial gas turbines, and diesel-electric locomotives in the United States and internationally. The Construction Industries segment offers asphalt pavers, cold planers, compactors, forestry machines, material handlers, motor graders, pipelayers, road reclaimers, telehandlers, track-type tractors, and track and wheel excavators; backhoe, compact track, skid steer, track-type, and wheel loaders; and related parts and work tools. Its Resource Industries segment provides electric rope and hydraulic shovels, draglines, rotary drills, hard rock vehicles, mining trucks, wheel loaders, off-highway and articulated trucks, wide-body trucks, wheel tractor scrapers and dozers, and landfill and soil compactors; machinery components, and wear and maintenance components; and technology products and services for fleet management, equipment management analytics, autonomous machine capabilities, safety services, and mining performance solutions. The Energy & Transportation segment offers reciprocating engine powered generator sets; reciprocating engines, drivetrain, and integrated systems and solutions; centrifugal gas compressors and related services; and diesel-electric locomotive components, and other rail-related products. Its Financial Products segment provides operating and finance leases, revolving charge accounts, installment sale contracts, repair/rebuild financing, working capital loans, and wholesale financing; and insurance and risk management products and services. The All Other segment offers parts distribution; logistics and distribution services; electronics and control systems; dealer portfolio management; brand management and marketing strategy; and digital investment services. It also provides mining software solutions. The company was formerly known as Caterpillar Tractor Co. Caterpillar Inc. was incorporated in 1925 and is headquartered in Irving, Texas.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22CAT%22+OR+%22Caterpillar+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -1932,20 +1932,20 @@
     }
   },
   "QCOM": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "QUALCOMM Incorporated",
       "sector": "Technology",
       "industry": "Semiconductors",
       "country": "United States",
       "website": "https://www.qualcomm.com",
-      "marketCap": 175918710784,
-      "enterpriseValue": 184229707776,
-      "trailingPE": 12.94567,
-      "forwardPE": 13.539454,
-      "priceToSalesTrailing12Months": 4.079747,
-      "priceToBook": 5.7974544,
-      "enterpriseToEbitda": 17.347,
+      "marketCap": 169359605760,
+      "enterpriseValue": 177670602752,
+      "trailingPE": 12.462993,
+      "forwardPE": 13.034637,
+      "priceToSalesTrailing12Months": 3.9276345,
+      "priceToBook": 5.581297,
+      "enterpriseToEbitda": 16.73,
       "profitMargins": 0.31605,
       "operatingMargins": 0.20849001,
       "returnOnEquity": 0.52814996,
@@ -1961,17 +1961,17 @@
       "targetMeanPrice": 188.86208,
       "targetHighPrice": 305.0,
       "targetLowPrice": 100.0,
-      "52WeekChange": -0.049414754,
+      "52WeekChange": -0.084980905,
       "beta": 1.728,
       "sharesOutstanding": 1070000000,
-      "dividendYield": 2.23,
+      "dividendYield": 2.33,
       "ticker": "QCOM",
       "business_summary": "QUALCOMM Incorporated engages in the development and commercialization of foundational technologies for the wireless industry in China, the United States, South Korea, and internationally. It operates through three segments: Qualcomm CDMA Technologies (QCT); Qualcomm Technology Licensing (QTL); and Qualcomm Strategic Initiatives (QSI). The QCT segment develops and supplies integrated circuits and system software with connectivity and computing technologies for use in mobile devices; automotive systems for connectivity, digital cockpit, and ADAS/AD; and IoT, including personal AI and compute devices and industrial, networking, and robotics products. The QTL segment grants licenses or provides rights to use portions of its intellectual property portfolio, which include various patent rights useful in the manufacture and sale of wireless products comprising products implementing LTE, and/or OFDMA-based 5G products and derivatives; and grants licenses to use cellular standard-essential patents, including 3G, 4G and 5G for cellular devices. The QSI segment invests in early-stage companies in various industries, including AI, automotive, consumer, enterprise, IoT, and data center, as well as non-marketable and marketable equity securities, and convertible debt instruments. It is also involved in Qualcomm government technologies and data center businesses; and modular businesses that provides software platforms, tools, and cloud-based services that enable developers and enterprises to build, deploy, and scale AI applications across heterogeneous computing environments. QUALCOMM Incorporated was incorporated in 1985 and is headquartered in San Diego, California.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22QCOM%22+OR+%22QUALCOMM+Incorporated%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -1981,20 +1981,20 @@
     }
   },
   "INTU": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Intuit Inc.",
       "sector": "Technology",
       "industry": "Software - Application",
       "country": "United States",
       "website": "https://www.intuit.com",
-      "marketCap": 73750347776,
-      "enterpriseValue": 76293079040,
-      "trailingPE": 15.931703,
-      "forwardPE": 10.807156,
-      "priceToSalesTrailing12Months": 3.3649838,
-      "priceToBook": 4.0610495,
-      "enterpriseToEbitda": 10.601,
+      "marketCap": 72451440640,
+      "enterpriseValue": 74991484928,
+      "trailingPE": 15.65111,
+      "forwardPE": 10.6168165,
+      "priceToSalesTrailing12Months": 3.305719,
+      "priceToBook": 3.989525,
+      "enterpriseToEbitda": 10.42,
       "profitMargins": 0.21969,
       "operatingMargins": 0.29758,
       "returnOnEquity": 0.25641,
@@ -2011,10 +2011,10 @@
       "targetMeanPrice": 355.4897,
       "targetHighPrice": 670.0,
       "targetLowPrice": 270.0,
-      "52WeekChange": -0.5781206,
+      "52WeekChange": -0.5631335,
       "beta": 0.978,
       "sharesOutstanding": 263469358,
-      "dividendYield": 1.94,
+      "dividendYield": 2.01,
       "ticker": "INTU",
       "business_summary": "Intuit Inc. provides financial management, payments and capital, compliance, and marketing products and services in the United States. The company operates in two segments: Global Business Solutions and Consumer. Its Global Business Solutions segment provides QuickBooks services, which include financial and business management online services, desktop software, payroll solutions, time tracking, merchant payment processing and bill pay solutions, checking accounts, and financing services for small and mid-market businesses; and Mailchimp, a marketing automation and customer relationship management. The Consumer segment provides TurboTax, a do-it-yourself and assisted income tax preparation products and services; Credit Karma, a personal finance solution that provides recommendations for credit card, home, auto, and personal loan, and insurance products; online savings and checking accounts; and access to its credit scores and reports, credit and identity monitoring, credit report dispute, credit building tools, debt pay-down assistance, credit card rewards optimization, and connected account capabilities. This segment also offers ProTax offerings which include Lacerte, ProSeries, and ProFile desktop tax-preparation software products; and ProConnect Tax Online, electronic tax filing service, and bank products and related services. It sells products and services through direct sales channels, multichannel shop-and-buy experiences, online application stores, and partner and other channels. Intuit Inc. has a strategic collaboration with Aprio, LLP to develop AI-powered solutions designed to help identify tax planning opportunities, benchmark business performance, improve financial visibility, and support more informed decision-making across industries, including construction, dental, wealth management, and tax. Intuit Inc. was founded in 1983 and is headquartered in Mountain View, California.",
       "quote_currency": "USD"
@@ -2031,20 +2031,20 @@
     }
   },
   "AMAT": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Applied Materials, Inc.",
       "sector": "Technology",
       "industry": "Semiconductor Equipment & Materials",
       "country": "United States",
       "website": "https://www.appliedmaterials.com",
-      "marketCap": 239278899200,
-      "enterpriseValue": 237246906368,
-      "trailingPE": 24.087955,
-      "forwardPE": 12.25996,
-      "priceToSalesTrailing12Months": 6.946493,
-      "priceToBook": 9.198995,
-      "enterpriseToEbitda": 19.905,
+      "marketCap": 225307377664,
+      "enterpriseValue": 223275401216,
+      "trailingPE": 23.177326,
+      "forwardPE": 11.5441,
+      "priceToSalesTrailing12Months": 6.5408864,
+      "priceToBook": 8.661864,
+      "enterpriseToEbitda": 18.733,
       "profitMargins": 0.29286,
       "operatingMargins": 0.32944,
       "returnOnEquity": 0.4337,
@@ -2061,17 +2061,17 @@
       "targetMeanPrice": 539.6857,
       "targetHighPrice": 800.0,
       "targetLowPrice": 370.0,
-      "52WeekChange": 0.13103974,
+      "52WeekChange": 0.06460369,
       "beta": 1.711,
       "sharesOutstanding": 787127571,
-      "dividendYield": 0.71,
+      "dividendYield": 0.74,
       "ticker": "AMAT",
       "business_summary": "Applied Materials, Inc. provides materials engineering solutions, equipment, services, and software to the semiconductor and related industries in the United States, China, Korea, Taiwan, Japan, Southeast Asia, Europe, and internationally. The company operates through Semiconductor Systems and Applied Global Services (AGS) segments. The Semiconductor Systems segment includes semiconductor capital equipment to enable materials engineering steps, including etch, rapid thermal processing, deposition, chemical mechanical planarization, metrology and inspection, wafer packaging, and ion implantation. The AGS segment offers integrated solutions to optimize equipment and fab performance and productivity comprising spares, upgrades, services, and 200 millimeter and other equipment and factory automation software for semiconductor and other products. It serves manufacturers of semiconductor wafers and chips, and other electronic devices. Applied Materials, Inc. was incorporated in 1967 and is headquartered in Santa Clara, California.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22AMAT%22+OR+%22Applied+Materials%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -2081,20 +2081,20 @@
     }
   },
   "TXN": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Texas Instruments Incorporated",
       "sector": "Technology",
       "industry": "Semiconductors",
       "country": "United States",
       "website": "https://www.ti.com",
-      "marketCap": 269735854080,
-      "enterpriseValue": 275148865536,
-      "trailingPE": 38.28664,
-      "forwardPE": 25.07394,
-      "priceToSalesTrailing12Months": 12.989303,
-      "priceToBook": 14.063364,
-      "enterpriseToEbitda": 25.684,
+      "marketCap": 259163521024,
+      "enterpriseValue": 264576532480,
+      "trailingPE": 36.78599,
+      "forwardPE": 24.200422,
+      "priceToSalesTrailing12Months": 12.4801855,
+      "priceToBook": 13.512149,
+      "enterpriseToEbitda": 24.697,
       "profitMargins": 0.34252998,
       "operatingMargins": 0.41091,
       "returnOnEquity": 0.39723998,
@@ -2111,17 +2111,17 @@
       "targetMeanPrice": 341.55173,
       "targetHighPrice": 422.0,
       "targetLowPrice": 278.0,
-      "52WeekChange": 0.67163754,
+      "52WeekChange": 0.59767914,
       "beta": 1.393,
       "sharesOutstanding": 913770316,
-      "dividendYield": 2.07,
+      "dividendYield": 2.14,
       "ticker": "TXN",
       "business_summary": "Texas Instruments Incorporated designs, manufactures, and sells semiconductors to electronics designers and manufacturers in the United States, China, the rest of Asia, Europe, the Middle East, Africa, Japan, and internationally. It operates through Analog and Embedded Processing segments. The Analog segment offers power products to manage power requirements across various voltage levels, including battery-management solutions, DC/DC switching regulators, AC/DC and isolated controllers and converters, power switches, linear regulators, voltage references, multiphase controllers and power stages, and lighting products. This segment also provides signal chain products that sense, condition, and measure real-world signals and convert them into data to be transferred or converted for further processing and control, such as amplifiers, data converters, interface products, motor drives, clocks, and logic and sensing products. The Embedded Processing segment offers microcontrollers, processors, wireless connectivity, and radar products; and applications processors for specific computing activity. It also provides DLP products primarily for use in projecting high-definition images; calculators; and application-specific integrated circuits. Its products are used in various markets, such as industrial, automotive, personal electronics, communications equipment, enterprise systems, calculators, and others. The company markets and sells its semiconductor products through direct sales and distributors, as well as through its website. Texas Instruments Incorporated was founded in 1930 and is headquartered in Dallas, Texas.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22TXN%22+OR+%22Texas+Instruments+Incorporated%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -2131,20 +2131,20 @@
     }
   },
   "NOW": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "ServiceNow, Inc.",
       "sector": "Technology",
       "industry": "Software - Application",
       "country": "United States",
       "website": "https://www.servicenow.com",
-      "marketCap": 82638954496,
-      "enterpriseValue": 86446948352,
-      "trailingPE": 57.28058,
-      "forwardPE": 16.637308,
-      "priceToSalesTrailing12Months": 5.3553853,
-      "priceToBook": 6.3100333,
-      "enterpriseToEbitda": 26.722,
+      "marketCap": 84725161984,
+      "enterpriseValue": 88533164032,
+      "trailingPE": 58.726616,
+      "forwardPE": 17.057314,
+      "priceToSalesTrailing12Months": 5.4905815,
+      "priceToBook": 6.4693294,
+      "enterpriseToEbitda": 27.367,
       "profitMargins": 0.09364,
       "operatingMargins": 0.12753999,
       "returnOnEquity": 0.11846,
@@ -2161,7 +2161,7 @@
       "targetMeanPrice": 147.78311,
       "targetHighPrice": 266.0,
       "targetLowPrice": 70.0,
-      "52WeekChange": -0.48078662,
+      "52WeekChange": -0.4463886,
       "beta": 1.019,
       "sharesOutstanding": 1037917000,
       "dividendYield": 0.0,
@@ -2171,7 +2171,7 @@
     },
     "news": [
       {
-        "error": "Expecting value: line 1 column 1 (char 0)"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
