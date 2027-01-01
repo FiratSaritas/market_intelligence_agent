@@ -2181,20 +2181,20 @@
     }
   },
   "PM": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Philip Morris International Inc.",
       "sector": "Consumer Defensive",
       "industry": "Tobacco",
       "country": "United States",
       "website": "https://www.pmi.com",
-      "marketCap": 289442332672,
-      "enterpriseValue": 332472352768,
-      "trailingPE": 27.10949,
-      "forwardPE": 20.62309,
-      "priceToSalesTrailing12Months": 6.709684,
-      "priceToBook": -36.46897,
-      "enterpriseToEbitda": 16.526,
+      "marketCap": 286402969600,
+      "enterpriseValue": 329432956928,
+      "trailingPE": 26.824818,
+      "forwardPE": 20.406532,
+      "priceToSalesTrailing12Months": 6.639227,
+      "priceToBook": -36.086018,
+      "enterpriseToEbitda": 16.375,
       "profitMargins": 0.24825001,
       "operatingMargins": 0.41873002,
       "revenueGrowth": 0.055,
@@ -2209,17 +2209,17 @@
       "targetMeanPrice": 212.5,
       "targetHighPrice": 240.0,
       "targetLowPrice": 175.0,
-      "52WeekChange": 0.13850808,
+      "52WeekChange": 0.14628816,
       "beta": 0.392,
       "sharesOutstanding": 1558655629,
-      "dividendYield": 3.47,
+      "dividendYield": 3.48,
       "ticker": "PM",
       "business_summary": "Philip Morris International Inc. operates as a tobacco company. The company offers cigarettes and smoke-free products, including heat-not-burn, e-vapor, and oral nicotine products under the IQOS, VEEV, and ZYN brands; and consumer accessories, such as lighters and matches. It also offers wellness products. The company was incorporated in 1987 and is headquartered in Stamford, Connecticut.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -2229,20 +2229,20 @@
     }
   },
   "ISRG": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Intuitive Surgical, Inc.",
       "sector": "Healthcare",
       "industry": "Medical Instruments & Supplies",
       "country": "United States",
       "website": "https://www.intuitive.com",
-      "marketCap": 151275307008,
-      "enterpriseValue": 147364413440,
-      "trailingPE": 52.769043,
-      "forwardPE": 34.978992,
-      "priceToSalesTrailing12Months": 13.065754,
-      "priceToBook": 9.461657,
-      "enterpriseToEbitda": 32.962,
+      "marketCap": 149209317376,
+      "enterpriseValue": 145298423808,
+      "trailingPE": 52.048367,
+      "forwardPE": 34.52322,
+      "priceToSalesTrailing12Months": 12.887313,
+      "priceToBook": 9.332437,
+      "enterpriseToEbitda": 32.5,
       "profitMargins": 0.25542,
       "operatingMargins": 0.31702,
       "returnOnEquity": 0.17932,
@@ -2258,7 +2258,7 @@
       "targetMeanPrice": 488.62375,
       "targetHighPrice": 685.0,
       "targetLowPrice": 324.0,
-      "52WeekChange": -0.23830378,
+      "52WeekChange": -0.2340653,
       "beta": 1.426,
       "sharesOutstanding": 346643718,
       "dividendYield": 0.0,
@@ -2268,7 +2268,7 @@
     },
     "news": [
       {
-        "error": "Expecting value: line 1 column 1 (char 0)"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -2278,20 +2278,20 @@
     }
   },
   "DHR": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Danaher Corporation",
       "sector": "Healthcare",
       "industry": "Diagnostics & Research",
       "country": "United States",
       "website": "https://www.danaher.com",
-      "marketCap": 168214216704,
-      "enterpriseValue": 190326210560,
-      "trailingPE": 39.586094,
-      "forwardPE": 25.665276,
-      "priceToSalesTrailing12Months": 6.568815,
-      "priceToBook": 3.1365192,
-      "enterpriseToEbitda": 23.053,
+      "marketCap": 166265438208,
+      "enterpriseValue": 188377432064,
+      "trailingPE": 39.127483,
+      "forwardPE": 25.367939,
+      "priceToSalesTrailing12Months": 6.492715,
+      "priceToBook": 3.1001823,
+      "enterpriseToEbitda": 22.817,
       "profitMargins": 0.16913,
       "operatingMargins": 0.2197,
       "returnOnEquity": 0.081920005,
@@ -2308,17 +2308,17 @@
       "targetMeanPrice": 263.56522,
       "targetHighPrice": 310.0,
       "targetLowPrice": 220.0,
-      "52WeekChange": 0.038416505,
+      "52WeekChange": 0.025737882,
       "beta": 0.796,
       "sharesOutstanding": 703530815,
-      "dividendYield": 0.67,
+      "dividendYield": 0.68,
       "ticker": "DHR",
       "business_summary": "Danaher Corporation designs, manufactures, and markets professional, medical, research, and industrial products and services in the United States, China, and internationally. The company operates through Biotechnology, Life Sciences, and Diagnostics segments. The Biotechnology segment provides technologies, consumables, services, and solutions that advance, accelerate, and integrate the development and manufacture of therapeutics; cell line and cell culture media development services; cell culture media, process liquids and buffers for manufacturing, chromatography resins, filtration technologies, and aseptic fill finish; single-use hardware, consumables, and services, such as the design and installation of full manufacturing suites; lab filtration, separation, and purification; lab-scale protein purification and analytical tools; reagents, membranes, and services for diagnostic and assay development; and healthcare filtration solutions. The Life Sciences segment provides mass spectrometers; bioanalytical measurement systems; flow cytometry, genomics, lab automation, centrifugation, liquid handling automation instruments, antibodies and reagents, and particle counting and characterization; genome sample preparation; microscopes; protein consumables; filtration products; and genomic medicines, such as custom nucleic acid products, and plasmid DNA, RNA, and proteins under the ABCAM, ALDEVRON, BECKMAN COULTER, GENEDATA, IDT, LEICA MICROSYSTEMS, MOLECULAR DEVICES, PALL, PHENOMENEX, and SCIEX brands. The Diagnostics segment offers clinical instruments, consumables, software, and services that hospitals, physicians' offices, reference laboratories and other critical care settings use to diagnose disease and make treatment decisions. The company was formerly known as Diversified Mortgage Investors, Inc. and changed its name to Danaher Corporation in 1984. Danaher Corporation was incorporated in 1969 and is headquartered in Washington, the District Of Columbia.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22DHR%22+OR+%22Danaher+Corporation%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -2328,20 +2328,20 @@
     }
   },
   "VZ": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Verizon Communications Inc.",
       "sector": "Communication Services",
       "industry": "Telecom Services",
       "country": "United States",
       "website": "https://www.verizon.com",
-      "marketCap": 212742242304,
-      "enterpriseValue": 404807221248,
-      "trailingPE": 13.027919,
-      "forwardPE": 9.667322,
-      "priceToSalesTrailing12Months": 1.5262704,
-      "priceToBook": 2.0072737,
-      "enterpriseToEbitda": 7.772,
+      "marketCap": 212037648384,
+      "enterpriseValue": 404102643712,
+      "trailingPE": 13.05102,
+      "forwardPE": 9.624084,
+      "priceToSalesTrailing12Months": 1.5212154,
+      "priceToBook": 2.0006256,
+      "enterpriseToEbitda": 7.759,
       "profitMargins": 0.1178,
       "operatingMargins": 0.23365,
       "returnOnEquity": 0.15787,
@@ -2358,17 +2358,17 @@
       "targetMeanPrice": 50.31818,
       "targetHighPrice": 56.0,
       "targetLowPrice": 40.0,
-      "52WeekChange": 0.2670455,
+      "52WeekChange": 0.26258636,
       "beta": 0.238,
       "sharesOutstanding": 4144598336,
-      "dividendYield": 5.52,
+      "dividendYield": 5.53,
       "ticker": "VZ",
       "business_summary": "Verizon Communications Inc., through its subsidiaries, engages in the provision of communications, technology, information, and streaming products and services to consumers, businesses, and governmental entities worldwide. It operates in two segments, Verizon Consumer Group (Consumer) and Verizon Business Group (Business). The Consumer segment provides wireless services across the wireless networks in the United States under the Verizon and TracFone brands and through wholesale and other arrangements; and fixed wireless access (FWA) broadband through its wireless networks, as well as related equipment and devices, such as smartphones, tablets, smartwatches, and other wireless-enabled connected devices. The segment also offers wireline services in the Mid-Atlantic and Northeastern United States, as well as Washington D.C. through its fiber-optic network, Verizon Fios product portfolio, and a copper-based network. The Business segment provides wireless and wireline communications services and products, including FWA and wireline broadband, advanced communication services, corporate networking, security and managed network, local and long-distance voice, and network access services to deliver various IoT services and products to businesses, government customers, and wireless and wireline carriers in the United States and internationally. The company distributes its products and services through direct channels, company-operated stores, digital and omnichannel platforms, indirect agents, business solution resellers, and national retailers. The company was formerly known as Bell Atlantic Corporation and changed its name to Verizon Communications Inc. in June 2000. Verizon Communications Inc. was incorporated in 1983 and is headquartered in New York, New York.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -2378,19 +2378,19 @@
     }
   },
   "AXP": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "American Express Company",
       "sector": "Financial Services",
       "industry": "Credit Services",
       "country": "United States",
       "website": "https://www.americanexpress.com",
-      "marketCap": 205765574656,
-      "enterpriseValue": 222288592896,
-      "trailingPE": 17.287886,
-      "forwardPE": 15.187322,
-      "priceToSalesTrailing12Months": 2.8244328,
-      "priceToBook": 5.751935,
+      "marketCap": 200354234368,
+      "enterpriseValue": 216877236224,
+      "trailingPE": 16.83324,
+      "forwardPE": 14.783526,
+      "priceToSalesTrailing12Months": 2.7501543,
+      "priceToBook": 5.6006675,
       "profitMargins": 0.16823,
       "operatingMargins": 0.19356,
       "returnOnEquity": 0.35933998,
@@ -2403,20 +2403,20 @@
       "currentRatio": 1.578,
       "recommendationKey": "buy",
       "numberOfAnalystOpinions": 24,
-      "targetMeanPrice": 364.29,
+      "targetMeanPrice": 364.49832,
       "targetHighPrice": 425.0,
       "targetLowPrice": 329.0,
-      "52WeekChange": -0.1829372,
+      "52WeekChange": -0.19837415,
       "beta": 1.072,
       "sharesOutstanding": 670552018,
-      "dividendYield": 1.24,
+      "dividendYield": 1.27,
       "ticker": "AXP",
       "business_summary": "American Express Company, together with its subsidiaries, operates as an integrated payments company in the United States, Europe, the Middle East and Africa, the Asia Pacific, Australia, New Zealand, Latin America, Canada, the Caribbean, and internationally. It operates through four segments: U.S. Consumer Services, Commercial Services, International Card Services, and Global Merchant and Network Services. The company offers credit and charge cards and complementary products and services, including travel, dining, and lifestyle and expense management products and services; and banking and other payment and financing products and services, including deposits and non-card lending. It also provides merchant acquisition and processing, servicing and settlement, fraud prevention, and point-of-sale marketing and information products and services, as well as network services. The company offers its products and services to consumers, small businesses, mid-sized companies, and large corporations through mobile and online applications, affiliate marketing, customer referral programs, third-party service providers and business partners, in-house sales teams, direct mail, telephone, and direct response advertising. American Express Company was founded in 1850 and is headquartered in New York, New York.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22AXP%22+OR+%22American+Express+Company%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -2426,20 +2426,20 @@
     }
   },
   "DIS": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "The Walt Disney Company",
       "sector": "Communication Services",
       "industry": "Entertainment",
       "country": "United States",
       "website": "https://thewaltdisneycompany.com",
-      "marketCap": 231096418304,
-      "enterpriseValue": 279408410624,
-      "trailingPE": 24.031971,
-      "forwardPE": 15.73576,
-      "priceToSalesTrailing12Months": 2.258036,
-      "priceToBook": 2.1034467,
-      "enterpriseToEbitda": 12.386,
+      "marketCap": 227372908544,
+      "enterpriseValue": 275684917248,
+      "trailingPE": 23.644758,
+      "forwardPE": 15.482219,
+      "priceToSalesTrailing12Months": 2.2216535,
+      "priceToBook": 2.0695553,
+      "enterpriseToEbitda": 12.221,
       "profitMargins": 0.09672,
       "operatingMargins": 0.16565001,
       "returnOnEquity": 0.09127,
@@ -2452,14 +2452,14 @@
       "debtToEquity": 40.34,
       "currentRatio": 0.741,
       "recommendationKey": "buy",
-      "numberOfAnalystOpinions": 32,
-      "targetMeanPrice": 139.89531,
+      "numberOfAnalystOpinions": 33,
+      "targetMeanPrice": 140.26212,
       "targetHighPrice": 195.0,
       "targetLowPrice": 86.0,
-      "52WeekChange": 0.193362,
+      "52WeekChange": 0.1901654,
       "beta": 1.353,
       "sharesOutstanding": 1708029668,
-      "dividendYield": 1.48,
+      "dividendYield": 1.5,
       "ticker": "DIS",
       "business_summary": "The Walt Disney Company operates as an entertainment company in Americas, Europe, and the Asia Pacific. It operates in three segments: Entertainment, Sports, and Experiences. It produces and distributes film and television content under the ABC Television Network, Disney, Freeform, FX, Fox, National Geographic, and Star brand television channels, as well as ABC television stations and A+E television networks; and produces original content under the Disney Branded Television, FX Productions, Lucasfilm, Marvel, National Geographic Studios, Pixar, Searchlight Pictures, Twentieth Century Studios, 20th Television, and Walt Disney Pictures banners. It provides consumer streaming services through Disney+, Disney+ Hotstar, and Hulu; sports-related video streaming content through ESPN, ESPN on ABC, ESPN+ DTC, and Star; sale/licensing of film and episodic content to television and video-on-demand services; theatrical, home entertainment, and music distribution services; DVD and Blu-ray discs, electronic home video licenses, and VOD rental services; staging and licensing of live entertainment events; and post-production services. Further, it licenses its intellectual property (IP) to a third party that owns and operates Tokyo Disney Resort; licenses trade names, characters, visual, literary, and other IP for use on merchandise, published materials, and games; operates a direct-to-home satellite distribution platform; sells branded merchandise through retail, online, and wholesale businesses; and publishes books, comic books, and magazines. The company has strategic alliance with Adobe to support Disney innovation with new AI-powered tools. The company was founded in 1923 and is based in Burbank, California.",
       "quote_currency": "USD"
@@ -2476,20 +2476,20 @@
     }
   },
   "UBER": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Uber Technologies, Inc.",
       "sector": "Technology",
       "industry": "Software - Application",
       "country": "United States",
       "website": "https://www.uber.com",
-      "marketCap": 124269920256,
-      "enterpriseValue": 133242912768,
-      "trailingPE": 36.66265,
-      "forwardPE": 13.820762,
-      "priceToSalesTrailing12Months": 2.198456,
-      "priceToBook": 4.487208,
-      "enterpriseToEbitda": 17.015,
+      "marketCap": 119185588224,
+      "enterpriseValue": 128158588928,
+      "trailingPE": 35.16265,
+      "forwardPE": 13.255304,
+      "priceToSalesTrailing12Months": 2.108509,
+      "priceToBook": 4.3036203,
+      "enterpriseToEbitda": 16.366,
       "profitMargins": 0.061300002,
       "operatingMargins": 0.12444,
       "returnOnEquity": 0.123339996,
@@ -2503,10 +2503,10 @@
       "currentRatio": 1.232,
       "recommendationKey": "buy",
       "numberOfAnalystOpinions": 46,
-      "targetMeanPrice": 94.67217,
+      "targetMeanPrice": 94.56348,
       "targetHighPrice": 150.0,
       "targetLowPrice": 46.0,
-      "52WeekChange": -0.2433129,
+      "52WeekChange": -0.29555875,
       "beta": 1.292,
       "sharesOutstanding": 2041898070,
       "dividendYield": 0.0,
@@ -2516,7 +2516,7 @@
     },
     "news": [
       {
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22UBER%22+OR+%22Uber+Technologies%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -2526,20 +2526,20 @@
     }
   },
   "BKNG": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Booking Holdings Inc.",
       "sector": "Consumer Cyclical",
       "industry": "Travel Services",
       "country": "United States",
       "website": "https://www.bookingholdings.com",
-      "marketCap": 112730234880,
-      "enterpriseValue": 117720236032,
-      "trailingPE": 16.298925,
-      "forwardPE": 12.39239,
-      "priceToSalesTrailing12Months": 4.008044,
-      "priceToBook": -10.86595,
-      "enterpriseToEbitda": 11.973,
+      "marketCap": 108082102272,
+      "enterpriseValue": 113072103424,
+      "trailingPE": 15.762472,
+      "forwardPE": 11.877859,
+      "priceToSalesTrailing12Months": 3.8427827,
+      "priceToBook": -10.417921,
+      "enterpriseToEbitda": 11.5,
       "profitMargins": 0.25521,
       "operatingMargins": 0.32845002,
       "revenueGrowth": -0.013,
@@ -2551,13 +2551,13 @@
       "currentRatio": 1.115,
       "recommendationKey": "buy",
       "numberOfAnalystOpinions": 35,
-      "targetMeanPrice": 213.42857,
+      "targetMeanPrice": 212.57143,
       "targetHighPrice": 267.0,
       "targetLowPrice": 150.0,
-      "52WeekChange": -0.29704684,
+      "52WeekChange": -0.31746882,
       "beta": 1.138,
       "sharesOutstanding": 743701257,
-      "dividendYield": 1.11,
+      "dividendYield": 1.16,
       "ticker": "BKNG",
       "business_summary": "Booking Holdings Inc., together with its subsidiaries, provides online and traditional travel and restaurant reservations and related services in the United States, the Netherlands, the United Kingdom, and internationally. The company operates Booking.com, which offers online accommodation reservations; and Priceline, which provides discount travel reservations services, as well as online accommodation, flight, rental car reservation services, vacation packages, cruises, activity, and affiliate programs. It also operates Agoda that offers online accommodation reservation, flight, ground transportation, and attractions. In addition, the company operates KAYAK, an online meta-search service that allows consumers to search and compare travel itineraries and prices; and OpenTable for booking online restaurant reservations, as well as reservation management services to restaurants. Further, it offers travel-related insurance products, payment facilitation, and restaurant management services to consumers, travel service providers, and restaurants; and advertising services. The company was formerly known as The Priceline Group Inc. and changed its name to Booking Holdings Inc. in February 2018. Booking Holdings Inc. was founded in 1997 and is headquartered in Norwalk, Connecticut.",
       "quote_currency": "USD"
@@ -2574,20 +2574,20 @@
     }
   },
   "SPGI": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "S&P Global Inc.",
       "sector": "Financial Services",
       "industry": "Financial Data & Stock Exchanges",
       "country": "United States",
       "website": "https://www.spglobal.com",
-      "marketCap": 136426938368,
-      "enterpriseValue": 153036947456,
-      "trailingPE": 28.112307,
-      "forwardPE": 23.446426,
-      "priceToSalesTrailing12Months": 8.373346,
-      "priceToBook": 6.921708,
-      "enterpriseToEbitda": 18.212,
+      "marketCap": 135313727488,
+      "enterpriseValue": 151923720192,
+      "trailingPE": 27.882915,
+      "forwardPE": 23.255108,
+      "priceToSalesTrailing12Months": 8.305022,
+      "priceToBook": 6.8652287,
+      "enterpriseToEbitda": 18.08,
       "profitMargins": 0.30602,
       "operatingMargins": 0.44092998,
       "returnOnEquity": 0.17875999,
@@ -2604,17 +2604,17 @@
       "targetMeanPrice": 533.0952,
       "targetHighPrice": 572.0,
       "targetLowPrice": 500.0,
-      "52WeekChange": -0.06253809,
+      "52WeekChange": -0.0376364,
       "beta": 1.024,
       "sharesOutstanding": 289900000,
-      "dividendYield": 0.82,
+      "dividendYield": 0.83,
       "ticker": "SPGI",
       "business_summary": "S&P Global Inc., together with its subsidiaries, provides benchmarks, data, analytics, and workflow solutions in the global capital, energy and commodity, and automotive markets. It operates through four segments: S&P Global Market Intelligence, S&P Global Ratings, S&P Global Energy, and S&P Dow Jones Indices. The S&P Global Market Intelligence segment provides multi-asset-class data and analytics integrated with purpose-built workflow solutions. This segment offers Data, Analytics & Insights, a desktop product suite that provides data, analytics, and third-party research for global finance and corporate professionals; research, reference data, market data, derived analytics, and valuation services; enterprise solutions, such as software and workflow solutions; and credit and risk solutions for selling Ratings' credit ratings and related data and research, analytics, and financial risk solutions. The S&P Global Ratings segment operates as an independent provider of credit ratings, research, and analytics offering investors information and independent benchmarks for their investment and financial decisions as well as access to the capital markets. The S&P Global Energy segment provides information and benchmark prices for the energy and commodity markets. The S&P Dow Jones Indices segment operates as an index provider that maintains various valuation and index benchmarks for investment advisors, wealth managers, and institutional investors. It has operations in the United States, European region, Asia, and internationally. S&P Global Inc. was founded in 1860 and is headquartered in New York, New York.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "Expecting value: line 1 column 1 (char 0)"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -2624,19 +2624,19 @@
     }
   },
   "GS": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "The Goldman Sachs Group, Inc.",
       "sector": "Financial Services",
       "industry": "Capital Markets",
       "country": "United States",
       "website": "https://www.goldmansachs.com",
-      "marketCap": 235757780992,
-      "enterpriseValue": 47178285056,
-      "trailingPE": 11.752264,
-      "forwardPE": 11.018695,
-      "priceToSalesTrailing12Months": 3.3188493,
-      "priceToBook": 2.2276094,
+      "marketCap": 229888147456,
+      "enterpriseValue": 41072705536,
+      "trailingPE": 11.459669,
+      "forwardPE": 10.744364,
+      "priceToSalesTrailing12Months": 3.2362201,
+      "priceToBook": 2.1721487,
       "profitMargins": 0.31208,
       "operatingMargins": 0.39498,
       "returnOnEquity": 0.17712,
@@ -2649,20 +2649,20 @@
       "currentRatio": 1.606,
       "recommendationKey": "buy",
       "numberOfAnalystOpinions": 21,
-      "targetMeanPrice": 1010.5238,
+      "targetMeanPrice": 1003.3809,
       "targetHighPrice": 1250.0,
       "targetLowPrice": 730.0,
-      "52WeekChange": -0.08181083,
+      "52WeekChange": -0.12831116,
       "beta": 1.285,
       "sharesOutstanding": 288434583,
-      "dividendYield": 2.45,
+      "dividendYield": 2.51,
       "ticker": "GS",
       "business_summary": "The Goldman Sachs Group, Inc., a financial institution, provides a range of financial services for corporations, financial institutions, governments, and individuals in the Americas, Europe, the Middle East, Africa, and Asia. It operates through three segments: Global Banking & Markets, Asset & Wealth Management, and Platform Solutions. The Global Banking & Markets segment provides financial advisory services, including strategic advisory assignments related to mergers and acquisitions, divestitures, corporate defense activities, restructurings, and spin-offs; equity and debt underwriting of public offerings and private placements; relationship lending and acquisition financing; secured lending through structured credit and asset-backed lending, such as warehouse, residential and commercial mortgage, corporate, consumer, auto, and student loans; financing through securities purchased under agreements to resell; and commodity financing through structured transactions. This segment also offers client execution activities for cash and derivative instruments; credit and interest rate products; and provision of mortgages, currencies, commodities, and equities related products. Its Asset & Wealth Management segment manages assets across various classes, including equity, fixed income, hedge funds, credit funds, private equity, real estate, currencies, commodities, and asset allocation strategies; and provides customized investment advisory solutions, wealth advisory services, personalized financial planning, and private banking services, as well as invests in corporate equity, credit, real estate, and infrastructure assets. The Platform Solutions segment offers credit cards; and transaction banking and other services, such as deposit-taking, payment solutions, and other cash management services for corporate and institutional clients. The Goldman Sachs Group, Inc. was founded in 1869 and is headquartered in New York, New York.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "Expecting value: line 1 column 1 (char 0)"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -2672,19 +2672,19 @@
     }
   },
   "MS": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Morgan Stanley",
       "sector": "Financial Services",
       "industry": "Capital Markets",
       "country": "United States",
       "website": "https://www.morganstanley.com",
-      "marketCap": 262513213440,
-      "enterpriseValue": 85548220416,
-      "trailingPE": 13.318795,
-      "forwardPE": 12.3594885,
-      "priceToSalesTrailing12Months": 3.2898865,
-      "priceToBook": 2.448572,
+      "marketCap": 255510773760,
+      "enterpriseValue": 78545780736,
+      "trailingPE": 12.963521,
+      "forwardPE": 12.029804,
+      "priceToSalesTrailing12Months": 3.20213,
+      "priceToBook": 2.3832572,
       "profitMargins": 0.25634,
       "operatingMargins": 0.40196,
       "returnOnEquity": 0.18035,
@@ -2700,17 +2700,17 @@
       "targetMeanPrice": 208.90909,
       "targetHighPrice": 262.0,
       "targetLowPrice": 185.0,
-      "52WeekChange": -0.062687576,
+      "52WeekChange": -0.10131943,
       "beta": 1.231,
       "sharesOutstanding": 1563043865,
-      "dividendYield": 2.74,
+      "dividendYield": 2.81,
       "ticker": "MS",
       "business_summary": "Morgan Stanley, a financial holding company, provides various financial products and services to corporations, governments, financial institutions, and individuals in the Americas, Asia, Europe, the Middle East, and Africa. It operates through Institutional Securities, Wealth Management, and Investment Management segments. The company offers capital raising and financial advisory services, including services related to the underwriting of debt, equity securities, and other products, as well as advice on mergers and acquisitions, restructurings, and project finance. It also provides equity and fixed income products comprising sales, financing, prime brokerage, and market-making services; Asia wealth management; business-related investments services; originating corporate and commercial real estate loans, secured lending facilities, and extending securities-based and other financing; and research activities. In addition, the company offers financial advisor-led brokerage, investment advisory, custody, cash management, and administrative services; self-directed brokerage services; financial and wealth planning services; stock plan administration; securities-based lending, residential real estate loans, and other lending products; banking; and retirement plan services. Further, it provides equity, fixed income, alternatives and solutions, and liquidity and overlay services to benefit/defined contribution plans, foundations, endowments, government entities, sovereign wealth funds, insurance companies, third-party fund sponsors, corporations, and individuals. Morgan Stanley was founded in 1924 and is headquartered in New York, New York.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22MS%22+OR+%22Morgan+Stanley%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
+        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
       }
     ],
     "sec": {
@@ -2720,20 +2720,20 @@
     }
   },
   "RTX": {
-    "research_date": "2026-12-29",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "RTX Corporation",
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
       "country": "United States",
       "website": "https://www.rtx.com",
-      "marketCap": 283719860224,
-      "enterpriseValue": 315162886144,
-      "trailingPE": 34.186993,
-      "forwardPE": 26.012283,
-      "priceToSalesTrailing12Months": 2.9558156,
-      "priceToBook": 4.097003,
-      "enterpriseToEbitda": 18.583,
+      "marketCap": 280224825344,
+      "enterpriseValue": 311667818496,
+      "trailingPE": 33.765854,
+      "forwardPE": 25.691847,
+      "priceToSalesTrailing12Months": 2.919404,
+      "priceToBook": 4.0465336,
+      "enterpriseToEbitda": 18.377,
       "profitMargins": 0.08754,
       "operatingMargins": 0.13109,
       "returnOnEquity": 0.1285,
@@ -2746,14 +2746,14 @@
       "debtToEquity": 54.758,
       "currentRatio": 1.045,
       "recommendationKey": "buy",
-      "numberOfAnalystOpinions": 24,
-      "targetMeanPrice": 227.83333,
+      "numberOfAnalystOpinions": 25,
+      "targetMeanPrice": 227.8,
       "targetHighPrice": 250.0,
       "targetLowPrice": 200.0,
-      "52WeekChange": 0.14618802,
+      "52WeekChange": 0.108998656,
       "beta": 0.286,
       "sharesOutstanding": 1349440548,
-      "dividendYield": 1.39,
+      "dividendYield": 1.41,
       "ticker": "RTX",
       "business_summary": "RTX Corporation, an aerospace and defense company, provides systems and services for commercial, military, and government customers worldwide. It operates through three segments: Collins Aerospace (Collins), Pratt & Whitney, and Raytheon. The Collins segment offers aerospace and defense products, and aftermarket services for civil and military aircraft manufacturers and commercial airlines, as well as regional, business, and general aviation, defense, and commercial space operations. This segment designs, manufactures, and supplies electric power generation and management and distribution, environmental control, flight control, air data and aircraft sensing, engine control, and engine nacelle systems, as well as engine components; cabin interiors, including seating, oxygen, food and beverage preparation, storage and galley, lavatory, and wastewater management systems; connected aviation solutions and services; and systems solutions for connected battlespace, test and training range systems, crew escape systems, and simulation and training. It also provides spare parts, overhaul and repair, engineering and technical support, training and fleet management solutions, and asset and information management services. The Pratt & Whitney segment supplies aircraft engines for commercial, military, business jet, and general aviation customers; and produces, sells, and services military and commercial auxiliary power units, as well as offers fleet management and aftermarket maintenance, repair, and overhaul services. The Raytheon segment provides defensive and offensive threat detection, tracking, and mitigation capabilities for government and commercial customers. This segment offers sensors, mission orchestration and satellite control products, and software. The company was formerly known as Raytheon Technologies Corporation and changed its name to RTX Corporation in July 2023. RTX Corporation was incorporated in 1934 and is headquartered in Arlington, Virginia.",
       "quote_currency": "USD"
