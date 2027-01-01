@@ -994,20 +994,20 @@
     }
   },
   "PG": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "The Procter & Gamble Company",
       "sector": "Consumer Defensive",
       "industry": "Household & Personal Products",
       "country": "United States",
       "website": "https://www.pginvestor.com",
-      "marketCap": 409065553920,
-      "enterpriseValue": 433611538432,
-      "trailingPE": 26.57982,
-      "forwardPE": 23.724102,
-      "priceToSalesTrailing12Months": 4.652596,
-      "priceToBook": 7.5265474,
-      "enterpriseToEbitda": 17.284,
+      "marketCap": 400118906880,
+      "enterpriseValue": 424664891392,
+      "trailingPE": 25.998495,
+      "forwardPE": 23.205235,
+      "priceToSalesTrailing12Months": 4.5508394,
+      "priceToBook": 7.3619347,
+      "enterpriseToEbitda": 16.927,
       "profitMargins": 0.18229,
       "operatingMargins": 0.24885,
       "returnOnEquity": 0.29609,
@@ -1021,13 +1021,13 @@
       "currentRatio": 0.722,
       "recommendationKey": "buy",
       "numberOfAnalystOpinions": 23,
-      "targetMeanPrice": 181.3913,
+      "targetMeanPrice": 181.47826,
       "targetHighPrice": 205.0,
       "targetLowPrice": 151.0,
-      "52WeekChange": 0.22079265,
+      "52WeekChange": 0.22610903,
       "beta": 0.334,
       "sharesOutstanding": 2317783143,
-      "dividendYield": 2.47,
+      "dividendYield": 2.5,
       "ticker": "PG",
       "business_summary": "The Procter & Gamble Company provides branded consumer packaged goods worldwide. It operates through five segments: Beauty; Grooming; Health Care; Fabric & Home Care; and Baby, Feminine & Family Care. The company offers conditioners, shampoos, styling aids, and treatments under the Head & Shoulders, Herbal Essences, Pantene, and Rejoice brands; antiperspirants, deodorants, and personal cleansing products under the Native, Old Spice, Safeguard, and Secret brands; and facial moisturizers, cleaners, and treatments under the Olay and SK-II brands. It also provides blades, razors, shave products, appliances, and other grooming products under the Braun, Gillette, and Venus brands. In addition, the company offers toothbrushes, toothpastes, and other oral care products under the Crest and Oral-B brands; and gastrointestinal, pain relief, rapid diagnostics, respiratory, vitamins/minerals/supplements, and other personal health care products under the Metamucil, Neurobion, Pepto-Bismol, and Vicks brands. Further, it provides fabric enhancers, and laundry additives and detergents under the Ariel, Downy, Gain, and Tide brands; and air and dish care, P&G professional, and surface care under the Cascade, Dawn, Fairy, Febreze, Mr. Clean, and Swiffer brands. Additionally, the company offers baby wipes, taped diapers, and pants under the Luvs and Pampers brands; adult incontinence and menstrual care products under the Always, Always Discreet, and Tampax brands; and paper towels, tissues, and toilet papers under the Bounty, Charmin, and Puffs brands. It sells its products through mass merchandisers, social ecommerce channels, grocery and specialty beauty stores, membership club stores, drug and department stores, distributors, wholesalers, airport duty-free and high-frequency stores, pharmacies, electronics stores, and professional channels, as well as directly to consumers. The company was founded in 1837 and is headquartered in Cincinnati, Ohio.",
       "quote_currency": "USD"
@@ -1044,19 +1044,19 @@
     }
   },
   "BAC": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Bank of America Corporation",
       "sector": "Financial Services",
       "industry": "Banks - Diversified",
       "country": "United States",
       "website": "https://www.bankofamerica.com",
-      "marketCap": 327414939648,
-      "enterpriseValue": 290938912768,
-      "trailingPE": 11.324582,
-      "forwardPE": 9.211482,
-      "priceToSalesTrailing12Months": 2.8501844,
-      "priceToBook": 1.2087632,
+      "marketCap": 320790724608,
+      "enterpriseValue": 284314730496,
+      "trailingPE": 11.095466,
+      "forwardPE": 9.025117,
+      "priceToSalesTrailing12Months": 2.79252,
+      "priceToBook": 1.1843077,
       "profitMargins": 0.28064,
       "operatingMargins": 0.35306,
       "returnOnEquity": 0.1073,
@@ -1067,20 +1067,20 @@
       "totalDebt": 759198973952,
       "recommendationKey": "buy",
       "numberOfAnalystOpinions": 23,
-      "targetMeanPrice": 61.19565,
+      "targetMeanPrice": 61.06522,
       "targetHighPrice": 71.0,
       "targetLowPrice": 54.0,
-      "52WeekChange": -0.14272809,
+      "52WeekChange": -0.16532618,
       "beta": 1.187,
       "sharesOutstanding": 6900209006,
-      "dividendYield": 2.7,
+      "dividendYield": 2.74,
       "ticker": "BAC",
       "business_summary": "Bank of America Corporation, through its subsidiaries, provides various financial products and services for individual consumers, small and middle-market businesses, institutional investors, large corporations, and governments worldwide. It operates through four segments: Consumer Banking, Global Wealth & Investment Management (GWIM), Global Banking, and Global Markets. The Consumer Banking segment offers traditional and money market savings accounts, certificates of deposit and IRAs, checking accounts, and investment accounts and products; credit and debit cards; residential mortgages and home equity loans; and direct and indirect loans. The GWIM segment provides investment management, brokerage, banking, and trust and retirement products and services; wealth management solutions; and customized solutions, including specialty asset management services. The Global Banking segment offers lending products and services, including commercial loans, leases, commitment facilities, trade finance, and commercial real estate and asset-based lending; treasury solutions, and underwriting and advisory services. The Global Markets segment provides market-making, financing, securities clearing, settlement, and custody services; securities and derivative products; and risk management products using interest rate, equity, credit, currency and commodity derivatives, foreign exchange, fixed-income, and mortgage-related products. Bank of America Corporation was founded in 1784 and is based in Charlotte, North Carolina.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22BAC%22+OR+%22Bank+of+America+Corporation%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -1090,20 +1090,20 @@
     }
   },
   "KO": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "The Coca-Cola Company",
       "sector": "Consumer Defensive",
       "industry": "Beverages - Non-Alcoholic",
       "country": "United States",
       "website": "https://www.coca-colacompany.com",
-      "marketCap": 404679950336,
-      "enterpriseValue": 432723951616,
-      "trailingPE": 27.58651,
-      "forwardPE": 26.621275,
-      "priceToSalesTrailing12Months": 7.9265084,
-      "priceToBook": 10.828824,
-      "enterpriseToEbitda": 24.806,
+      "marketCap": 401109352448,
+      "enterpriseValue": 429153386496,
+      "trailingPE": 27.343107,
+      "forwardPE": 26.386389,
+      "priceToSalesTrailing12Months": 7.8565707,
+      "priceToBook": 10.733279,
+      "enterpriseToEbitda": 24.602,
       "profitMargins": 0.28654,
       "operatingMargins": 0.32172,
       "returnOnEquity": 0.40592998,
@@ -1117,10 +1117,10 @@
       "currentRatio": 1.377,
       "recommendationKey": "buy",
       "numberOfAnalystOpinions": 25,
-      "targetMeanPrice": 101.04,
+      "targetMeanPrice": 101.36,
       "targetHighPrice": 112.0,
       "targetLowPrice": 88.0,
-      "52WeekChange": 0.34079242,
+      "52WeekChange": 0.3615451,
       "beta": 0.262,
       "sharesOutstanding": 4301902335,
       "dividendYield": 2.25,
@@ -1140,20 +1140,20 @@
     }
   },
   "CRM": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Salesforce, Inc.",
       "sector": "Technology",
       "industry": "Software - Application",
       "country": "United States",
       "website": "https://www.salesforce.com",
-      "marketCap": 124709314560,
-      "enterpriseValue": 159646318592,
-      "trailingPE": 13.963458,
-      "forwardPE": 9.729068,
-      "priceToSalesTrailing12Months": 2.752418,
-      "priceToBook": 3.0444415,
-      "enterpriseToEbitda": 12.192,
+      "marketCap": 121413877760,
+      "enterpriseValue": 156350873600,
+      "trailingPE": 13.594474,
+      "forwardPE": 9.471977,
+      "priceToSalesTrailing12Months": 2.6796856,
+      "priceToBook": 2.963992,
+      "enterpriseToEbitda": 11.941,
       "profitMargins": 0.21209998,
       "operatingMargins": 0.21486,
       "returnOnEquity": 0.19033001,
@@ -1170,10 +1170,10 @@
       "targetMeanPrice": 240.59302,
       "targetHighPrice": 325.0,
       "targetLowPrice": 145.0,
-      "52WeekChange": -0.41152388,
+      "52WeekChange": -0.39693242,
       "beta": 1.271,
       "sharesOutstanding": 796000000,
-      "dividendYield": 1.12,
+      "dividendYield": 1.15,
       "ticker": "CRM",
       "business_summary": "Salesforce, Inc. provides customer relationship management technology services that connect companies and customers together in the United States, Europe, and the Asia Pacific. The company offers Agentforce, which enables customers to build, deploy, and manage enterprise-grade, autonomous AI agents at scale, enabling humans and agents to work together; Agentforce Sales, an integrated platform that brings together the power of humans with AI agents to help sales teams for selling, managing, and automating entire sales processes; Agentforce Service, which enables companies in every industry to bring all of their customer, employee, IT, and field service needs onto one integrated AI-powered platform; Data 360, a data engine that gives AI agents their context and serves as the foundation for how customers unify service offerings, making their data actionable for both humans and agents; Informatica, an AI-powered data management platform that enables customers to discover, integrate, govern, and deliver trusted data at scale across hybrid and multi-cloud environments; and Slack, a conversational interface for the agentic enterprise where people and agents work together, connecting knowledge, actions, and data in real time. It also provides marketing platforms; commerce services, which empower shopping experiences across various customer touchpoints; integration and analytics solutions; Salesforce Starter, a suite for small and medium-sized businesses that brings sales, service, marketing, and commerce together; and a field service solution that enables companies to connect service agents, dispatchers, and mobile employees through one centralized platform to schedule and dispatch work, as well as track and manage jobs. It serves financial services, healthcare and life sciences, manufacturing, automotive, and government sectors. Salesforce, Inc. was incorporated in 1999 and is headquartered in San Francisco, California.",
       "quote_currency": "USD"
@@ -1190,20 +1190,20 @@
     }
   },
   "CVX": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Chevron Corporation",
       "sector": "Energy",
       "industry": "Oil & Gas Integrated",
       "country": "United States",
       "website": "https://www.chevron.com",
-      "marketCap": 414348705792,
-      "enterpriseValue": 435616448512,
-      "trailingPE": 15.287977,
-      "forwardPE": 13.06537,
-      "priceToSalesTrailing12Months": 1.8238864,
-      "priceToBook": 2.1322207,
-      "enterpriseToEbitda": 7.499,
+      "marketCap": 421217107968,
+      "enterpriseValue": 447597117440,
+      "trailingPE": 15.541396,
+      "forwardPE": 13.281945,
+      "priceToSalesTrailing12Months": 1.8541199,
+      "priceToBook": 2.167565,
+      "enterpriseToEbitda": 7.705,
       "profitMargins": 0.11873999,
       "operatingMargins": 0.15043999,
       "returnOnEquity": 0.13853,
@@ -1220,10 +1220,10 @@
       "targetMeanPrice": 241.52,
       "targetHighPrice": 272.0,
       "targetLowPrice": 202.0,
-      "52WeekChange": 0.38903236,
+      "52WeekChange": 0.36703014,
       "beta": 0.486,
       "sharesOutstanding": 1951253686,
-      "dividendYield": 3.39,
+      "dividendYield": 3.34,
       "ticker": "CVX",
       "business_summary": "Chevron Corporation, through its subsidiaries, engages in the integrated energy and chemicals operations. It operates through Upstream and Downstream segments. The Upstream segment engages in the exploration for, development, production, and transportation of crude oil and natural gas; processing, liquefaction, transportation, and regasification of liquefied natural gas; transportation of crude oil through pipelines; transportation, storage, and marketing of natural gas; carbon capture and storage; and operation of a gas-to-liquids plant. The Downstream segment refines crude oil into petroleum products; markets crude oil, refined products, and lubricants; manufactures and markets renewable fuels; transports crude oil and refined products through pipeline, marine vessel, motor equipment, and rail car; and manufactures and markets commodity petrochemicals, plastics for industrial uses, and fuel and lubricant additives. The company operates in North America, South America, Europe, Africa, Asia, and Australia. The company was formerly known as ChevronTexaco Corporation and changed its name to Chevron Corporation in May 2005. Chevron Corporation was founded in 1879 and is headquartered in Houston, Texas.",
       "quote_currency": "USD"
@@ -1240,20 +1240,20 @@
     }
   },
   "MRK": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Merck & Co., Inc.",
       "sector": "Healthcare",
       "industry": "Drug Manufacturers - General",
       "country": "United States",
       "website": "https://www.merck.com",
-      "marketCap": 341017427968,
-      "enterpriseValue": 386630025216,
-      "trailingPE": 138.33,
-      "forwardPE": 15.4300585,
-      "priceToSalesTrailing12Months": 5.061258,
-      "priceToBook": 7.6009674,
-      "enterpriseToEbitda": 13.11,
+      "marketCap": 338700107776,
+      "enterpriseValue": 383006113792,
+      "trailingPE": 137.39,
+      "forwardPE": 15.325205,
+      "priceToSalesTrailing12Months": 5.026865,
+      "priceToBook": 7.549316,
+      "enterpriseToEbitda": 12.987,
       "profitMargins": 0.03641,
       "operatingMargins": 0.35161,
       "returnOnEquity": 0.05057,
@@ -1270,10 +1270,10 @@
       "targetMeanPrice": 161.38461,
       "targetHighPrice": 186.0,
       "targetLowPrice": 105.0,
-      "52WeekChange": 0.30238235,
+      "52WeekChange": 0.28886807,
       "beta": 0.14,
       "sharesOutstanding": 2465245688,
-      "dividendYield": 2.53,
+      "dividendYield": 2.57,
       "ticker": "MRK",
       "business_summary": "Merck & Co., Inc. operates as a healthcare company worldwide. It offers human health pharmaceutical for various areas under the Keytruda, Keytruda Qlex, Welireg, Gardasil, ProQuad, M-M-R II, Varivax, Vaxneuvance, Capvaxive, RotaTeq, Pneumovax 23, Bridion, Prevymis, Dificid, Zerbaxa, Winrevair, Adempas/ Verquvo, Ohtuvayre, Lagevrio, Isentress/Isentress HD, Delstrigo, Pifeltro, Belsomra, Januvia, and Janumet brands. The company also provides veterinary pharmaceuticals, vaccines and health management solutions and services, such as livestock products under the Nuflor, Bovilis/Vista, Bovilis Cryptium, Banamine, Estrumate, Matrix, Resflor, Zuprevo, Revalor, Safe-Guard, M+Pac, Porcilis, Circumvent, Nobilis/Innovax, Paracox and Coccivac, Exzolt, Slice, Imvixa, Clynav, Aquavac/Norvax, Aquaflor, Flexolt brands; Allflex Livestock Intelligence solutions; and companion animal products under the Bravecto One-Month, Bravecto Injectable/Quantum, Bravecto TriUNO, Bravecto Plus, Sentinel Spectrum, Sentinel Flavor Tabs, Numelvi, Optimmune, Nobivac NXT, GilvetMab, Otomax, Mometamax, Mometamax Ultra, Posatex, Caninsulin/Vetsulin, Panacur, Safeguard, Regumate, Prestige, Scalibor/Exspot, Sure Petcare, and Home Again brands. It has development and commercialization agreement for three of Daiichi Sankyo's deruxtecan ADC candidates; AstraZeneca PLC to co-development and co-commercialize AstraZeneca's Lynparza products for multiple cancer types; licensed to develop, manufacture and commercialize LM-299, a novel investigational PD-1/VEGF bispecific antibody from LaNova; and collaboration agreement with Eisai Co., Ltd., Bayer AG, and Ridgeback Biotherapeutics LP, as well Moderna, Inc. Merck & Co., Inc. has strategic collaboration with Infinimmune, Inc. to discover and develop antibodies against multiple therapeutic targets. The company was founded in 1891 and is headquartered in Rahway, New Jersey.",
       "quote_currency": "USD"
@@ -1290,20 +1290,20 @@
     }
   },
   "AMD": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Advanced Micro Devices, Inc.",
       "sector": "Technology",
       "industry": "Semiconductors",
       "country": "United States",
       "website": "https://www.amd.com",
-      "marketCap": 785477599232,
-      "enterpriseValue": 782480965632,
-      "trailingPE": 101.40812,
-      "forwardPE": 26.884565,
-      "priceToSalesTrailing12Months": 17.289747,
-      "priceToBook": 11.380782,
-      "enterpriseToEbitda": 70.222,
+      "marketCap": 771872915456,
+      "enterpriseValue": 758322495488,
+      "trailingPE": 99.65171,
+      "forwardPE": 26.418919,
+      "priceToSalesTrailing12Months": 16.988136,
+      "priceToBook": 11.183664,
+      "enterpriseToEbitda": 68.054,
       "profitMargins": 0.16769,
       "operatingMargins": 0.17820999,
       "returnOnEquity": 0.1196,
@@ -1316,11 +1316,11 @@
       "debtToEquity": 13.469,
       "currentRatio": 2.725,
       "recommendationKey": "strong_buy",
-      "numberOfAnalystOpinions": 49,
-      "targetMeanPrice": 643.3347,
+      "numberOfAnalystOpinions": 48,
+      "targetMeanPrice": 644.2375,
       "targetHighPrice": 1250.0,
       "targetLowPrice": 500.0,
-      "52WeekChange": 1.2313437,
+      "52WeekChange": 1.1168389,
       "beta": 2.573,
       "sharesOutstanding": 1655065573,
       "dividendYield": 0.0,
@@ -1330,7 +1330,7 @@
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22AMD%22+OR+%22Advanced+Micro+Devices%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -1340,20 +1340,20 @@
     }
   },
   "TMUS": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "T-Mobile US, Inc.",
       "sector": "Communication Services",
       "industry": "Telecom Services",
       "country": "United States",
       "website": "https://www.t-mobile.com",
-      "marketCap": 182168403968,
-      "enterpriseValue": 296505638912,
-      "trailingPE": 16.583897,
-      "forwardPE": 12.080027,
-      "priceToSalesTrailing12Months": 1.9417627,
-      "priceToBook": 3.2461588,
-      "enterpriseToEbitda": 8.385,
+      "marketCap": 178821103616,
+      "enterpriseValue": 292189110272,
+      "trailingPE": 16.279171,
+      "forwardPE": 11.858059,
+      "priceToSalesTrailing12Months": 1.9060833,
+      "priceToBook": 3.1865113,
+      "enterpriseToEbitda": 8.263,
       "profitMargins": 0.120459996,
       "operatingMargins": 0.22726,
       "returnOnEquity": 0.19354,
@@ -1370,17 +1370,17 @@
       "targetMeanPrice": 222.625,
       "targetHighPrice": 296.0,
       "targetLowPrice": 170.0,
-      "52WeekChange": -0.14895397,
+      "52WeekChange": -0.15783143,
       "beta": 0.349,
       "sharesOutstanding": 1059272571,
-      "dividendYield": 2.71,
+      "dividendYield": 2.78,
       "ticker": "TMUS",
       "business_summary": "T-Mobile US, Inc., together with its subsidiaries, provides wireless communications services in the United States, Puerto Rico, and the United States Virgin Islands. The company offers voice, messaging, and data services to postpaid, prepaid, and wholesale and other services customers. It also provides wireless devices, including smartphones, wearables, tablets, home broadband gateways, headsets, and other mobile communication devices, as well as accessories; financing through equipment installment plans; reinsurance for device insurance policies and extended warranty contracts. The company offers services under the T-Mobile, Metro by T-Mobile, and Mint Mobile brands through its owned and operated retail stores, customer care channels, national retailers, and its websites, as well as through T-Mobile, Metro by T-Mobile, and Mint Mobile apps. It also sells devices to dealers and other third-party distributors for resale through independent third-party retail outlets and various third-party websites. The company has 700 MHz wireless spectrum licenses. It has strategic partnership with Serve Robotics Inc. for the deployment and commercialization of physical AI. The company was founded in 1994 and is headquartered in Bellevue, Washington. T-Mobile US, Inc. operates as a subsidiary of Deutsche Telekom AG.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22TMUS%22+OR+%22T-Mobile+US%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -1390,20 +1390,20 @@
     }
   },
   "CSCO": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Cisco Systems, Inc.",
       "sector": "Technology",
       "industry": "Communication Equipment",
       "country": "United States",
       "website": "https://www.cisco.com",
-      "marketCap": 522808033280,
-      "enterpriseValue": 540860383232,
-      "trailingPE": 35.268616,
-      "forwardPE": 21.921364,
-      "priceToSalesTrailing12Months": 7.807883,
-      "priceToBook": 10.111323,
-      "enterpriseToEbitda": 26.13,
+      "marketCap": 529510203392,
+      "enterpriseValue": 545118224384,
+      "trailingPE": 35.720745,
+      "forwardPE": 22.202385,
+      "priceToSalesTrailing12Months": 7.9079766,
+      "priceToBook": 10.240946,
+      "enterpriseToEbitda": 26.335,
       "profitMargins": 0.22341,
       "operatingMargins": 0.27172002,
       "returnOnEquity": 0.3038,
@@ -1415,22 +1415,22 @@
       "totalDebt": 31462000640,
       "debtToEquity": 60.965,
       "currentRatio": 0.961,
-      "recommendationKey": "buy",
+      "recommendationKey": "none",
       "numberOfAnalystOpinions": 24,
       "targetMeanPrice": 129.04167,
       "targetHighPrice": 160.0,
       "targetLowPrice": 109.0,
-      "52WeekChange": 0.71268797,
+      "52WeekChange": 0.8066807,
       "beta": 1.014,
       "sharesOutstanding": 3942448184,
-      "dividendYield": 1.26,
+      "dividendYield": 1.22,
       "ticker": "CSCO",
       "business_summary": "Cisco Systems, Inc. designs, develops, and sells technologies to power, help, secure, and draw insights from the internet in the Americas, Europe, the Middle East, Africa, the Asia Pacific, Japan, and China. The company provides data center switching; network security, identity and access management, and secure access service edge; identity and agentic security solutions; interconnects public and private wireline and mobile networks, delivering connectivity to campus, data center, and branch networks; WEBEX suite, collaboration devices, and contact center; communication platform as a service software, including perpetual licenses, subscription arrangements, and hardware solutions; network assurance and observability suite; accelerated issue resolution, software support, and hardware replacement; professional services, such as planning, design, implementation, and high-value consulting; service and support packages, financing, and managed network services; and regional, national, and international wireline carriers, webscale products, internet, and cable. It also provides wireless products, including indoor and outdoor coverage designed for seamless roaming use of voice, video, and data applications; end-to-end collaboration solutions through cloud, on-premise, or within hybrid cloud environments. In addition, it offers technical support services. The company serves businesses, public institutions, governments, and service providers. It sells its products and services directly, through systems integrators, service providers, and resellers, and distributors. It has a collaboration with NVIDIA Corporation to develop Ultra-Dense Small Form Factor Pluggable (USFP), a high-density optical module pluggable transceiver. Cisco Systems, Inc. was incorporated in 1984 and is headquartered in San Jose, California.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22CSCO%22+OR+%22Cisco+Systems%2C+Inc.%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -1440,20 +1440,20 @@
     }
   },
   "ACN": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Accenture plc",
       "sector": "Technology",
       "industry": "Information Technology Services",
       "country": "Ireland",
       "website": "https://www.accenture.com",
-      "marketCap": 134501457920,
-      "enterpriseValue": 142151172096,
-      "trailingPE": 16.196733,
-      "forwardPE": 14.565435,
-      "priceToSalesTrailing12Months": 1.7962816,
-      "priceToBook": 4.226122,
-      "enterpriseToEbitda": 10.443,
+      "marketCap": 138034282496,
+      "enterpriseValue": 147034619904,
+      "trailingPE": 16.622158,
+      "forwardPE": 14.948013,
+      "priceToSalesTrailing12Months": 1.8434628,
+      "priceToBook": 4.337126,
+      "enterpriseToEbitda": 10.801,
       "profitMargins": 0.114779994,
       "operatingMargins": 0.16476,
       "returnOnEquity": 0.2672,
@@ -1470,17 +1470,17 @@
       "targetMeanPrice": 244.7636,
       "targetHighPrice": 300.0,
       "targetLowPrice": 205.0,
-      "52WeekChange": -0.16798115,
+      "52WeekChange": -0.11040586,
       "beta": 1.017,
       "sharesOutstanding": 589789314,
-      "dividendYield": 3.03,
+      "dividendYield": 2.96,
       "ticker": "ACN",
       "business_summary": "Accenture plc provides consulting and managed services in the Americas, Europe, the Middle East, Africa, and the Asia Pacific. It offers artificial intelligence and data; cloud consulting; cybersecurity consulting; digital engineering and manufacturing; ecosystem partners; emerging technology; finance and risk management consulting; infrastructure and capital projects; digital learning; supply chain consulting; technology consulting; sustainability consulting; and metaverse solutions, as well as customer services. The company also provides proprietary assets and platforms, such as GenWizard, SynOps and reinvention.AI to clients. It serves aerospace and defense, automotive, banking, capital markets, chemicals, communications and media, consumer goods and services, energy, health, high tech, industrial, insurance, life sciences, natural resources, private equity, public service, retail, software and platforms, travel, and utilities industries. Accenture plc was founded in 1951 and is based in Dublin, Ireland.",
       "quote_currency": "USD"
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22ACN%22+OR+%22Accenture+plc%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -1490,20 +1490,20 @@
     }
   },
   "LIN": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Linde plc",
       "sector": "Basic Materials",
       "industry": "Specialty Chemicals",
       "country": "United Kingdom",
       "website": "https://www.linde.com",
-      "marketCap": 234488512512,
-      "enterpriseValue": 257657323520,
-      "trailingPE": 33.916,
-      "forwardPE": 26.11304,
-      "priceToSalesTrailing12Months": 6.470791,
-      "priceToBook": 5.9481664,
-      "enterpriseToEbitda": 18.646,
+      "marketCap": 229137891328,
+      "enterpriseValue": 253465903104,
+      "trailingPE": 33.142097,
+      "forwardPE": 25.523842,
+      "priceToSalesTrailing12Months": 6.323138,
+      "priceToBook": 5.8124394,
+      "enterpriseToEbitda": 18.343,
       "profitMargins": 0.19336,
       "operatingMargins": 0.27565,
       "returnOnEquity": 0.17723,
@@ -1520,7 +1520,7 @@
       "targetMeanPrice": 558.7185,
       "targetHighPrice": 610.0,
       "targetLowPrice": 420.0,
-      "52WeekChange": 0.19156468,
+      "52WeekChange": 0.17981398,
       "beta": 0.663,
       "sharesOutstanding": 459083779,
       "dividendYield": 1.26,
@@ -1530,7 +1530,7 @@
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "429 Client Error: Too Many Requests for url: https://api.gdeltproject.org/api/v2/doc/doc?query=%22LIN%22+OR+%22Linde+plc%22&mode=ArtList&format=json&sort=HybridRel&maxrecords=10&timespan=72h"
       }
     ],
     "sec": {
@@ -1540,20 +1540,20 @@
     }
   },
   "ADBE": {
-    "research_date": "2026-12-28",
+    "research_date": "2027-01-01",
     "snapshot": {
       "longName": "Adobe Inc.",
       "sector": "Technology",
       "industry": "Software - Application",
       "country": "United States",
       "website": "https://www.adobe.com",
-      "marketCap": 81023655936,
-      "enterpriseValue": 81595097088,
-      "trailingPE": 11.394635,
-      "forwardPE": 6.757829,
-      "priceToSalesTrailing12Months": 3.0412002,
-      "priceToBook": 6.6248727,
-      "enterpriseToEbitda": 7.996,
+      "marketCap": 78696235008,
+      "enterpriseValue": 78847401984,
+      "trailingPE": 11.067323,
+      "forwardPE": 6.565519,
+      "priceToSalesTrailing12Months": 2.9538412,
+      "priceToBook": 6.434572,
+      "enterpriseToEbitda": 7.727,
       "profitMargins": 0.27374,
       "operatingMargins": 0.35388002,
       "returnOnEquity": 0.61327,
@@ -1568,7 +1568,7 @@
       "targetMeanPrice": 232.39455,
       "targetHighPrice": 360.0,
       "targetLowPrice": 140.0,
-      "52WeekChange": -0.40735078,
+      "52WeekChange": -0.39456946,
       "beta": 1.394,
       "sharesOutstanding": 389200000,
       "dividendYield": 0.0,
@@ -1578,7 +1578,7 @@
     },
     "news": [
       {
-        "error": "HTTPSConnectionPool(host='api.gdeltproject.org', port=443): Read timed out. (read timeout=10)"
+        "error": "Expecting value: line 1 column 1 (char 0)"
       }
     ],
     "sec": {
