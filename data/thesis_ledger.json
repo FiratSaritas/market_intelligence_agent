@@ -87,9 +87,95 @@
         "Dividend cut or suspension",
         "Debt/Equity breaches 150%"
       ]
+    },
+    "ADI": {
+      "updated_at": "2027-01-01T22:15:25.440018+00:00",
+      "action": "BUY",
+      "conviction": 70,
+      "thesis": "ADI combines double‑digit revenue growth (42% YoY) with high profitability (33% net margin) and a strong free‑cash‑flow generation profile. The firm is well‑positioned to capture secular AI, automotive and industrial power‑management demand, while its balance sheet (current ratio 1.85, debt‑to‑equity 35%) provides flexibility to invest in capacity. Valuation is attractive at a forward PE of ~17.7 versus a 34x trailing PE, implying upside to the consensus target of $442.",
+      "thesis_breakers": [
+        "Revenue growth <20% YoY for two consecutive quarters",
+        "Operating margin <30% for two quarters",
+        "Debt/EBITDA >4x"
+      ]
+    },
+    "ANET": {
+      "updated_at": "2027-01-01T22:15:25.440018+00:00",
+      "action": "BUY",
+      "conviction": 68,
+      "thesis": "Arista is capitalising on explosive AI and cloud data‑center spend with a high‑margin, software‑centric networking stack. Its cash‑rich balance sheet (>$14B) and zero debt give it flexibility to invest in next‑gen silicon while returning capital. Although trading at a forward PE of ~38x, the company’s 58% revenue growth and 40% profit margin justify a premium in a risk‑off environment where quality tech can out‑perform.",
+      "thesis_breakers": [
+        "Misses Q1 revenue guidance",
+        "Loses a major hyperscale customer",
+        "Significant margin compression (>5% absolute)"
+      ]
+    },
+    "KLAC": {
+      "updated_at": "2027-01-01T22:15:25.440018+00:00",
+      "action": "BUY",
+      "conviction": 65,
+      "thesis": "AI‑enabled chips and advanced‑node fabs are accelerating spend on inspection and metrology. KLA’s high‑margin portfolio, 36% profit margin and 91% ROE generate strong cash flow, allowing it to fund growth and reduce leverage while trading at a forward PE of 19x versus sector peers. The stock is 35% below its 3‑month high and 54% below the analyst mean target, offering upside if capex stays on track.",
+      "thesis_breakers": [
+        "Quarterly earnings miss >10%",
+        "Guidance cut >15% on capex",
+        "Significant customer loss (e.g., TSMC reduces spend)"
+      ]
+    },
+    "CDNS": {
+      "updated_at": "2027-01-01T22:15:25.440018+00:00",
+      "action": "BUY",
+      "conviction": 65,
+      "thesis": "Cadence benefits from secular AI‑chip design spend, delivering 22% YoY revenue growth and 22.5% profit margins. Forward PE of 27x versus trailing 53x suggests earnings are accelerating, while analyst consensus targets imply ~52% upside from current levels. The balance sheet is solid enough to fund R&D, and the company’s AI‑enhanced verification tools (Verisium) create a defensible moat.",
+      "thesis_breakers": [
+        "Guidance cut >5% YoY",
+        "Unexpected increase in debt >$1B",
+        "Loss of a top 3 semiconductor customer"
+      ]
+    },
+    "LRCX": {
+      "updated_at": "2027-01-01T22:15:25.440018+00:00",
+      "action": "BUY",
+      "conviction": 60,
+      "thesis": "Lam sits at the high‑margin core of the semiconductor fab supply chain. Despite a 50% price decline over the past three months, its 32% profit margin, 70% ROE, strong cash position ($7.4bn) and forward PE of 14x suggest ample upside if capex cycles recover. The stock trades at ~8.2x sales, well below historical averages, offering a deep value entry for a company poised to benefit from the next AI‑driven spend wave.",
+      "thesis_breakers": [
+        "Earnings miss with revenue growth <20%",
+        "Guidance cut >15% YoY",
+        "Unexpected large capex reduction"
+      ]
+    },
+    "DE": {
+      "updated_at": "2027-01-01T22:15:25.440018+00:00",
+      "action": "WATCH",
+      "conviction": 55,
+      "thesis": "Deere trades at a forward PE of 23.4 and EV/EBITDA of 26.9, well above industry averages, while revenue and earnings are contracting (-2.3% and -0.9% YoY). The balance sheet is heavily leveraged (Debt/Equity 220%) despite a solid cash pile ($5.5bn) and a 1.1% dividend. In a risk‑off market the high leverage and valuation premium outweigh the defensive dividend, making the stock a watch‑list candidate pending clearer demand trends and financing conditions.",
+      "thesis_breakers": [
+        "Q4 2026 earnings miss >5% YoY",
+        "Guidance cut >0.5% YoY",
+        "Debt/Equity rises above 230%"
+      ]
+    },
+    "MU": {
+      "updated_at": "2027-01-01T22:15:25.440018+00:00",
+      "action": "WATCH",
+      "conviction": 55,
+      "thesis": "Micron sits at a deep cyclical low with a 69% profit margin, 104% ROE, forward PE of 3.3 and a balance sheet boasting $75B cash vs $4.7B debt. The market has punished the stock 36% YTD, creating a valuation gap that can be closed as memory pricing recovers on AI‑driven data‑center demand and Micron's next‑gen product launches.",
+      "thesis_breakers": [
+        "Quarterly DRAM/NAND ASPs decline further for two quarters",
+        "Macroeconomic recession leads to sustained capex cuts",
+        "Major product delay or yield issue in 3D NAND rollout"
+      ]
+    },
+    "SNPS": {
+      "updated_at": "2027-01-01T22:15:25.440018+00:00",
+      "action": "BUY",
+      "conviction": 55,
+      "thesis": "Synopsys benefits from secular AI‑enabled EDA demand and a diversified IP portfolio. Forward PE of 17x versus trailing 99x signals earnings acceleration, while free cash flow of $3.5B supports continued R&D and strategic acquisitions. The stock trades at 7.9x sales and 34x EV/EBITDA, premium to peers but justified by high‑margin software and IP mix. A 47% upside to the analyst mean target of $595 is still attractive in a risk‑off backdrop if the company can sustain its 16% YoY revenue growth and improve earnings margins.",
+      "thesis_breakers": [
+        "Guidance cut >15% YoY revenue"
+      ]
     }
   },
-  "universe_cursor": 68,
-  "last_run": "2027-01-01T18:40:21.003289+00:00",
+  "universe_cursor": 80,
+  "last_run": "2027-01-01T22:15:25.440018+00:00",
   "universe_size": 124
 }
