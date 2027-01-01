@@ -134,11 +134,18 @@ def main():
         }
 
         partial = call_llm(llm_payload)
-        time.sleep(20)
-        if partial.get("error"):
-            raise RuntimeError(
-                f"LLM batch {batch_number} failed: {partial['error']}"
-            )
+        time.sleep(8)
+
+        # Keep source identifiers and observed prices even if the model omits them.
+        source_by_ticker = {c.get("ticker"): c for c in batch}
+        for idea in partial.get("ranked_opportunities", []):
+            ticker = str(idea.get("ticker", "")).upper()
+            source = source_by_ticker.get(ticker, batch[0] if batch else {})
+            snapshot = source.get("company_snapshot", {}) or {}
+            idea.setdefault("ticker", source.get("ticker"))
+            idea.setdefault("company", snapshot.get("longName") or snapshot.get("shortName") or source.get("ticker"))
+            if idea.get("price") is None:
+                idea["price"] = (source.get("market_data") or {}).get("price")
 
         results.append(partial)
 
@@ -174,14 +181,20 @@ def main():
         )
 
     # Rank opportunities by evidence conviction.
+    # De-duplicate by ticker, keeping the strongest analysis.
+    best_by_ticker = {}
+    for idea in result["ranked_opportunities"]:
+        ticker = str(idea.get("ticker", "")).upper()
+        if not ticker:
+            continue
+        old = best_by_ticker.get(ticker)
+        if old is None or int(idea.get("conviction") or 0) > int(old.get("conviction") or 0):
+            best_by_ticker[ticker] = idea
+    result["ranked_opportunities"] = list(best_by_ticker.values())
     result["ranked_opportunities"].sort(
-        key=lambda x: int(x.get("conviction") or 0),
-        reverse=True
+        key=lambda x: int(x.get("conviction") or 0), reverse=True
     )
-
-    result["ranked_opportunities"] = (
-        result["ranked_opportunities"][:8]
-    )
+    result["ranked_opportunities"] = result["ranked_opportunities"][:8]
     result["sector_views"] = result["sector_views"][:8]
     result["global_intelligence"] = result["global_intelligence"][:10]
     result["watchlist_changes"] = result["watchlist_changes"][:20]
